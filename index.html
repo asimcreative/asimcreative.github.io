@@ -12,8 +12,9 @@
 <meta property="og:type" content="website">
 <style>
 :root { color-scheme: light dark; --bg:#f7f8f8; --fg:#0f1714; --muted:#55615c; --card:#fff; --line:#dfe4e2; --accent:#007a5c; }
-.top { display:grid; grid-template-columns:2fr 1fr; gap:28px; align-items:end; }
-@media (max-width:820px) { .top { grid-template-columns:1fr; } }
+.top { display:block; }
+.top .notice { margin:0; }
+
 @media (prefers-color-scheme: dark) { :root { --bg:#0c1110; --fg:#eef3f1; --muted:#a3b0ab; --card:#141b19; --line:#26302d; --accent:#3ddca0; } }
 * { box-sizing:border-box; }
 body { margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); }
@@ -21,7 +22,6 @@ header, main, footer { width:100%; margin:0; padding:0 clamp(16px,3vw,48px); }
 header { padding-top:48px; }
 h1 { font-size:clamp(1.6rem,4vw,2.3rem); margin:0 0 8px; }
 .lead { color:var(--muted); margin:0 0 20px; font-size:1.05rem; }
-label { margin-top:0 !important; }
 .notice { border:1px solid var(--line); background:var(--card); border-radius:10px; padding:12px 14px; color:var(--muted); font-size:.92rem; }
 label { display:block; margin:24px 0 6px; font-weight:600; }
 input[type=search] { width:100%; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--fg); font:inherit; }
@@ -47,14 +47,15 @@ footer { padding:40px 20px 48px; color:var(--muted); font-size:.92rem; }
 </head>
 <body>
 <header>
-  <div class="top"><div>
   <h1>Live demos</h1>
   <p class="lead">51 free, open-source projects by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a> that run right in your browser: online tools, UI templates, guides and more. Every project's source code is public on <a href="https://github.com/asimcreative">GitHub</a>.</p>
+  <div class="top">
   <p class="notice">These are static demo pages. Any sign-in or contact form you see in a template is for display only and does not send data anywhere.</p>
-  </div><div>
+  <div class="search">
   <label for="q">Search the demos</label>
   <input id="q" type="search" placeholder="e.g. QR, invoice, Urdu" autocomplete="off">
-  </div></div>
+  </div>
+  </div>
 </header>
 <main>
   <div class="chips" role="group" aria-label="Filter by category"><button type="button" class="chip" data-cat="all" aria-pressed="true">All <span>51</span></button><button type="button" class="chip" data-cat="0" aria-pressed="false">Laravel &amp; PHP <span>1</span></button><button type="button" class="chip" data-cat="1" aria-pressed="false">WordPress, WooCommerce &amp; Shopify <span>2</span></button><button type="button" class="chip" data-cat="2" aria-pressed="false">Chrome extensions <span>3</span></button><button type="button" class="chip" data-cat="3" aria-pressed="false">Online tools &amp; JS libraries <span>19</span></button><button type="button" class="chip" data-cat="4" aria-pressed="false">Templates &amp; UI kits <span>16</span></button><button type="button" class="chip" data-cat="5" aria-pressed="false">DevOps &amp; CLI <span>1</span></button><button type="button" class="chip" data-cat="6" aria-pressed="false">Guides &amp; cheat sheets <span>9</span></button></div>
