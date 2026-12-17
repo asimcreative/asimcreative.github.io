@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asimcreative.github.io/sitemap.xml
