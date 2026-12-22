@@ -26,7 +26,7 @@ Q: How is this different from spatie/laravel-activitylog?
 A: It is deliberately smaller: one trait, one table, one helper, plus a timeline query API and a Blade component out of the box. If you need batch UUIDs, per-attribute logging options and deep customisation, the Spatie package is the better pick.
 
 Q: Are passwords or tokens ever stored in the activity log?
-A: Not by default: password, remember_token and the two-factor columns are in the global ignore list, and anything in a model's $hidden array is skipped while ignore_hidden is on.
+A: Not by default: password, remember_token and the two-factor columns are in the global ignore list, and anything a model hides from toArray() is skipped while ignore_hidden is on: attributes in $hidden, and, for models that use $visible, every attribute not listed there.
 
 Q: Does Model::query()->update() get logged?
 A: No. Mass updates and deletes run in the database without loading models, so Eloquent fires no events. The same is true for saveQuietly() and withoutEvents().
@@ -56,7 +56,7 @@ Q: Can I keep my existing key names?
 A: Yes. Every top-level key can be renamed (for example status and result) or dropped in config/api-response.php, and omit_null leaves out keys whose value is null.
 
 Q: Does it leak exception details in production?
-A: No. When app.debug is off, a 500 response never includes the exception message and a missing model never reveals the model class or id. Debug details are only added while app.debug is on.
+A: No. When app.debug is off, an unexpected exception is rendered as Server Error. without its message, and a missing model never reveals the model class or id. Debug details are only added while app.debug is on. The one message that is always sent is the one you pass to abort() or an HttpException yourself, as in Laravel.
 
 Q: Does it change my web pages' error responses?
 A: No. The exception renderer only handles requests that expect JSON or whose path matches api-response.exceptions.paths (default api/*); everything else is left to Laravel.
@@ -75,7 +75,7 @@ Q: Which Laravel and PHP versions are supported?
 A: Laravel 12 and 13 on PHP 8.2 or newer, with Tailwind CSS 4. CI runs the tests on PHP 8.2, 8.3 and 8.4 with Laravel 12, on PHP 8.3 and 8.4 with Laravel 13, and once with the lowest allowed dependency versions.
 
 Q: Do I need Alpine.js or Livewire?
-A: No. Nothing in the package needs JavaScript beyond a few one-line inline handlers on the modal, dropdown and alert (or the small bundled script in CSP-safe mode). It works fine alongside Alpine and Livewire if you use them.
+A: No. Nothing in the package needs JavaScript beyond a few short inline handlers on the modal, dropdown, tabs and alert (or the small bundled script in CSP-safe mode). It works fine alongside Alpine and Livewire if you use them.
 
 Q: Can I use these components in Livewire?
 A: Yes. Use wire:model on the form components and wire:click on buttons; the attributes are passed through.
@@ -270,7 +270,7 @@ Q: Does it check that a CNIC, IBAN or NTN really exists?
 A: No. These are format checks (plus the IBAN checksum), so they tell you the input is well-formed, not that the number is registered. Use NADRA, your bank or FBR services when you need that.
 
 Q: Does the mobile rule check the network (Jazz, Zong, Telenor, Ufone)?
-A: No. Numbers can be ported between networks, so the rule only checks the format: a 0, 92, +92 or 0092 prefix, then 3 and nine more digits. Landlines are rejected.
+A: No. Numbers can be ported between networks, so the rule only checks the format: a 0, 92, +92 or 0092 prefix (a trunk zero written in brackets after the country code, as in +92 (0)300 1234567, is dropped), then 3 and nine more digits. Landlines are rejected.
 
 Q: Is there a JavaScript version for frontend forms?
 A: Yes. pakistan-validators has the same checks for JavaScript and TypeScript.
@@ -464,7 +464,7 @@ Q: Is Devfolio free?
 A: Yes. Devfolio is free and open source under the GNU General Public License v2 or later, and it needs no paid plugins.
 
 Q: Which WordPress and PHP versions does Devfolio support?
-A: It needs WordPress 6.5 or newer and PHP 7.4 or newer, and it is tested up to WordPress 7.2. WordPress 6.6 or newer is recommended because theme.json uses schema version 3.
+A: It needs WordPress 6.6 or newer, because theme.json uses schema version 3, and PHP 7.4 or newer. It is tested up to WordPress 7.2.
 
 Q: Do I need a page builder or any plugins?
 A: No. Every template, header, footer and section is made of core blocks that you edit in Appearance > Editor, and the theme adds no JavaScript of its own.
@@ -681,6 +681,34 @@ A: The buttons are real links with text. The agent picker is a labelled dialog t
 Q: Can developers change the messages?
 A: Yes. Filters include wa_chat_order_product_message_vars, wa_chat_order_cart_message_vars, wa_chat_order_cart_item_template, wa_chat_order_message, wa_chat_order_whatsapp_url, wa_chat_order_agents, wa_chat_order_show_floating_button, wa_chat_order_show_product_button and wa_chat_order_settings.
 
+### web-dev-skills
+
+- Source: https://github.com/asimcreative/web-dev-skills
+- Live page: https://asimcreative.github.io/web-dev-skills/
+
+Web Dev Skills is a free, open-source collection of 410 agent skills for web developers. Each skill is a SKILL.md file that teaches a coding agent how to do one real job well, such as adding a column to a live Laravel table, finding why WooCommerce customers cannot check out, or fixing a 502 error in Nginx. The skills use the open Agent Skills format, so they work in Claude Code, Codex, Cursor, GitHub Copilot and other agents that support it.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent loads the instructions only when a task matches.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any assistant.
+
+Q: Should I install all 410 skills?
+A: No. Install the category or the single skills you need. A smaller set is faster and is chosen more accurately.
+
+Q: Are the skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial projects.
+
+Q: Do the skills send my code anywhere?
+A: No. A skill is a text file, and the few helper scripts run on your computer. Your agent and its provider handle your code as they normally do.
+
+Q: How do I update the skills?
+A: Run npx skills update, or /plugin marketplace update web-dev-skills in Claude Code.
+
+Q: Can I suggest a skill?
+A: Yes. Open an issue with the job you want done, or read CONTRIBUTING.md.
+
 ### woo-cod-otp-pattern-guide
 
 - Source: https://github.com/asimcreative/woo-cod-otp-pattern-guide
@@ -751,7 +779,7 @@ Q: What does "2 SMS (UCS-2)" mean?
 A: One SMS holds 160 plain characters (GSM-7). Urdu and emoji use Unicode (UCS-2), where one SMS holds 70 characters and longer messages are split into parts of 67. The counter shows how many parts your carrier will charge for.
 
 Q: My customers enter phone numbers like 0300-0000000. Will WhatsApp work?
-A: Yes. Spaces and dashes are removed and the leading 0 is replaced with your country code from the settings. Numbers that already start with + or 00 keep their own country code.
+A: Yes. Spaces and dashes are removed and the leading 0 is replaced with your country code from the settings. Numbers that already start with + or 00 keep their own country code. A national number typed without the 0 (for example 3000000000, a 10-digit Indian or US number, or an 8-digit Qatar number) gets the country code too, taken from the billing country when the plugin knows it.
 
 Q: Can I change the messages or add another language?
 A: Yes. Every template can be edited under WooCommerce > Settings > Order messages; leave one empty to go back to the default. The built-in languages are English and Urdu; use the wosst_message filter to swap in text for another language, or edit the Urdu templates to suit Roman Urdu.
@@ -1299,7 +1327,7 @@ Q: How do I make a Tailwind color palette with it?
 A: Pick a base color and a harmony, lock the colors you like, then open Export, choose Tailwind config or Tailwind v4 @theme and tick Include 50-950 shades. Every color gets an 11-step scale built in OKLCH, ready to paste into your project.
 
 Q: Which color harmonies are supported?
-A: Complementary, analogous, triadic, split complementary, square (tetradic) and monochrome, with 3 to 8 colors. The base color is always the first swatch.
+A: Complementary, analogous, triadic, split complementary, square (tetradic) and monochrome, with 3 to 8 colors. The base color is always the first swatch. A neutral base (white, black or a gray) has no hue to rotate, so every harmony spreads it over lightness like monochrome instead of repeating the same swatch.
 
 Q: How accurate is the WCAG contrast checker?
 A: It uses the WCAG 2.2 relative luminance formula and compares the unrounded ratio with the AA, AAA and UI component thresholds. The display truncates to two decimals instead of rounding up, so #777777 on white shows 4.47:1 and fails AA.
@@ -1421,7 +1449,7 @@ Q: Does it work with Laravel, WordPress or plain PHP forms?
 A: Yes. It only reads the HTML, so any server side works. Keep validating on the server too; client-side validation is for a better experience, not for security.
 
 Q: Which Pakistani mobile numbers are accepted?
-A: After removing spaces, dashes, brackets and dots, and the +92, 0092 or 92 prefix, the number must be 03 followed by 9 digits: 0300 1234567, 0300-1234567, +92 300 1234567, 92 300 1234567 and 0092 300 1234567, also with Urdu digits. This is the same rule as pakistan-validators and laravel-pakistan-rules, so the browser and the server agree. It is a format check: it does not know which 03XX prefixes are currently assigned to an operator. formatMobilePk() turns any valid number into 0300-1234567.
+A: After removing spaces, dashes, brackets and dots, and the +92, 0092 or 92 prefix, the number must be 03 followed by 9 digits: 0300 1234567, 0300-1234567, +92 300 1234567, 92 300 1234567 and 0092 300 1234567, also with Urdu digits. A trunk zero in brackets after the country code, as in +92 (0)300 1234567, is dropped. The "03 and 9 digits" rule is the same as in pakistan-validators and laravel-pakistan-rules. It is a format check: it does not know which 03XX prefixes are currently assigned to an operator. formatMobilePk() turns any valid number into 0300-1234567.
 
 Q: Is the CNIC checked against NADRA?
 A: No. cnic checks the format (5-7-1 digits, or 13 digits) and that it does not start with 0. Real verification needs a server-side service.
@@ -1598,10 +1626,13 @@ Q: How do I validate a CNIC number in JavaScript?
 A: Call isValidCnic('35202-1234567-1'). It accepts 13 digits with dashes in both standard places (XXXXX-XXXXXXX-X) or none, and formatCnic and normalizeCnic give you either form back. cnicGender reads the last digit: odd is male, even is female.
 
 Q: What is the regex for a Pakistani mobile number?
-A: After removing spaces, -, (, ) and ., the number must match ^(?:\+92|0092|92|0)(3\d{9})$. isValidMobile does this for you, and normalizeMobile returns the E.164 form such as +923001234567, so 0300-1234567, +92 300 1234567 and 00923001234567 all count as the same number.
+A: After removing spaces, -, (, ) and . (and a bracketed trunk zero after the country code, as in +92 (0)300 1234567), the number must match ^(?:\+92|0092|92|0)(3\d{9})$. isValidMobile does this for you, and normalizeMobile returns the E.164 form such as +923001234567, so 0300-1234567, +92 300 1234567 and 00923001234567 all count as the same number.
+
+Q: How do I validate the tax number of an individual?
+A: FBR uses the 13-digit CNIC as the registration number of an individual, while companies and AOPs (associations of persons) get a separate NTN. A form that takes both should accept either: This is the same check as Ntn::make()->orCnic() in the Laravel package.
 
 Q: Does it check the Pakistani IBAN checksum?
-A: Yes. isValidIban checks the PK format (24 characters: PK, two check digits, a 4-letter bank code and 16 digits) and the ISO 13616 mod-97 checksum. ibanBankCode returns the bank code, for example SCBL.
+A: Yes. isValidIban checks the PK format (24 characters: PK, two check digits, a 4-letter bank code and a 16-character account number of letters or digits) and the ISO 13616 mod-97 checksum. ibanBankCode returns the bank code, for example SCBL.
 
 Q: Can it tell me whether a CNIC or bank account is real?
 A: No. These are format checks: they tell you a value is well formed, not that a CNIC was issued or that an account exists.
@@ -1895,7 +1926,7 @@ Q: Does this need a build step or a framework?
 A: No. It is plain HTML, CSS and JavaScript modules. Node is only used for the local server, the tests and building TRICKS.md.
 
 Q: Why does a demo look different in my browser?
-A: Check its support level. Limited-support tricks show their fallback where the feature is missing, which is the point: the page still works.
+A: Check its support level. Tricks that use a newer feature show their fallback where it is missing, which is the point: the page still works.
 
 Q: Can I read the tricks without the website?
 A: Yes. Every snippet is also in TRICKS.md, which npm run build generates from data/tricks.json and the demo pages, and each demo is a plain HTML file in tricks/.
@@ -2011,7 +2042,10 @@ Q: Are these login page templates free?
 A: Yes. All 12 designs are open source under the MIT licence, so you can use them in personal and commercial projects.
 
 Q: Do the login forms send any data?
-A: No. Every form is a demo: AuthKit validates the fields, cancels the submit and shows a message. Replace the demo onSuccess handler in script.js with a request to your own server; see Connect it to your backend.
+A: No. AuthKit validates the fields, cancels the submit and shows a message. Replace the demo onSuccess handler in script.js with a request to your own server; see Connect it to your backend.
+
+Q: Can I try the login pages online?
+A: Not on the project site. It shows a screenshot of each design instead of the live page, so a template can't be mistaken for a real sign-in page. Download the ZIP or clone the repository, then run npm start or open any pages/<design>/index.html in your browser.
 
 Q: Why do the demo pages say "Demo page. This form does not send any data."?
 A: So nobody mistakes a demo for a real sign-in page. Pages with a password field also carry noindex. Remove the banner and the noindex tag when you use a design in your own project.
@@ -2064,7 +2098,7 @@ Q: Why is the content in JavaScript and not in the HTML?
 A: So you can update your portfolio by editing one tidy data file, and so the same data can drive filters, the lightbox and the currency switch. If you want the content inside the HTML for crawlers or visitors without JavaScript, run npm run export.
 
 Q: Does the contact form send email without a backend?
-A: The forms open the visitor's email app with the message ready to send (mailto:), so they work on GitHub Pages and other static hosts. To post to Formspree, Netlify Forms or your own endpoint, remove data-contact-form from the form in app.js and set its action.
+A: The forms open the visitor's email app with the message ready to send (mailto:), so they work on GitHub Pages and other static hosts. To post to a form service or your own endpoint, edit the <form> tag in app.js: remove data-contact-form, set action to the address the service gives you and add method="post". For example, in the developer template: Do not leave out method="post": without it the browser sends the form as a GET request, which puts the visitor's name, email and message in the page address, and form services expect a POST.
 
 Q: How do I add a section?
 A: Add the data to content.js, write a renderSomething(d) function in app.js that returns HTML (always pass text through esc()), add it to renderMain, and add a nav item pointing at its id.
@@ -2114,7 +2148,7 @@ Q: Do the templates support dark mode?
 A: Yes, in clients that support it. Each email has a color-scheme meta tag, prefers-color-scheme rules and Outlook.com dark mode rules; Gmail apps apply their own colour inversion instead. See Compatibility notes.
 
 Q: How do I use them with Laravel, Mailchimp or SendGrid?
-A: Pick a file from dist/, where the CSS is already inlined, and fill its {{handlebars}} placeholders in any sender that supports Handlebars or Mustache. Using the templates with your sender and the placeholder reference list the details.
+A: Pick a file from dist/, where the CSS is already inlined, and fill its {{handlebars}} placeholders. SendGrid, Mailgun, Amazon SES and Mailchimp Transactional (with Handlebars as the merge language) read them as they are. Classic Mailchimp campaigns, Postmark, plain Mustache and Laravel Blade use another syntax for conditions, so convert the placeholders or render the file with Handlebars first. Using the templates with your sender and the placeholder reference list the details.
 
 Q: How do I change the brand colour?
 A: Set your colour in brand.config.json and run npm run build. Text colours are derived from it and contrast-checked so they stay readable.
@@ -2313,10 +2347,13 @@ Q: The propagation check says resolvers disagree. Is something broken?
 A: Right after a change, resolvers keep the old answer until its TTL runs out, so a disagreement is expected for a while. Big sites (CDNs, GitHub, Google) also answer differently by location all the time. Look at the SOA serial row: if it differs, the zone itself changed recently.
 
 Q: Why does it say my SPF has too many lookups?
-A: Receivers stop after 10 DNS lookups and treat SPF as failed. Every include:, a, mx, ptr, exists and redirect= counts, including those inside the records you include. Remove providers you no longer use, or replace includes with ip4:/ip6: ranges.
+A: Receivers stop after 10 DNS lookups and treat SPF as failed. Every include:, a, mx, ptr, exists and redirect= counts, including those inside the records you include. A redirect= in a record that also has an all is ignored by receivers, so it is not counted and the checker warns about it. Remove providers you no longer use, or replace includes with ip4:/ip6: ranges.
 
 Q: My domain has no MX. Is that a problem?
 A: If it should receive mail, yes. If it should not, publish a null MX (0 .) and v=spf1 -all so nobody can use it for spoofing.
+
+Q: Can I check a subdomain?
+A: Yes. shop.example.com usually lives in the zone of example.com, so missing NS, SOA, MX or www records and a CNAME are normal there and shown as INFO, not as problems. Run the main domain to check the zone itself.
 
 Q: Does it work with .pk domains?
 A: Yes. .com.pk, .net.pk, .org.pk, .edu.pk, .gov.pk and other two-level suffixes are handled when finding the organizational domain for DMARC, and internationalized names are converted to punycode.
@@ -2343,7 +2380,7 @@ Q: Why does Laravel refuse to load my .env file?
 A: A common cause is a value with spaces that is not quoted, such as APP_NAME=My Shop: phpdotenv refuses to load the file. env-file-validator reports it as unquoted-space, an error with --preset laravel. Quote the value: APP_NAME="My Shop".
 
 Q: Which value wins when a key is defined twice?
-A: It depends on the loader: Laravel (phpdotenv) uses the first value and Node's dotenv the last. That is why duplicate-key is an error; delete one of the lines.
+A: The last one, in Laravel (phpdotenv 5) as well as Node's dotenv. The earlier line has no effect, and editing it by mistake changes nothing. That is why duplicate-key is an error; delete one of the lines.
 
 ### github-repo-backup-script
 
@@ -2751,7 +2788,7 @@ Q: What is the difference between microtasks and macrotasks?
 A: When the call stack is empty, the event loop runs all queued microtasks (such as promise callbacks) before it takes the next macrotask (such as a setTimeout callback). The Event Loop chapter shows the exact order with examples that are executed by the test suite.
 
 Q: Which JavaScript versions do the answers cover?
-A: Modern JavaScript from ES2022 to ES2025 in current browsers and Node.js 22 or newer. Runnable examples are checked with Node.js 22+.
+A: Modern JavaScript from ES2022 to ES2025 in current browsers and Node.js 22 or newer, with a short overview of ES2026. Runnable examples are checked with Node.js 22+.
 
 Q: Is the guide free to use?
 A: Yes. The text is licensed under CC BY 4.0, so you can share and adapt it with credit, and the code examples and scripts are MIT licensed, so you can use the snippets in your own projects.
@@ -2912,7 +2949,7 @@ A: Yes. The code is MIT licensed and the content is CC BY 4.0. After the first v
 
 - Source: https://github.com/asimcreative/react-interview-guide
 
-React Interview Guide is a free, open-source set of 92 React interview questions for front-end developers preparing for interviews and for interviewers, with clear, accurate answers for React 19 from junior to senior level. It is written by Muhammad Asim Saleem.
+React Interview Guide is a free, open-source set of 94 React interview questions for front-end developers preparing for interviews and for interviewers, with clear, accurate answers for React 19 from junior to senior level. It is written by Muhammad Asim Saleem.
 
 Q: Is the React Interview Guide free?
 A: Yes. The text is licensed under CC BY 4.0 and the code examples under MIT, so you can read, share and adapt it, including commercially, with credit.
