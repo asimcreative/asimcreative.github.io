@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://asimcreative.github.io/sitemap.xml
+Sitemap: https://asimcreative.github.io/web-dev-skills/sitemap.xml
