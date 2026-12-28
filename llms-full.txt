@@ -2231,30 +2231,6 @@ A: Open a voucher from Fee vouchers, select Challan and press Print challan. It 
 Q: Where are attendance marks and payments saved?
 A: In your browser's localStorage, for the demo. Use "Clear my changes" or "Undo my changes" to reset.
 
-### tailwind-components-collection
-
-- Source: https://github.com/asimcreative/tailwind-components-collection
-- Live page: https://asimcreative.github.io/tailwind-components-collection/
-
-Tailwind Components Collection is a free, open-source set of 45 Tailwind CSS 4 components in plain HTML for web developers, built by Muhammad Asim Saleem, that covers hero sections, navbars, pricing tables, features, testimonials, calls to action, footers, forms, cards, stats, team, blog lists, ecommerce and application UI, all with dark mode, ready to preview live and copy into your project.
-
-Q: Is this free for commercial projects?
-A: Yes. MIT licence: use the components in client work, products and templates.
-
-Q: Do I need the Tailwind Play CDN or a build step?
-A: Your project needs Tailwind CSS compiled the usual way (Vite, Laravel Mix, the Tailwind CLI or PostCSS). The demo page itself needs nothing: its CSS is already compiled.
-
-Q: Do the components need JavaScript?
-A: No. The components are HTML and Tailwind classes only: the mobile menu and the FAQ accordion use <details>/<summary> and the dialog uses the native <dialog> element. Only the preview page uses a small script for the theme switch, search and copy buttons.
-
-Q: Why are there no images?
-A: So nothing breaks, nothing needs a licence and the snippets stay small. Swap in your own <img> tags (with alt text) where the illustrations are.
-
-Q: Can I use them with React, Vue or Blade?
-A: Yes. They are plain HTML. For JSX rename class to className and for to htmlFor. In Blade, turn repeated cards into a component and loop over your data.
-
-## DevOps & CLI
-
 ### broken-link-checker-cli
 
 - Source: https://github.com/asimcreative/broken-link-checker-cli
