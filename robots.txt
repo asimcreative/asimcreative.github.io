@@ -2,4 +2,14 @@ User-agent: *
 Allow: /
 
 Sitemap: https://asimcreative.github.io/sitemap.xml
-Sitemap: https://asimcreative.github.io/web-dev-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/asimcreative.github.io/sitemap.xml
+Sitemap: https://asimcreative.github.io/bookkeeping-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/data-analysis-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/financial-modeling-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/freelancing-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/invoicing-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/local-seo-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/personal-finance-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/seo-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/trading-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/urdu-content-skills/sitemap.xml
