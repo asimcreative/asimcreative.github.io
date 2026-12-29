@@ -5,6 +5,7 @@
 - Author: Muhammad Asim Saleem, https://www.asimsaleem.dev
 - All repositories: https://github.com/asimcreative?tab=repositories
 - Live demo directory: https://asimcreative.github.io/
+- Every agent skill in one searchable list: https://asimcreative.github.io/skills/
 - Full text with each project's FAQ: https://asimcreative.github.io/llms-full.txt
 - Licences: MIT for most code, GPL-2.0-or-later for WordPress plugins and themes; see each repository
 
