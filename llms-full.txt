@@ -249,7 +249,7 @@ Q: Is this for authenticator apps (TOTP)?
 A: No. It creates random codes that you deliver to the user (by e-mail, SMS or another channel) and verify once. It does not implement time-based codes for authenticator apps.
 
 Q: How many guesses does an attacker get?
-A: With the defaults, 5 wrong attempts per code and at most 3 codes per 10 minutes for one identifier, so roughly 15 guesses per 10 minutes against one million possible 6-digit codes. Tighten max_attempts or use longer codes for high-value flows.
+A: With the defaults, 4 wrong guesses per code before the 5th locks the identifier, at most 3 codes per 10 minutes and at most 10 codes per 24 hours for one identifier and purpose: about 40 guesses a day against one million possible 6-digit codes. Tighten max_attempts or rate_limit.max_codes_per_day, or use longer codes, for high-value flows. These limits count per identifier, so also throttle your routes per IP.
 
 ### laravel-pakistan-rules
 
@@ -680,34 +680,6 @@ A: The buttons are real links with text. The agent picker is a labelled dialog t
 
 Q: Can developers change the messages?
 A: Yes. Filters include wa_chat_order_product_message_vars, wa_chat_order_cart_message_vars, wa_chat_order_cart_item_template, wa_chat_order_message, wa_chat_order_whatsapp_url, wa_chat_order_agents, wa_chat_order_show_floating_button, wa_chat_order_show_product_button and wa_chat_order_settings.
-
-### web-dev-skills
-
-- Source: https://github.com/asimcreative/web-dev-skills
-- Live page: https://asimcreative.github.io/web-dev-skills/
-
-Web Dev Skills is a free, open-source collection of 410 agent skills for web developers. Each skill is a SKILL.md file that teaches a coding agent how to do one real job well, such as adding a column to a live Laravel table, finding why WooCommerce customers cannot check out, or fixing a 502 error in Nginx. The skills use the open Agent Skills format, so they work in Claude Code, Codex, Cursor, GitHub Copilot and other agents that support it.
-
-Q: What are agent skills?
-A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent loads the instructions only when a task matches.
-
-Q: Which tools can use these skills?
-A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any assistant.
-
-Q: Should I install all 410 skills?
-A: No. Install the category or the single skills you need. A smaller set is faster and is chosen more accurately.
-
-Q: Are the skills free for commercial work?
-A: Yes. The MIT license covers personal, client and commercial projects.
-
-Q: Do the skills send my code anywhere?
-A: No. A skill is a text file, and the few helper scripts run on your computer. Your agent and its provider handle your code as they normally do.
-
-Q: How do I update the skills?
-A: Run npx skills update, or /plugin marketplace update web-dev-skills in Claude Code.
-
-Q: Can I suggest a skill?
-A: Yes. Open an issue with the job you want done, or read CONTRIBUTING.md.
 
 ### woo-cod-otp-pattern-guide
 
@@ -1432,6 +1404,13 @@ A: Upload the files to your site root (or the icon folder you set) and paste the
 Q: Do I still need favicon.ico?
 A: Browsers and crawlers still request /favicon.ico on their own, so keeping one at your site root avoids a 404. This tool packs 16, 32 and 48 px PNG images into a single ICO file.
 
+### first-contribution-urdu
+
+- Source: https://github.com/asimcreative/first-contribution-urdu
+- Live page: https://asimcreative.github.io/first-contribution-urdu/
+
+First Contribution in Urdu is a free, beginner-friendly practice repository where developers and students in Pakistan make their first open-source contribution on GitHub, with every step explained in Roman Urdu. You add one small file with your name, open a pull request, and a bot checks it and merges it, usually within half an hour, so you see the whole fork, commit and pull request flow end to end. It is maintained by Muhammad Asim Saleem.
+
 ### form-validator-lite
 
 - Source: https://github.com/asimcreative/form-validator-lite
@@ -1626,7 +1605,7 @@ Q: How do I validate a CNIC number in JavaScript?
 A: Call isValidCnic('35202-1234567-1'). It accepts 13 digits with dashes in both standard places (XXXXX-XXXXXXX-X) or none, and formatCnic and normalizeCnic give you either form back. cnicGender reads the last digit: odd is male, even is female.
 
 Q: What is the regex for a Pakistani mobile number?
-A: After removing spaces, -, (, ) and . (and a bracketed trunk zero after the country code, as in +92 (0)300 1234567), the number must match ^(?:\+92|0092|92|0)(3\d{9})$. isValidMobile does this for you, and normalizeMobile returns the E.164 form such as +923001234567, so 0300-1234567, +92 300 1234567 and 00923001234567 all count as the same number.
+A: After removing spaces, -, (, ) and . (brackets must be in matching pairs, so 0300-1234567) is rejected, and a bracketed trunk zero after the country code, as in +92 (0)300 1234567), the number must match ^(?:\+92|0092|92|0)(3\d{9})$. isValidMobile does this for you, and normalizeMobile returns the E.164 form such as +923001234567, so 0300-1234567, +92 300 1234567 and 00923001234567 all count as the same number.
 
 Q: How do I validate the tax number of an individual?
 A: FBR uses the 13-digit CNIC as the registration number of an individual, while companies and AOPs (associations of persons) get a separate NTN. A form that takes both should accept either: This is the same check as Ntn::make()->orCnic() in the Laravel package.
@@ -1840,7 +1819,7 @@ Q: How do I write a rupee amount for a cheque?
 A: amountToWords(125000, { cheque: true }) returns 'Rupees One Lakh Twenty-Five Thousand Only', and amountToWords(5000, { lang: 'ur', only: true }) returns 'پانچ ہزار روپے صرف'.
 
 Q: Why not Intl.NumberFormat('en-IN')?
-A: It groups digits in lakhs, but it cannot spell numbers out, has no lakh/crore compact notation, cannot parse, and its Urdu output differs between browsers and Node builds. This library returns the same text everywhere.
+A: It groups digits in lakhs and has a compact form (1.3Cr, 1.3 crore, 1.3 کروڑ), rounded to two digits by default and with no arab. It cannot spell numbers out or parse them back, and its Urdu output differs between locales and builds (ur-PK gives Latin digits, ur-IN Urdu digits). This library returns the same text everywhere.
 
 Q: Which Urdu digits does it use?
 A: The Eastern Arabic digits used for Urdu, ۰۱۲۳۴۵۶۷۸۹ (U+06F0 to U+06F9), with ٬ and ٫ as separators. Arabic-Indic digits ٠١٢٣٤٥٦٧٨٩ are accepted on input and available with digits: 'arabic'.
@@ -2230,6 +2209,8 @@ A: Open a voucher from Fee vouchers, select Challan and press Print challan. It 
 
 Q: Where are attendance marks and payments saved?
 A: In your browser's localStorage, for the demo. Use "Clear my changes" or "Undo my changes" to reset.
+
+## DevOps & CLI
 
 ### broken-link-checker-cli
 
@@ -2659,6 +2640,14 @@ A: No. Everything outside the Pakistan sections is useful anywhere. The Pakistan
 
 Q: Are the payment gateways endorsed?
 A: No. They are listed so you know where to start. Always read the current merchant terms and API documentation of each provider.
+
+### awesome-pakistani
+
+- Source: https://github.com/asimcreative/awesome-pakistani
+
+### awesome-shopify
+
+- Source: https://github.com/asimcreative/awesome-shopify
 
 ### clean-code-php
 
@@ -3127,3 +3116,397 @@ A: Every PHP sample is linted with php -l, and JSON samples are parsed and valid
 
 Q: Can I use this in my team's onboarding docs or training?
 A: Yes. The handbook is MIT licensed. Keep the copyright notice and a link back to this repository.
+
+## Agent skills
+
+### bookkeeping-skills
+
+- Source: https://github.com/asimcreative/bookkeeping-skills
+- Live page: https://asimcreative.github.io/bookkeeping-skills/
+
+Bookkeeping Skills is a free, open-source collection of 20 agent skills for recording transactions, reconciling accounts, closing the month and handing clean books to an accountant. Each skill is a SKILL.md file that teaches an AI agent one bookkeeping job step by step, with checks, worked examples and the questions to ask before changing anything. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the difference between bookkeeping and accounting?
+A: Bookkeeping is recording and checking the day-to-day transactions so the ledger is complete and reconciled. Accounting builds on that: preparing financial statements, making judgement calls on adjustments, tax returns and advice. These skills cover the bookkeeping side and tell you when to ask an accountant.
+
+Q: How often should I reconcile my bank account?
+A: At least once a month, against each statement, and before any report or tax return is prepared. Busy accounts are easier to keep right if transactions are coded weekly and reconciled monthly.
+
+Q: Should my business use cash or accrual basis?
+A: Cash basis records income and costs when money moves; accrual basis records them when they are earned or incurred. Which one a business may use for tax depends on the country and the size of the business, so ask your accountant. Many owners use accrual for monthly reports because it shows results more fairly.
+
+Q: What is a suspense account and is it bad to have one?
+A: A suspense account holds amounts that cannot be coded yet. It is fine as a short-term holding place, but it should be empty or fully explained at every month-end. A growing suspense balance usually hides errors.
+
+Q: Can an AI agent do my bookkeeping without me checking it?
+A: No. These skills have the agent draft codings, reconciliations and entries and then wait for your approval before posting or changing anything. You stay responsible for the books, and your accountant should review anything that affects tax.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/bookkeeping-skills. Corrections with a source are the most welcome.
+
+### data-analysis-skills
+
+- Source: https://github.com/asimcreative/data-analysis-skills
+- Live page: https://asimcreative.github.io/data-analysis-skills/
+
+Data Analysis Skills is a free, open-source collection of 18 agent skills for framing a question, cleaning data, exploring it, testing ideas and reporting findings honestly. Each skill is a SKILL.md file that tells an AI agent the order of work, the traps that quietly change results, and how to check the answer before anyone acts on it. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What are the main steps of a data analysis?
+A: Frame a question tied to a decision, check where the data came from, clean it with a logged script, explore it, test the ideas that matter, and report the answer with its limits. These skills cover each step, starting with analysis-question-framing.
+
+Q: Should I remove outliers from my data?
+A: Not by default. First find out whether each one is an entry error, a unit mix-up, a test record or a real extreme, then fix, exclude by a written rule, or keep it, and report the result with and without. The outlier-investigation skill walks through this.
+
+Q: Does correlation mean causation?
+A: No. A correlation can come from a confounder, reverse causation, selection or chance. A randomized experiment is the strongest way to show cause; the causal-claim-check skill lists the checks and the wording that fits each level of evidence.
+
+Q: What does a p-value actually tell me?
+A: It says how surprising data like yours would be if there were no real difference. It is not the chance that the result is true, and it says nothing about how large or important the effect is, so always report the effect size and a confidence interval with it.
+
+Q: How long should I run an A/B test?
+A: Long enough to reach the sample size computed in advance from your baseline, the smallest effect worth detecting, the significance level and the power, rounded up to whole weeks. Stopping early when results look good raises false positives; the sample-size-planner skill shows the calculation.
+
+Q: How do I clean data without changing the result by accident?
+A: Keep the raw file untouched, do every step in a script, count rows at each step, and get approval before dropping or merging anything. The messy-data-cleaning skill gives the order of work and a cleaning log template.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/data-analysis-skills. Corrections with a source are the most welcome.
+
+### financial-modeling-skills
+
+- Source: https://github.com/asimcreative/financial-modeling-skills
+- Live page: https://asimcreative.github.io/financial-modeling-skills/
+
+Financial Modeling Skills is a free, open-source collection of 16 agent skills for building and checking financial models: three-statement links, revenue drivers, working capital, debt, scenarios, sensitivity tables, valuation and model review. Each skill is a SKILL.md file that tells an AI agent what to ask first, the order of work, the traps experts watch for and how to prove the numbers are right. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is a three-statement financial model?
+A: It is a forecast where the income statement, balance sheet and cash flow statement are linked, so profit flows into equity, balance sheet changes flow into cash, and cash is calculated rather than forced. A balance sheet that balances in every period is the proof that the links are complete.
+
+Q: Why does my model's balance sheet not balance?
+A: Usually a balance sheet line has no matching cash flow line, a working capital change has the wrong sign, retained earnings are not linked to net income, or an opening balance points to the wrong cell. Looking at the size and pattern of the difference across periods narrows it down quickly.
+
+Q: What is the difference between a scenario and a sensitivity?
+A: A sensitivity moves one or two inputs and shows how an output changes. A scenario changes a set of related drivers together to tell a different but coherent story, such as slower sales with later customer payments.
+
+Q: Should I forecast every cost as a percent of revenue?
+A: No. Only truly variable costs move with revenue. Rent, salaries and most overheads are fixed or step costs, and forecasting them as a percent of revenue makes a downside case look far safer than it is.
+
+Q: How do I avoid circular references from interest in a model?
+A: The simplest way is to charge interest on the opening debt and cash balances, which removes the loop. If you need average balances, turn on iterative calculation and add a breaker switch that can turn the loop off when an error appears.
+
+Q: Can these skills value my company for a sale or for tax?
+A: They teach how to build and check a discounted cash flow model, but a valuation for a transaction, a dispute or a tax filing needs a qualified professional. The skills always present value as a range with its assumptions shown.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/financial-modeling-skills. Corrections with a source are the most welcome.
+
+### freelancing-skills
+
+- Source: https://github.com/asimcreative/freelancing-skills
+- Live page: https://asimcreative.github.io/freelancing-skills/
+
+Freelancing Skills is a free, open-source collection of 19 agent skills for freelancers, covering proposals, rates, quotes, scope of work, contracts, client emails, invoices, disputes and repeat work. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one real freelance job, and makes it ask before it sends anything for you. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I calculate my freelance hourly rate?
+A: Add your monthly personal needs, business costs and savings, adjust for the tax you must set aside, and divide by the hours you can really bill in a year, which is always fewer than the hours you work. That gives a floor rate; your asking rate sits above it and is checked against what similar freelancers charge.
+
+Q: What should a freelance proposal include?
+A: The client's problem in their words in the first line, your closest proof, a short plan specific to the job, one smart question, and a clear next step with a price or a priced first milestone. Keep it short and answer every screening question the client asked.
+
+Q: How do I stop scope creep as a freelancer?
+A: Agree a written scope with checkable deliverables, an out-of-scope list and counted revision rounds before you start. When a new request arrives, compare it to the scope and offer the client a choice: add it for a price and a new date, swap it for something planned, or move it to a later phase.
+
+Q: What do I do when a client does not pay an invoice?
+A: Check the invoice reached the person who pays, then follow up politely in writing on a planned schedule, ask for an expected payment date, and pause work if your agreement allows it. If that fails, options such as the platform's dispute process, mediation or small claims depend on where you are, so check local rules or ask a lawyer.
+
+Q: Do I need a contract for small freelance jobs?
+A: A short written agreement helps even for small jobs, because it records the scope, price, payment terms and who owns the work. On a marketplace the platform's terms cover much of this, and for larger or unusual work a lawyer in your country should review the contract.
+
+Q: Is it legal to send cold emails to find freelance clients?
+A: It depends on the country of the sender and the recipient: some places allow relevant messages to business addresses with a clear opt-out, and others require prior consent. Read your regulator's guidance, identify yourself honestly, write only to published business contacts and stop when someone asks.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/freelancing-skills. Corrections with a source are the most welcome.
+
+### invoicing-skills
+
+- Source: https://github.com/asimcreative/invoicing-skills
+- Live page: https://asimcreative.github.io/invoicing-skills/
+
+Invoicing Skills is a free, open-source collection of 18 agent skills for writing clear invoices, setting payment terms, chasing late payments and keeping a receivables list that adds up. Each skill is a SKILL.md file that tells an AI agent what to ask, the order of work, the common traps and what to check before anything goes to a client. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What should an invoice include?
+A: At least a unique invoice number, the invoice date, the seller's and buyer's legal names and addresses, clear line items with quantities and prices, the total and currency, a due date and payment details. Tax invoices often need more, such as tax numbers and the tax rate and amount, and the exact list depends on the country.
+
+Q: Can I edit an invoice after I have sent it?
+A: The safe practice is no. Issue a credit note that reverses all or part of the original, then a new invoice if needed, so both sets of books stay consistent. Local rules on corrections differ, so check with an accountant.
+
+Q: What does Net 30 mean on an invoice?
+A: It means payment is due within 30 days of the invoice date. Writing the actual due date on the invoice avoids arguments about when the 30 days started.
+
+Q: How often should I send payment reminders?
+A: A common pattern is a note a few days before the due date, one on or just after it, then roughly weekly for about three weeks, before moving to a call and formal steps. Adjust it to your terms and your relationship with the client.
+
+Q: Can I charge a late fee on an overdue invoice?
+A: Usually only if the client agreed to it in the contract or the law gives you that right. Some countries give businesses statutory interest on late business payments, while consumer debts often have stricter limits, so check the rules where you and the client are.
+
+Q: What is an accounts receivable aging report?
+A: It is a list of unpaid invoices grouped by how long they are past due, such as current, 1 to 30, 31 to 60, 61 to 90 and over 90 days. It shows where cash is stuck and which clients to contact first.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/invoicing-skills. Corrections with a source are the most welcome.
+
+### local-seo-skills
+
+- Source: https://github.com/asimcreative/local-seo-skills
+- Live page: https://asimcreative.github.io/local-seo-skills/
+
+Local SEO Skills is a free, open-source collection of 17 agent skills for business profiles, local citations, reviews, map rankings and pages for each service area. Each skill is a SKILL.md file that teaches an AI agent one local search job step by step, inside platform rules, and asks the owner before anything is published or sent. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is local SEO?
+A: Local SEO is the work of helping a business appear when people nearby search for what it offers, mainly in the map results and the local listings. It covers the business profile, consistent name, address and phone across the web, reviews, local links and website pages for each place the business serves.
+
+Q: What decides who ranks in the map pack?
+A: Search engines say local results mainly depend on relevance, distance and prominence. Relevance is how well the profile matches the search, distance is how far the business is from the searcher or the place named, and prominence is how well known the business is, shown by reviews, links and mentions.
+
+Q: Can I use my home address for a service area business?
+A: Usually you can verify a service area business at a home address, but if you do not serve customers there you should hide the address and list the areas you serve instead. Platform rules change, so check the current guidelines for your platform.
+
+Q: Is it allowed to offer a discount for reviews?
+A: Major review platforms forbid rewards for reviews, and in several countries consumer law treats rewarded or fake reviews as deceptive. Ask every customer the same way, without incentives, and check the current rule in your country.
+
+Q: Should I make a page for every city I serve?
+A: Only for areas where you can say something specific and useful, such as real jobs, reviews and local details. Pages that only swap the town name are treated as doorway pages and rarely rank, so smaller areas are better listed on one areas-served page.
+
+Q: Does LocalBusiness schema improve map rankings?
+A: Structured data states your business facts in a form search engines read reliably, but it is not a ranking shortcut and does not by itself put you in the map pack. Keep it accurate and matching the page, and avoid marking up reviews about your own business.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/local-seo-skills. Corrections with a source are the most welcome.
+
+### personal-finance-skills
+
+- Source: https://github.com/asimcreative/personal-finance-skills
+- Live page: https://asimcreative.github.io/personal-finance-skills/
+
+Personal Finance Skills is a free, open-source collection of 15 agent skills for running a household's money: budgets, emergency funds, debt payoff plans, savings goals and the money conversations families find hard. Each skill is a SKILL.md file that tells an AI agent what to ask first, how to work through the numbers, which traps to point out and when to send the person to a licensed adviser. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How much should I keep in an emergency fund?
+A: A common rule of thumb is three to six months of essential costs, such as housing, food, utilities, transport and minimum debt payments. Lean toward the higher end with one income, variable pay or dependants, and start with a smaller starter fund if you have nothing saved yet.
+
+Q: Is the debt snowball or the debt avalanche better?
+A: The avalanche, which pays the highest interest rate first, costs the least interest. The snowball, which pays the smallest balance first, gives earlier wins that help many people keep going. The better method is the one you will stick with, and the debt-payoff-planner skill shows the cost difference for your own debts.
+
+Q: What is a sinking fund?
+A: A sinking fund is money set aside each month for a cost you know is coming but that does not arrive monthly, such as yearly insurance, car servicing or school supplies. Divide the yearly cost by 12 and save that amount each month, so the bill is not a surprise.
+
+Q: How do I budget when my income changes every month?
+A: Put all income into a holding account, pay yourself the same amount each month based on a low month rather than the average, and let good months refill the buffer. Set aside tax from every payment if it is not taken out for you.
+
+Q: Should I save or pay off debt first?
+A: Many people build a small starter emergency fund first, then put extra money toward high-interest debt, then return to the full emergency fund. Without any savings, the next surprise often goes straight back on a card.
+
+Q: Can these skills give me financial advice or move my money?
+A: No. They help you plan, calculate and prepare conversations using your own numbers. The agent never makes payments, transfers money or contacts lenders for you, and points you to a licensed adviser or official source where rules matter.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/personal-finance-skills. Corrections with a source are the most welcome.
+
+### seo-skills
+
+- Source: https://github.com/asimcreative/seo-skills
+- Live page: https://asimcreative.github.io/seo-skills/
+
+SEO Skills is a free, open-source collection of 16 agent skills for keyword research, on-page fixes, content briefs, internal links and reading Search Console data. Each skill is a SKILL.md file that tells your agent what to check first, the order of work, the traps to avoid and how to prove a change helped. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What does average position mean in Google Search Console?
+A: It is the average of your site's topmost position each time it appeared in results, across all the queries and searches in your filter. Read it per query, because a site-wide average mixes very different rankings and can worsen when you start appearing for new, low-ranking queries.
+
+Q: How long does SEO take to show results?
+A: There is no fixed time. Changes are seen only after pages are crawled again, and the effect depends on the competition, the site's history and the size of the change. Measure each change against a baseline over equal periods instead of expecting a set date.
+
+Q: Why is my page crawled but not indexed?
+A: Crawled, currently not indexed means the search engine fetched the page and chose not to index it for now, which often happens with thin, near-duplicate or weakly linked pages. Make the page clearly useful and different, link to it from strong pages, then request indexing once.
+
+Q: Do meta descriptions help ranking?
+A: Google has said meta descriptions are not a ranking factor, but a good one can be shown as the snippet and win clicks. The search engine often writes its own snippet from the page when that matches the query better.
+
+Q: What is keyword cannibalization?
+A: It is when several pages on one site target the same search need and the search engine keeps switching between them, so none ranks as well as one strong page would. Overlap is only a problem when it costs clicks; the fixes are merging, re-targeting, canonicals or changing internal links.
+
+Q: Can these skills guarantee higher rankings?
+A: No. Nobody outside a search engine controls rankings. The skills help an agent find real problems, make careful changes with your approval and measure whether they helped.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/seo-skills. Corrections with a source are the most welcome.
+
+### trading-skills
+
+- Source: https://github.com/asimcreative/trading-skills
+- Live page: https://asimcreative.github.io/trading-skills/
+
+Trading Skills is a free, open-source collection of 18 agent skills for people learning to trade: reading charts, sizing positions, setting loss limits, backtesting fairly and keeping a journal that can be measured. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one trading task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How much should I risk per trade?
+A: There is no single right number. Many educators describe risking a small fixed fraction of the account per trade so that a long losing streak stays survivable; the risk-limits-setup skill shows what a streak of losses costs at different risk levels so you can choose your own.
+
+Q: How do I calculate position size?
+A: Decide the money you accept losing if the stop is hit, then divide it by the loss per unit between entry and stop, including the contract or lot multiplier and costs. Round down to the size your broker allows, and recheck that the loss at the stop stays within your limit.
+
+Q: How many trades do I need to know if a strategy works?
+A: It depends on how spread out the results are. The margin of error on average R per trade shrinks with the square root of the number of trades, so small samples of 20 or 30 trades usually cannot tell a small edge from luck; the trade-statistics-calculator skill shows the range for your own trades.
+
+Q: What is expectancy in trading?
+A: Expectancy is the average result per trade measured in R, where R is the amount risked. It equals win rate times average win plus loss rate times average loss, and it has to stay positive after costs for a method to have made money in the sample tested.
+
+Q: Is paper trading worth it?
+A: It is useful for learning order types, following rules and building a first sample of trades without losing money. It does not reproduce real fills or the stress of real losses, so live results are usually worse, and many people start live with much smaller risk than they plan to use later.
+
+Q: Can these skills tell me what to buy or sell?
+A: No. They do not give trade calls, forecasts or promises of profit, and they never place orders. They help you write, test and follow your own rules, and they tell you to confirm anything involving real money with a licensed professional.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/trading-skills. Corrections with a source are the most welcome.
+
+### urdu-content-skills
+
+- Source: https://github.com/asimcreative/urdu-content-skills
+- Live page: https://asimcreative.github.io/urdu-content-skills/
+
+Urdu Content Skills is a free, open-source collection of 16 agent skills for writing in Urdu and Roman Urdu: posts, video and voice-over scripts, product text, customer messages, translation, proofreading and Urdu websites. Each skill is a SKILL.md file that tells an agent what to ask first, how to get Urdu spelling, grammar and Unicode right, and what to check before anything goes out. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the difference between Urdu script and Roman Urdu?
+A: Urdu script is the right-to-left Perso-Arabic script, usually shown in the Nastaliq style. Roman Urdu is Urdu written in Latin letters, common on phones and social media in Pakistan. These skills handle both and help you choose one per audience and channel.
+
+Q: Is there a standard spelling for Roman Urdu?
+A: No. There is no official Roman Urdu spelling, so people write the same word in several ways. The roman-urdu-style-guide skill helps you choose one spelling per word, write it down as a house style and apply it everywhere.
+
+Q: Why does Urdu search fail when the word is clearly on the page?
+A: Often the text uses Arabic letters that look like Urdu ones, such as Arabic kaf (U+0643) instead of Urdu kaf (U+06A9), or Arabic yeh instead of Urdu yeh. The urdu-unicode-cleanup skill finds and fixes these and includes a small Node.js script.
+
+Q: Which font should I use for Urdu on a website?
+A: Most Pakistani readers expect Nastaliq for body text and headings, while Naskh is clearer at small sizes. Noto Nastaliq Urdu is released under the SIL Open Font License, which allows web use; check the license of any other font before embedding it.
+
+Q: Can these skills translate legal or official documents into Urdu?
+A: They can prepare a working draft and a term list, but contracts, court papers, medical instructions and visa documents need a qualified human translator, and often a certified translation. The skills say so and do not submit anything for you.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/urdu-content-skills. Corrections with a source are the most welcome.
+
+### web-dev-skills
+
+- Source: https://github.com/asimcreative/web-dev-skills
+- Live page: https://asimcreative.github.io/web-dev-skills/
+
+Web Dev Skills is a free, open-source collection of 410 agent skills for web developers. Each skill is a SKILL.md file that teaches a coding agent how to do one real job well, such as adding a column to a live Laravel table, finding why WooCommerce customers cannot check out, or fixing a 502 error in Nginx. The skills use the open Agent Skills format, so they work in Claude Code, Codex, Cursor, GitHub Copilot and other agents that support it.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent loads the instructions only when a task matches.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any assistant.
+
+Q: Should I install all 410 skills?
+A: No. Install the category or the single skills you need. A smaller set is faster and is chosen more accurately.
+
+Q: Are the skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial projects.
+
+Q: Do the skills send my code anywhere?
+A: No. A skill is a text file, and the few helper scripts run on your computer. Your agent and its provider handle your code as they normally do.
+
+Q: How do I update the skills?
+A: Run npx skills update, or /plugin marketplace update web-dev-skills in Claude Code.
+
+Q: Can I suggest a skill?
+A: Yes. Open an issue with the job you want done, or read CONTRIBUTING.md.
