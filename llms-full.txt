@@ -3125,22 +3125,25 @@ A: Yes. The handbook is MIT licensed. Keep the copyright notice and a link back 
 - Source: https://github.com/asimcreative/answer-engine-skills
 - Live page: https://asimcreative.github.io/answer-engine-skills/
 
-Answer Engine Skills is a free, open-source collection of 18 agent skills for getting a website read, understood and cited by AI answer engines. Each skill is a SKILL.md file that walks an agent through one real job, from crawler rules and answer-first rewrites to JSON-LD, llms.txt and citation tracking. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Answer Engine Skills is a free, open-source collection of 18 agent skills for answer engine optimization (AEO), also called generative engine optimization (GEO): getting a website read, understood and cited in AI search answers. Each skill is a SKILL.md file that walks an agent through one real job, from robots.txt rules for AI crawlers and answer-first rewrites to JSON-LD schema markup, llms.txt and AI citation tracking. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
-Q: What is answer engine optimization?
+Q: What is answer engine optimization (AEO)?
 A: Answer engine optimization (AEO) is the work of making pages easy for AI assistants and search answer panels to find, read, quote and cite. It builds on normal SEO: crawlable pages, clear answers near the top, accurate structured data, a consistent brand identity and up-to-date facts.
 
-Q: Does llms.txt help my site get cited by AI?
-A: Nobody can promise that. llms.txt is a proposed convention, not a standard, and each answer engine decides whether to read it. It is most useful for documentation and developer sites, where agents benefit from a curated list of clean pages.
+Q: What is the difference between AEO, GEO and SEO?
+A: SEO is the wider work of getting pages found and ranked in search engines. AEO and GEO (generative engine optimization) are newer names, often used for the same thing, for the part that focuses on being quoted and cited in AI-generated answers. Most of the work overlaps, and none of it replaces a crawlable, accurate site.
+
+Q: How do I get my website cited by AI search engines?
+A: Make sure AI search crawlers are allowed and not blocked by a firewall, put the main text in the raw HTML, answer each question in the first sentence under a matching heading, and keep facts consistent across your site and the pages others write about you. No one can guarantee a citation, so measure with a fixed prompt set over time.
 
 Q: Should I block AI crawlers in robots.txt?
 A: It depends on what you want. Many vendors run separate bots for model training and for search answers, so you can often refuse training while still allowing search. Check each vendor's current crawler documentation before writing rules, and remember that blocking a search crawler removes you from that engine's answers.
 
-Q: Is FAQ schema still worth adding?
-A: Google limited FAQ rich results to a small set of authoritative sites in 2023, so most sites will not see the expandable display. Accurate FAQPage markup that matches visible questions can still help machines read the page, but the visible answers matter more than the markup.
+Q: Does llms.txt help my site get cited by AI?
+A: Nobody can promise that. llms.txt is a proposed convention, not a standard, and each answer engine decides whether to read it. It is most useful for documentation and developer sites, where agents benefit from a curated list of clean pages.
 
-Q: How can I measure whether AI answer engines cite my site?
-A: Use a fixed set of real customer prompts, ask them the same way on a schedule across the engines your audience uses, and record mentions, linked citations and wrong facts. Pair that with an analytics channel for referrals from AI assistants, and keep in mind that both undercount.
+Q: Is FAQ schema still worth adding?
+A: In 2023 Google limited FAQ rich results mainly to well-known government and health sites, so most sites will not see the expandable display. Accurate FAQPage markup that matches the visible questions can still help machines read the page, but the visible answers matter more than the markup.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3159,22 +3162,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/answe
 - Source: https://github.com/asimcreative/bookkeeping-skills
 - Live page: https://asimcreative.github.io/bookkeeping-skills/
 
-Bookkeeping Skills is a free, open-source collection of 20 agent skills for recording transactions, reconciling accounts, closing the month and handing clean books to an accountant. Each skill is a SKILL.md file that teaches an AI agent one bookkeeping job step by step, with checks, worked examples and the questions to ask before changing anything. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Bookkeeping Skills is a free, open-source collection of 20 agent skills for small business bookkeeping: categorising bank transactions, bank reconciliation, journal entries, accruals, payroll entries, sales tax and VAT records, and a month-end close checklist. Each skill is a SKILL.md file that teaches an AI agent one bookkeeping job step by step, with checks, worked examples and the questions to ask before changing anything. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: What is the difference between bookkeeping and accounting?
-A: Bookkeeping is recording and checking the day-to-day transactions so the ledger is complete and reconciled. Accounting builds on that: preparing financial statements, making judgement calls on adjustments, tax returns and advice. These skills cover the bookkeeping side and tell you when to ask an accountant.
+A: Bookkeeping is recording and checking the day-to-day transactions so the ledger is complete and reconciled. Accounting builds on that: financial statements, judgement calls on adjustments, tax returns and advice. These skills cover the bookkeeping side and tell you when to ask an accountant.
+
+Q: How do I do a bank reconciliation?
+A: Start from the closing balance on the bank statement, add deposits in your books that the bank has not shown yet and subtract payments that have not cleared. Then adjust the book balance for fees, interest and other statement items missing from the books. The two adjusted balances must agree to the cent; if they do not, look for a missing, duplicated or wrong-amount entry.
 
 Q: How often should I reconcile my bank account?
 A: At least once a month, against each statement, and before any report or tax return is prepared. Busy accounts are easier to keep right if transactions are coded weekly and reconciled monthly.
 
-Q: Should my business use cash or accrual basis?
-A: Cash basis records income and costs when money moves; accrual basis records them when they are earned or incurred. Which one a business may use for tax depends on the country and the size of the business, so ask your accountant. Many owners use accrual for monthly reports because it shows results more fairly.
+Q: What is the difference between cash and accrual accounting?
+A: Cash basis records income and costs when money moves; accrual basis records them when they are earned or incurred, using invoices, bills and adjustments. Which basis a business may use for tax depends on the country and the size of the business, so ask your accountant. Many owners use accrual for monthly reports because it shows results more fairly.
 
-Q: What is a suspense account and is it bad to have one?
+Q: What is a suspense account in bookkeeping?
 A: A suspense account holds amounts that cannot be coded yet. It is fine as a short-term holding place, but it should be empty or fully explained at every month-end. A growing suspense balance usually hides errors.
 
-Q: Can an AI agent do my bookkeeping without me checking it?
-A: No. These skills have the agent draft codings, reconciliations and entries and then wait for your approval before posting or changing anything. You stay responsible for the books, and your accountant should review anything that affects tax.
+Q: Can AI do my bookkeeping?
+A: An AI agent can draft transaction coding, reconciliations and journal entries, but it should not post them unchecked. These skills have the agent wait for your approval before posting or changing anything. You stay responsible for the books, and your accountant should review anything that affects tax.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3193,25 +3199,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/bookk
 - Source: https://github.com/asimcreative/content-marketing-skills
 - Live page: https://asimcreative.github.io/content-marketing-skills/
 
-Content Marketing Skills is a free, open-source collection of 16 agent skills for planning, producing, spreading and measuring content: strategy documents, audience research, topic clusters, briefs, editorial calendars, repurposing, distribution, refreshes and reports on what content earns. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one content marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Content Marketing Skills is a free, open-source collection of 16 agent skills for content marketing: a content strategy, audience research, topic clusters and pillar pages, content briefs, an editorial calendar, content audits, repurposing, distribution, refreshing old blog posts, reports and content marketing ROI. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one content marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is a content marketing strategy?
+A: A content marketing strategy is a short set of choices: the one business goal content serves, the main reader, the few themes the business can speak on from real experience, the output the team can sustain and how success will be measured. A list of post ideas is not a strategy.
 
 Q: What is a topic cluster?
 A: A topic cluster is a group of pages on one subject: a pillar page that gives the overview and the main decisions, and supporting pages that each answer one specific question in full. They link to each other so readers can go deeper and search engines can see the site covers the subject well.
 
-Q: How often should a business publish content?
-A: As often as the team can sustain with good quality, worked out from real hours per piece rather than a target copied from elsewhere. A steady, smaller output that includes time for updating old pages usually does more than bursts followed by silence.
+Q: How often should a business publish blog posts?
+A: There is no single right number. Publish as often as the team can sustain with good quality, worked out from real hours per piece, and keep time for updating old pages. A steady, smaller output usually does more than bursts followed by silence.
 
 Q: How do you measure content marketing ROI?
 A: Add up the full cost, including staff time, freelancers, tools and promotion, then estimate value from the actions content leads to, your own conversion rates and your margin per customer. Because credit for a sale is uncertain, show a low, middle and high case instead of one number.
 
 Q: Should I delete old blog posts?
-A: Only after checking traffic over a full year, links from other sites, conversions and whether sales or support use the page. Many old posts are better updated or merged into a stronger page with a redirect, and removals should be done in small, reviewed batches with a backup.
+A: Only after checking a full year of traffic, links from other sites, conversions and whether sales or support use the page. Many old posts are better updated, or merged into a stronger page with a permanent redirect, and removals should be done in small, reviewed batches with a backup.
 
 Q: What should a content brief include?
 A: The reader and their situation, the one question the piece answers, what the reader can do afterwards, the angle, required points and proof, sources and experts, links, the call to action and who reviews it. Length should come from what the question needs, not from a word count copied from competitors.
-
-Q: What is content repurposing?
-A: Repurposing turns one strong source piece, such as a guide, webinar or report, into other formats adapted to each channel, like a newsletter issue, short clips or a checklist. It works when each version is rewritten for its readers and the rights to quotes, images and guest material are checked first.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3230,25 +3236,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/conte
 - Source: https://github.com/asimcreative/crypto-research-skills
 - Live page: https://asimcreative.github.io/crypto-research-skills/
 
-Crypto Research Skills is a free, open-source collection of 17 agent skills for checking a crypto token or project: reading the whitepaper, testing the tokenomics and unlocks, checking the team, reading the contract and liquidity on chain, and spotting scams. Each skill is a SKILL.md file that tells an AI agent what to find out first, what to check on chain, which traps to avoid and how to report what it found. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Crypto Research Skills is a free, open-source collection of 17 agent skills for crypto research and token due diligence: checking whether a token is a scam or a honeypot, reading its contract, liquidity lock and top holders on chain, testing tokenomics, FDV and unlocks, and vetting the whitepaper, audit and team. Each skill is a SKILL.md file that tells an AI agent what to find out first, what to check on chain, which traps to avoid and how to report what it found. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I research a crypto token before buying?
+A: Confirm the real contract address from official sources, then check what the contract owner can do, whether liquidity is locked, who holds the supply and when locked tokens unlock. After that, read the whitepaper, audit and team claims against what the chain and public records show. These skills walk an agent through each step and write it up as a dated, sourced note.
+
+Q: How can I tell if a token is a honeypot?
+A: A honeypot lets you buy but blocks or heavily taxes selling, usually through a blocklist, a pause switch, a sell tax with no cap or transfer rules that treat chosen wallets differently. Read the verified contract for those functions and who controls them, and treat scanner results as a second opinion. If the owner can still change fees or the blocklist, a clean result today can change tomorrow.
 
 Q: What is the difference between market cap and fully diluted value?
 A: Market cap is the circulating supply times the price. Fully diluted value is the maximum supply times the price, so it includes tokens that are still locked or not yet issued. A big gap between the two means a lot of supply has yet to reach the market.
 
-Q: Does renounced ownership mean a token contract is safe?
-A: No. Renouncing removes only the powers guarded by the owner check. Other roles, a proxy admin that can upgrade the code, or hard-coded special addresses can still exist, so the contract and its admin settings need to be read in full.
-
-Q: Is a locked liquidity pool proof that a token cannot be rugged?
-A: No. A lock protects only the share of liquidity it covers and only until its end date, and it should be checked on chain rather than trusted from a badge. The token contract can still allow minting, blocked sells or high sell taxes.
+Q: How do I check if a token's liquidity is locked?
+A: Find who holds the pool's LP tokens or position NFT on the block explorer. If they sit in a locker contract, open that contract and read the amount, the share of the pool it covers and the unlock date; if they sit in a team wallet, the liquidity can be removed at any time. A lock badge on a website is not proof.
 
 Q: Does an audit mean a crypto project is safe?
-A: An audit is one firm's review of specific code at one moment. Check that it is listed on the auditor's own site, that it covers the contracts actually deployed, and which findings were left open. It lowers some risks and removes none.
+A: No. An audit is one firm's review of specific code at one moment. Check that it is listed on the auditor's own site, that it covers the contracts actually deployed, and which findings were left open; it lowers some risks and removes none.
 
-Q: How can I tell if a crypto token's trading volume is fake?
-A: Compare reported volume with order book depth and spread. Very high volume next to thin depth, flat volume around the clock, repeated trade sizes and volume concentrated on obscure exchanges are common signs of wash trading.
-
-Q: Can these skills tell me which crypto to buy?
-A: No. They help you research and understand risk, and they leave the decision to you. For decisions that matter to your finances, talk to a licensed adviser where you live.
+Q: How do I revoke token approvals in my wallet?
+A: Look up your public address in the block explorer's approval checker or a trusted approval tool, then revoke the spenders you do not recognise or no longer use. Each revoke is a transaction you sign yourself and usually costs a network fee. If your seed phrase was exposed, revoking is not enough: move your funds to a new wallet.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3267,25 +3273,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/crypt
 - Source: https://github.com/asimcreative/data-analysis-skills
 - Live page: https://asimcreative.github.io/data-analysis-skills/
 
-Data Analysis Skills is a free, open-source collection of 18 agent skills for framing a question, cleaning data, exploring it, testing ideas and reporting findings honestly. Each skill is a SKILL.md file that tells an AI agent the order of work, the traps that quietly change results, and how to check the answer before anyone acts on it. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Data Analysis Skills is a free, open-source collection of 18 agent skills for data analysis: cleaning messy CSV and Excel data, exploratory data analysis (EDA), choosing a statistical test, reading A/B test results, checking SQL queries and spreadsheets, and writing up findings honestly. Each skill is a SKILL.md file that tells an AI agent the order of work, the traps that quietly change results, and how to check the answer before anyone acts on it. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
-Q: What are the main steps of a data analysis?
+Q: What are the steps of data analysis?
 A: Frame a question tied to a decision, check where the data came from, clean it with a logged script, explore it, test the ideas that matter, and report the answer with its limits. These skills cover each step, starting with analysis-question-framing.
+
+Q: Which statistical test should I use to compare two groups?
+A: It depends on the outcome and the design: Welch's t-test for a numeric outcome in two independent groups, a paired t-test when the same units are measured twice, and a chi-square or Fisher's exact test for yes-or-no outcomes. Whatever the test, report the effect size and a confidence interval, not only the p-value; the hypothesis-test-chooser skill has the full table.
+
+Q: What does a p-value actually tell you?
+A: It says how surprising data like yours would be if there were no real difference. It is not the chance that the result is true, and it says nothing about how large or important the effect is, so report the effect size and a confidence interval with it.
+
+Q: How do you handle missing data in a dataset?
+A: First find out why values are missing, because that decides what is safe: dropping rows is fine only when gaps are random, while filling with the mean shrinks spread and can bias results. Check whether the answer changes between methods; the missing-data-handling skill walks through the options.
 
 Q: Should I remove outliers from my data?
 A: Not by default. First find out whether each one is an entry error, a unit mix-up, a test record or a real extreme, then fix, exclude by a written rule, or keep it, and report the result with and without. The outlier-investigation skill walks through this.
 
-Q: Does correlation mean causation?
-A: No. A correlation can come from a confounder, reverse causation, selection or chance. A randomized experiment is the strongest way to show cause; the causal-claim-check skill lists the checks and the wording that fits each level of evidence.
-
-Q: What does a p-value actually tell me?
-A: It says how surprising data like yours would be if there were no real difference. It is not the chance that the result is true, and it says nothing about how large or important the effect is, so always report the effect size and a confidence interval with it.
-
 Q: How long should I run an A/B test?
-A: Long enough to reach the sample size computed in advance from your baseline, the smallest effect worth detecting, the significance level and the power, rounded up to whole weeks. Stopping early when results look good raises false positives; the sample-size-planner skill shows the calculation.
-
-Q: How do I clean data without changing the result by accident?
-A: Keep the raw file untouched, do every step in a script, count rows at each step, and get approval before dropping or merging anything. The messy-data-cleaning skill gives the order of work and a cleaning log template.
+A: Until it reaches the sample size computed in advance from your baseline, the smallest effect worth detecting, the significance level and the power, rounded up to whole weeks. Stopping early when results look good raises false positives; the sample-size-planner skill shows the calculation.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3304,13 +3310,13 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/data-
 - Source: https://github.com/asimcreative/email-marketing-skills
 - Live page: https://asimcreative.github.io/email-marketing-skills/
 
-Email Marketing Skills is a free, open-source collection of 17 agent skills for growing and running an email list: signup forms, welcome sequences, newsletters, deliverability, segmentation, list cleaning and campaign reports. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one email marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Email Marketing Skills is a free, open-source collection of 17 agent skills for email marketing: signup forms and double opt-in, welcome and launch sequences, abandoned cart emails, newsletters, subject lines, SPF, DKIM and DMARC setup, fixing emails that go to spam, list cleaning, segmentation, A/B tests and campaign reports. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one email marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: Why are my marketing emails going to spam?
 A: The usual causes are missing or failing SPF, DKIM and DMARC, a list with old, bought or unconfirmed addresses, high complaint or bounce rates, and sudden jumps in volume. Mailbox providers judge mostly by sender reputation and how recipients react, so fixing the list and authentication matters more than changing words in the subject line.
 
-Q: Is open rate still a reliable email metric?
-A: Not on its own. Some mail apps load messages and tracking pixels automatically for privacy, which counts as an open even if nobody read the email. Use clicks, replies, conversions and revenue as the main measures, and treat opens as a rough signal.
+Q: What is a good email open rate?
+A: There is no single good number, because published averages differ by source, industry and year, and privacy features in some mail apps now count automatic opens. Compare each campaign with your own list's recent results for the same type of email, and judge success mainly by clicks, replies and sales.
 
 Q: Should I use single or double opt-in?
 A: Double opt-in grows the list more slowly but keeps out typos, fake addresses and bot signups, and it gives a timestamped record of consent. It is the safer choice for public forms and for lists that include people in places with strict consent rules.
@@ -3319,7 +3325,7 @@ Q: Do I need SPF, DKIM and DMARC to send newsletters?
 A: In practice, yes. Large mailbox providers publish requirements for bulk senders that include authentication and a DMARC record, and unauthenticated mail is more likely to be filtered. Check each provider's current sender guidelines, since the details change.
 
 Q: Should I delete inactive email subscribers?
-A: Usually you suppress them rather than delete them, after a short re-engagement campaign gives them a chance to stay. Mailing people who never engage hurts inbox placement, while keeping a suppression record stops them being imported back by mistake.
+A: Usually you suppress them rather than delete them, after a short re-engagement campaign gives them a chance to stay. Mailing people who never engage hurts inbox placement, while a suppression record stops them being imported back by mistake. Delete records when a deletion request or your data rules require it.
 
 Q: Can I buy an email list for marketing?
 A: It is a bad idea. In many countries, marketing email to people who never agreed to hear from you breaks anti-spam or privacy law, and bought lists often contain dead addresses and spam traps that damage your sender reputation. Grow the list through your own signup forms instead.
@@ -3341,25 +3347,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/email
 - Source: https://github.com/asimcreative/financial-modeling-skills
 - Live page: https://asimcreative.github.io/financial-modeling-skills/
 
-Financial Modeling Skills is a free, open-source collection of 16 agent skills for building and checking financial models: three-statement links, revenue drivers, working capital, debt, scenarios, sensitivity tables, valuation and model review. Each skill is a SKILL.md file that tells an AI agent what to ask first, the order of work, the traps experts watch for and how to prove the numbers are right. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Financial Modeling Skills is a free, open-source collection of 16 agent skills for building and checking financial models in Excel or Google Sheets: three-statement models, DCF valuation, 13-week cash flow forecasts, revenue and headcount forecasts, debt schedules, scenario and sensitivity analysis, and model review. Each skill is a SKILL.md file that tells an AI agent what to ask first, the order of work, the traps experts watch for and how to prove the numbers are right. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: What is a three-statement financial model?
 A: It is a forecast where the income statement, balance sheet and cash flow statement are linked, so profit flows into equity, balance sheet changes flow into cash, and cash is calculated rather than forced. A balance sheet that balances in every period is the proof that the links are complete.
 
-Q: Why does my model's balance sheet not balance?
-A: Usually a balance sheet line has no matching cash flow line, a working capital change has the wrong sign, retained earnings are not linked to net income, or an opening balance points to the wrong cell. Looking at the size and pattern of the difference across periods narrows it down quickly.
+Q: Why does my balance sheet not balance in my financial model?
+A: Usually a balance sheet line has no matching cash flow line, a working capital change has the wrong sign, retained earnings are not linked to net income, or an opening balance points to the wrong cell. The size and pattern of the difference across periods narrow it down quickly; never fix it by plugging cash.
 
-Q: What is the difference between a scenario and a sensitivity?
-A: A sensitivity moves one or two inputs and shows how an output changes. A scenario changes a set of related drivers together to tell a different but coherent story, such as slower sales with later customer payments.
+Q: How do you calculate terminal value in a DCF?
+A: Two common ways: perpetuity growth, final-year free cash flow x (1 + g) / (WACC - g), and exit multiple, a final-year metric such as EBITDA x a multiple. Compute both, check the multiple implied by the growth method and the growth implied by the multiple, and keep growth below the discount rate. A valuation for a sale, a dispute or a tax filing needs a qualified professional.
 
-Q: Should I forecast every cost as a percent of revenue?
-A: No. Only truly variable costs move with revenue. Rent, salaries and most overheads are fixed or step costs, and forecasting them as a percent of revenue makes a downside case look far safer than it is.
+Q: What is a 13-week cash flow forecast?
+A: It is a weekly forecast of actual receipts and payments for about the next quarter, used to see whether a business can pay its bills, payroll and debt service. Each week the past week is replaced with actual bank movements and a new week is added at the end.
 
-Q: How do I avoid circular references from interest in a model?
-A: The simplest way is to charge interest on the opening debt and cash balances, which removes the loop. If you need average balances, turn on iterative calculation and add a breaker switch that can turn the loop off when an error appears.
+Q: How do I avoid a circular reference from interest in Excel?
+A: The simplest way is to charge interest on the opening debt and cash balances, which removes the loop. If you need average balances, turn on iterative calculation and add a circuit breaker cell that can switch the loop off when an error appears.
 
-Q: Can these skills value my company for a sale or for tax?
-A: They teach how to build and check a discounted cash flow model, but a valuation for a transaction, a dispute or a tax filing needs a qualified professional. The skills always present value as a range with its assumptions shown.
+Q: What is the difference between scenario analysis and sensitivity analysis?
+A: Sensitivity analysis moves one or two inputs and shows how an output changes. Scenario analysis changes a set of related drivers together to tell a different but coherent story, such as slower sales with later customer payments.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3378,25 +3384,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/finan
 - Source: https://github.com/asimcreative/forex-trading-skills
 - Live page: https://asimcreative.github.io/forex-trading-skills/
 
-Forex Trading Skills is a free, open-source collection of 17 agent skills for learning and practising currency trading with clear rules and honest numbers. Each skill is a SKILL.md file that teaches an AI agent one forex job, such as pip value, lot sizing, session times, spread and swap costs, news risk or a written trading plan. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Forex Trading Skills is a free, open-source collection of 17 agent skills for forex trading, from pip value and lot size calculation to margin, swap, spreads, trading session times, news risk, broker checks, a written trading plan and a trade journal. Each skill is a SKILL.md file that teaches an AI agent one forex job, shows the arithmetic, uses your own broker's figures and leaves every order to you. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: What is a pip in forex?
-A: A pip is a standard unit of price movement for a currency pair. For most pairs it is 0.0001, and for pairs quoted in Japanese yen it is 0.01. Many platforms show one more digit, a tenth of a pip, so check which one your platform calls a point.
+A: A pip is the standard unit of price movement for a currency pair: 0.0001 for most pairs and 0.01 for pairs quoted in Japanese yen. Many platforms show one more digit, a tenth of a pip often called a pipette or point, so check which one your platform means before you count pips.
 
-Q: How much is a standard lot in forex?
-A: By common convention a standard lot is 100,000 units of the base currency, a mini lot 10,000 and a micro lot 1,000. Brokers can differ, so read the contract size on your broker's instrument page before sizing a trade.
+Q: How do I calculate lot size in forex?
+A: Divide the money you accept losing at the stop by the stop distance in pips times the pip value of one lot, with spread and commission added, then round down to your broker's lot step. For example, risking 30 USD with a 40 pip stop on EUR/USD in a USD account (10 USD per pip for a 100,000 unit lot) gives 30 / 400 = 0.075, so 0.07 lot before costs.
 
-Q: How do I calculate lot size from my risk?
-A: Decide the money you accept losing at the stop, then divide it by the stop distance in pips times the pip value of one lot, including costs. Round the result down to your broker's lot step so the risk rule still holds.
+Q: What time does the forex market open?
+A: Spot forex trades around the clock on weekdays, from Monday morning in Sydney (Sunday evening in Europe and the Americas) to the Friday close in New York. Sessions have no official bell and daylight saving moves them, so convert from each city's local time for the actual date and check your broker's own trading hours.
 
 Q: What is swap or rollover in forex?
-A: Swap is the overnight financing a broker credits or charges when a position is held past its daily rollover. It reflects the interest rate gap between the two currencies plus the broker's markup, and rates change often, so read them in your platform's instrument details.
+A: Swap is the overnight financing a broker credits or charges when a position is held past its daily rollover. It reflects the interest rate gap between the two currencies plus the broker's markup, many brokers charge three nights on one weekday, and rates change often, so read them in your platform's instrument details.
 
-Q: Is margin the same as risk?
-A: No. Margin is the deposit the broker holds while a position is open, and risk is what you lose if your stop is hit. A small margin can control a large position, so check the loss at your stop and the stop-out level, not only the margin.
+Q: What is margin in forex and what does 1:500 mean?
+A: Margin is the deposit a broker holds while a position is open, and 1:500 means that deposit is 1/500 (0.2%) of the position value. Margin is not your risk: a small deposit can control a large position, so check the loss at your stop and the stop-out level, and check the limits your regulator sets for retail clients.
 
-Q: Is forex trading legal everywhere?
-A: No. Rules on retail forex trading, offshore brokers and sending money abroad differ by country. Check your national financial regulator and central bank rules, and ask a licensed adviser if you are unsure.
+Q: How do I check if a forex broker is regulated?
+A: Find the legal entity name in your account agreement, then search for that entity and its licence number on the regulator's own website, reached without links from the broker. Check that the web addresses and phone numbers on the register match the ones you use, and read the regulator's warning list for clone firms. Rules on retail forex differ by country, so start with your own national regulator.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3415,19 +3421,19 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/forex
 - Source: https://github.com/asimcreative/freelancing-skills
 - Live page: https://asimcreative.github.io/freelancing-skills/
 
-Freelancing Skills is a free, open-source collection of 19 agent skills for freelancers, covering proposals, rates, quotes, scope of work, contracts, client emails, invoices, disputes and repeat work. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one real freelance job, and makes it ask before it sends anything for you. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Freelancing Skills is a free, open-source collection of 19 agent skills for freelancers: write proposals and cover letters, calculate your hourly rate, quote a project, write a scope of work, review a contract, handle scope creep, chase unpaid invoices and turn clients into retainers. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one real freelance job, and makes it ask before it sends anything for you. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: How do I calculate my freelance hourly rate?
-A: Add your monthly personal needs, business costs and savings, adjust for the tax you must set aside, and divide by the hours you can really bill in a year, which is always fewer than the hours you work. That gives a floor rate; your asking rate sits above it and is checked against what similar freelancers charge.
+A: Add your monthly personal needs, business costs and savings, gross that up for the tax you must set aside, and divide by the hours you can really bill in a year, which is always fewer than the hours you work. That gives a floor rate; your asking rate sits above it and is checked against what freelancers with similar proof charge.
 
-Q: What should a freelance proposal include?
-A: The client's problem in their words in the first line, your closest proof, a short plan specific to the job, one smart question, and a clear next step with a price or a priced first milestone. Keep it short and answer every screening question the client asked.
+Q: How do I write a freelance proposal that gets replies?
+A: Open with the client's problem in their words, then your closest proof, a short plan specific to the job, one smart question, and a clear next step with a price or a priced first milestone. Keep it short, follow any instruction in the post, and answer every screening question.
 
 Q: How do I stop scope creep as a freelancer?
 A: Agree a written scope with checkable deliverables, an out-of-scope list and counted revision rounds before you start. When a new request arrives, compare it to the scope and offer the client a choice: add it for a price and a new date, swap it for something planned, or move it to a later phase.
 
-Q: What do I do when a client does not pay an invoice?
-A: Check the invoice reached the person who pays, then follow up politely in writing on a planned schedule, ask for an expected payment date, and pause work if your agreement allows it. If that fails, options such as the platform's dispute process, mediation or small claims depend on where you are, so check local rules or ask a lawyer.
+Q: What should I do if a client does not pay my invoice?
+A: Check the invoice reached the person who pays, then follow up politely in writing on a planned schedule, ask for an expected payment date, and pause work if your agreement allows it. If that fails, options such as the platform's dispute process, mediation or small claims depend on where you are and have deadlines, so check local rules or ask a lawyer.
 
 Q: Do I need a contract for small freelance jobs?
 A: A short written agreement helps even for small jobs, because it records the scope, price, payment terms and who owns the work. On a marketplace the platform's terms cover much of this, and for larger or unusual work a lawyer in your country should review the contract.
@@ -3452,19 +3458,19 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/freel
 - Source: https://github.com/asimcreative/invoicing-skills
 - Live page: https://asimcreative.github.io/invoicing-skills/
 
-Invoicing Skills is a free, open-source collection of 18 agent skills for writing clear invoices, setting payment terms, chasing late payments and keeping a receivables list that adds up. Each skill is a SKILL.md file that tells an AI agent what to ask, the order of work, the common traps and what to check before anything goes to a client. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Invoicing Skills is a free, open-source collection of 18 agent skills for creating invoices, setting payment terms, sending payment reminder emails, correcting invoices with credit notes and managing accounts receivable. Each skill is a SKILL.md file that tells an AI agent what to ask, the order of work, the common traps and what to check before anything goes to a client. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: What should an invoice include?
-A: At least a unique invoice number, the invoice date, the seller's and buyer's legal names and addresses, clear line items with quantities and prices, the total and currency, a due date and payment details. Tax invoices often need more, such as tax numbers and the tax rate and amount, and the exact list depends on the country.
+A: At least a unique invoice number, the invoice date, the seller's and buyer's names and addresses, clear line items with quantities and prices, the total and currency, a due date and payment details. A tax invoice often needs more, such as tax numbers and the rate and amount of tax, and the exact list depends on the country, so check your tax authority's guidance.
 
-Q: Can I edit an invoice after I have sent it?
-A: The safe practice is no. Issue a credit note that reverses all or part of the original, then a new invoice if needed, so both sets of books stay consistent. Local rules on corrections differ, so check with an accountant.
+Q: How do I correct an invoice I already sent?
+A: Do not edit or delete the sent invoice. Issue a credit note that reverses all or part of it, then a new invoice with a new number if needed, so your books and the client's stay consistent. Local correction rules differ, so check with an accountant.
 
 Q: What does Net 30 mean on an invoice?
 A: It means payment is due within 30 days of the invoice date. Writing the actual due date on the invoice avoids arguments about when the 30 days started.
 
-Q: How often should I send payment reminders?
-A: A common pattern is a note a few days before the due date, one on or just after it, then roughly weekly for about three weeks, before moving to a call and formal steps. Adjust it to your terms and your relationship with the client.
+Q: How do I politely ask a client to pay an overdue invoice?
+A: Send a short email that names the invoice number, amount and due date, attaches the invoice again and asks whether anything is blocking payment. Follow up about once a week, then call, and only mention a consequence that your contract allows and you will really take.
 
 Q: Can I charge a late fee on an overdue invoice?
 A: Usually only if the client agreed to it in the contract or the law gives you that right. Some countries give businesses statutory interest on late business payments, while consumer debts often have stricter limits, so check the rules where you and the client are.
@@ -3489,25 +3495,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/invoi
 - Source: https://github.com/asimcreative/local-seo-skills
 - Live page: https://asimcreative.github.io/local-seo-skills/
 
-Local SEO Skills is a free, open-source collection of 17 agent skills for business profiles, local citations, reviews, map rankings and pages for each service area. Each skill is a SKILL.md file that teaches an AI agent one local search job step by step, inside platform rules, and asks the owner before anything is published or sent. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Local SEO Skills is a free, open-source collection of 17 agent skills for local SEO: setting up and optimizing a Google Business Profile, ranking in the Google Maps local pack, building citations, getting more reviews and replying to them, and writing location and service area pages. Each skill is a SKILL.md file that teaches an AI agent one local search job step by step, inside platform rules, and asks the owner before anything is published or sent. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: What is local SEO?
-A: Local SEO is the work of helping a business appear when people nearby search for what it offers, mainly in the map results and the local listings. It covers the business profile, consistent name, address and phone across the web, reviews, local links and website pages for each place the business serves.
+A: Local SEO is the work of helping a business appear when people nearby search for what it offers, mainly in the map results and the local pack. It covers the business profile, consistent name, address and phone across the web, reviews, local links and website pages for each place the business serves.
 
-Q: What decides who ranks in the map pack?
-A: Search engines say local results mainly depend on relevance, distance and prominence. Relevance is how well the profile matches the search, distance is how far the business is from the searcher or the place named, and prominence is how well known the business is, shown by reviews, links and mentions.
+Q: How do I get my business to show up on Google Maps?
+A: Create or claim a Google Business Profile, verify it, choose the most specific primary category, and fill in real hours, services and photos. After that, consistent listings, steady reviews and a matching page on your website help, but people far from your location will still see closer businesses first.
 
-Q: Can I use my home address for a service area business?
-A: Usually you can verify a service area business at a home address, but if you do not serve customers there you should hide the address and list the areas you serve instead. Platform rules change, so check the current guidelines for your platform.
+Q: What decides who ranks in the Google map pack?
+A: Google says local results mainly depend on relevance, distance and prominence. Relevance is how well the profile matches the search, distance is how far the business is from the searcher or the place named, and prominence is how well known the business is, shown by reviews, links and mentions.
 
-Q: Is it allowed to offer a discount for reviews?
-A: Major review platforms forbid rewards for reviews, and in several countries consumer law treats rewarded or fake reviews as deceptive. Ask every customer the same way, without incentives, and check the current rule in your country.
+Q: How do I get more Google reviews?
+A: Ask every customer, at the moment the job is done, with a direct review link sent to their own phone or email. Do not offer discounts or gifts for reviews or ask only happy customers: platforms forbid it, and in several countries consumer law treats rewarded or fake reviews as deceptive.
 
-Q: Should I make a page for every city I serve?
-A: Only for areas where you can say something specific and useful, such as real jobs, reviews and local details. Pages that only swap the town name are treated as doorway pages and rarely rank, so smaller areas are better listed on one areas-served page.
+Q: Can I use my home address for a Google Business Profile?
+A: A service area business can usually verify at a home address, but if customers are not served there the address should be hidden and the areas served listed instead. Platform rules change, so check the current guidelines before you set it up.
 
-Q: Does LocalBusiness schema improve map rankings?
-A: Structured data states your business facts in a form search engines read reliably, but it is not a ranking shortcut and does not by itself put you in the map pack. Keep it accurate and matching the page, and avoid marking up reviews about your own business.
+Q: Why was my Google Business Profile suspended?
+A: Common causes are keywords added to the business name, an address that is a virtual office or mailbox, a hidden-address rule broken, or many edits at once. Fix the cause first, gather proof that the business is real, and submit one appeal through the official form instead of creating a new listing.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3526,25 +3532,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/local
 - Source: https://github.com/asimcreative/options-learning-skills
 - Live page: https://asimcreative.github.io/options-learning-skills/
 
-Options Learning Skills is a free, open-source collection of 19 agent skills for learning how options work, from a single contract to spreads, the Greeks, assignment and the risks of selling. Each skill is a SKILL.md file that teaches an agent to explain one topic in plain words, with checkable arithmetic, worked examples and questions that test understanding. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Options Learning Skills is a free, open-source collection of 19 agent skills for learning options trading as a beginner: how calls and puts work, how to read an options chain, payoff diagrams, the Greeks (delta, gamma, theta and vega), implied volatility, covered calls, cash-secured puts, vertical spreads, assignment and expiration. Each skill is a SKILL.md file that teaches an agent to explain one topic in plain words, with checkable arithmetic, worked examples and questions that test understanding. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: What is the difference between a call option and a put option?
 A: A call gives the buyer the right to buy the underlying at the strike price until expiry. A put gives the buyer the right to sell it at the strike. The seller of either option takes the matching obligation in return for the premium.
 
-Q: How much can I lose buying an option?
-A: When you buy a call or a put, the most you can lose is the premium you paid plus fees, and that full loss is a common outcome if the option expires out of the money. Remember that the premium shown is usually per share, so multiply by the contract multiplier.
+Q: How much can you lose buying options?
+A: When you buy a call or a put, the most you can lose is the premium you paid plus fees, and losing all of it is a common outcome when an option expires out of the money. The premium shown is usually per share, so multiply it by the contract multiplier (often 100) to get the money at risk.
 
-Q: Why is selling options riskier than buying them?
+Q: Is selling options riskier than buying them?
 A: A seller receives a fixed premium but takes on an obligation whose loss can be much larger. A short call without the shares has no upper limit on its loss, and a short put can lose almost the full strike value if the underlying falls to zero.
 
 Q: What are the option Greeks in simple terms?
-A: Delta is how much the option moves for a small move in the underlying. Gamma is how fast delta changes. Theta is the value lost per day from time passing, and vega is the change for a one point move in implied volatility.
+A: Delta is how much the option price moves for a small move in the underlying. Gamma is how fast delta changes. Theta is the value lost per day from time passing, and vega is the change in price for a one point move in implied volatility.
 
-Q: What does it mean when an option is assigned?
-A: Assignment means the seller is required to fulfil the contract because a holder exercised. For a physically settled stock option, the seller of a call delivers shares at the strike and the seller of a put buys shares at the strike.
+Q: What happens when an option is assigned?
+A: Assignment means the seller must fulfil the contract because a holder exercised. For a physically settled stock option, the seller of a call delivers shares at the strike and the seller of a put buys shares at the strike; for a cash-settled option, money changes hands instead.
 
-Q: Can these skills tell me which options to trade?
-A: No. They teach how options work and help check the arithmetic of a position. They never recommend trades or place orders, and you should talk with a licensed professional before trading real money.
+Q: What is IV crush in options?
+A: IV crush is the drop in implied volatility, and so in option premiums, that often follows a scheduled event such as an earnings report once the uncertainty has passed. A buyer can be right about the direction of the move and still lose money if the fall in implied volatility outweighs the gain.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3563,25 +3569,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/optio
 - Source: https://github.com/asimcreative/paid-ads-skills
 - Live page: https://asimcreative.github.io/paid-ads-skills/
 
-Paid Ads Skills is a free, open-source collection of 19 agent skills for planning, running and fixing search and social ad campaigns: account structure, keywords and negatives, ad copy and creative, audiences, budgets, conversion tracking and weekly optimisation. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one paid ads task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Paid Ads Skills is a free, open-source collection of 19 agent skills for PPC and paid social: planning, running and fixing Google Ads, Microsoft Ads, Meta (Facebook and Instagram) and other ad campaigns. They cover account audits, keyword research and negative keywords, ad copy and creative, audience targeting, bidding strategy, budgets and break-even ROAS, conversion tracking, shopping feeds, retargeting and weekly optimisation. Each skill is a SKILL.md file in the open Agent Skills format, so it works in Claude Code, Codex, Cursor and other agents.
 
-Q: How much should I spend on ads?
+Q: How much should I spend on Google Ads or Facebook ads?
 A: Start from what a customer is worth, not from a round number. Work out your break-even cost per sale from order value and gross margin, then set a budget that can buy enough conversions for the platform to learn, with a fixed test amount and a stop rule you can afford to lose.
 
 Q: What is a good ROAS?
 A: It depends on your margin. Break-even ROAS is one divided by your gross margin, so a business with a 40% margin breaks even at a ROAS of 2.5 on the first order, and needs more than that to make a profit.
 
-Q: Why do ad platform conversions not match my sales?
+Q: Why do Google Ads and Meta conversions not match my sales?
 A: Each platform counts the conversions it believes it caused, with its own attribution window, so several platforms often claim the same sale. Consent choices and blocked tracking can also hide some conversions. Judge profit with total ad spend against sales from your own backend.
 
-Q: What are negative keywords?
-A: Negative keywords stop your search ads from showing for searches that contain certain words, such as jobs, free or a service you do not offer. You find them in the search terms report and add them at the account, campaign or ad group level after checking they do not block keywords you want.
+Q: What are negative keywords in Google Ads?
+A: Negative keywords stop your search ads from showing for searches that contain certain words, such as jobs or a service you do not offer. You find them in the search terms report and add them at the account, campaign or ad group level after checking they do not block keywords you want.
 
-Q: How long should I run an ad test?
+Q: Should I use broad match keywords?
+A: Broad match can work when conversion tracking is reliable, bidding is automated toward conversions and someone reads the search terms report every week. Without those, start your core keywords on exact and phrase match.
+
+Q: How long should I run an ad A/B test?
 A: Decide before launch: at least one full week, and until each version has the number of conversions you set in advance. Stopping as soon as one version looks ahead produces many false winners.
-
-Q: Can these skills run my ad account for me?
-A: They guide an agent through planning, checking and reporting. Any change that spends money, launches ads, uploads customer data or submits an appeal waits for your approval.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3600,13 +3606,16 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/paid-
 - Source: https://github.com/asimcreative/personal-finance-skills
 - Live page: https://asimcreative.github.io/personal-finance-skills/
 
-Personal Finance Skills is a free, open-source collection of 15 agent skills for running a household's money: budgets, emergency funds, debt payoff plans, savings goals and the money conversations families find hard. Each skill is a SKILL.md file that tells an AI agent what to ask first, how to work through the numbers, which traps to point out and when to send the person to a licensed adviser. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Personal Finance Skills is a free, open-source collection of 15 agent skills for budgeting and personal finance: a monthly budget that balances, a debt payoff plan (snowball or avalanche), an emergency fund, savings goals, net worth and the money conversations families find hard. Each skill is a SKILL.md file that tells an AI agent what to ask first, how to work through the numbers, which traps to point out and when to send the person to a licensed adviser. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: How much should I keep in an emergency fund?
 A: A common rule of thumb is three to six months of essential costs, such as housing, food, utilities, transport and minimum debt payments. Lean toward the higher end with one income, variable pay or dependants, and start with a smaller starter fund if you have nothing saved yet.
 
 Q: Is the debt snowball or the debt avalanche better?
-A: The avalanche, which pays the highest interest rate first, costs the least interest. The snowball, which pays the smallest balance first, gives earlier wins that help many people keep going. The better method is the one you will stick with, and the debt-payoff-planner skill shows the cost difference for your own debts.
+A: The avalanche, which pays the highest interest rate first, usually costs the least interest. The snowball, which pays the smallest balance first, gives earlier wins that help many people keep going. The better method is the one you will stick with, and the debt-payoff-planner skill shows the cost difference for your own debts.
+
+Q: What is the 50/30/20 budget rule?
+A: It splits take-home pay into about 50% for needs, 30% for wants and 20% for savings and extra debt payments. It is a rough starting point, not a standard: where housing is expensive, needs alone can take more than half, and the split should follow your real numbers.
 
 Q: What is a sinking fund?
 A: A sinking fund is money set aside each month for a cost you know is coming but that does not arrive monthly, such as yearly insurance, car servicing or school supplies. Divide the yearly cost by 12 and save that amount each month, so the bill is not a surprise.
@@ -3616,9 +3625,6 @@ A: Put all income into a holding account, pay yourself the same amount each mont
 
 Q: Should I save or pay off debt first?
 A: Many people build a small starter emergency fund first, then put extra money toward high-interest debt, then return to the full emergency fund. Without any savings, the next surprise often goes straight back on a card.
-
-Q: Can these skills give me financial advice or move my money?
-A: No. They help you plan, calculate and prepare conversations using your own numbers. The agent never makes payments, transfers money or contacts lenders for you, and points you to a licensed adviser or official source where rules matter.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3637,25 +3643,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/perso
 - Source: https://github.com/asimcreative/seo-skills
 - Live page: https://asimcreative.github.io/seo-skills/
 
-SEO Skills is a free, open-source collection of 16 agent skills for keyword research, on-page fixes, content briefs, internal links and reading Search Console data. Each skill is a SKILL.md file that tells your agent what to check first, the order of work, the traps to avoid and how to prove a change helped. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+SEO Skills is a free, open-source collection of 16 SEO agent skills for keyword research, on-page SEO audits, content briefs, internal linking, fixing pages not indexed and reading Google Search Console. Each skill is a SKILL.md file that tells your agent what to check first, the order of work, the traps to avoid and how to prove a change helped. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: What does average position mean in Google Search Console?
-A: It is the average of your site's topmost position each time it appeared in results, across all the queries and searches in your filter. Read it per query, because a site-wide average mixes very different rankings and can worsen when you start appearing for new, low-ranking queries.
+A: It is the average of your site's topmost position each time it appeared in results, across all the queries and searches in your filter. Read it per query, because a site-wide average mixes very different rankings and can get worse when you start appearing for new, low-ranking queries.
+
+Q: Why does Search Console say crawled, currently not indexed?
+A: It means Google fetched the page and chose not to index it for now, which often happens with thin, near-duplicate or weakly linked pages. Make the page clearly useful and different, link to it from strong pages, then request indexing once.
+
+Q: How do I fix keyword cannibalization?
+A: First confirm it is real: the same intent, and a cost such as two URLs swapping for the query in Search Console. Then merge the weaker page into the stronger one with a 301 redirect, re-target one page to a different need, or point internal links at the page you want to rank.
+
+Q: Do meta descriptions affect SEO rankings?
+A: Google has said meta descriptions are not a ranking factor, but a good one can be shown as the snippet and win clicks. Google often writes its own snippet from the page when that matches the query better.
+
+Q: How do I get my content into AI Overviews?
+A: Google's documentation says the same SEO practices apply and no special markup or file is needed. Make sure the page is indexed and allows snippets, answer the question plainly under a matching heading, and back facts with sources; nobody can guarantee being cited.
 
 Q: How long does SEO take to show results?
-A: There is no fixed time. Changes are seen only after pages are crawled again, and the effect depends on the competition, the site's history and the size of the change. Measure each change against a baseline over equal periods instead of expecting a set date.
-
-Q: Why is my page crawled but not indexed?
-A: Crawled, currently not indexed means the search engine fetched the page and chose not to index it for now, which often happens with thin, near-duplicate or weakly linked pages. Make the page clearly useful and different, link to it from strong pages, then request indexing once.
-
-Q: Do meta descriptions help ranking?
-A: Google has said meta descriptions are not a ranking factor, but a good one can be shown as the snippet and win clicks. The search engine often writes its own snippet from the page when that matches the query better.
-
-Q: What is keyword cannibalization?
-A: It is when several pages on one site target the same search need and the search engine keeps switching between them, so none ranks as well as one strong page would. Overlap is only a problem when it costs clicks; the fixes are merging, re-targeting, canonicals or changing internal links.
-
-Q: Can these skills guarantee higher rankings?
-A: No. Nobody outside a search engine controls rankings. The skills help an agent find real problems, make careful changes with your approval and measure whether they helped.
+A: There is no fixed time. Changes show only after pages are crawled again, and the effect depends on the competition, the site's history and the size of the change. Measure each change against a baseline over equal periods instead of expecting a set date.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3674,25 +3680,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/seo-s
 - Source: https://github.com/asimcreative/social-media-skills
 - Live page: https://asimcreative.github.io/social-media-skills/
 
-Social Media Skills is a free, open-source collection of 16 agent skills for running social media accounts: planning posts, adapting them to each platform, writing captions and hooks, replying to the community and reporting each month. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one social media job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Social Media Skills is a free, open-source collection of 16 agent skills for social media marketing and management: a content calendar and content pillars, captions, hooks, hashtags, carousels, cross-posting, replies to comments and DMs, crisis statements and a monthly social media report. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one social media job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: How often should I post on social media?
-A: As often as your team can keep up with good posts and replies for months, not weeks. Platforms publish their own guidance and it changes, so start from your real hours, hold a steady rhythm and adjust using your own results.
+A: As often as your team can keep up good posts and replies for months, not weeks. Platforms publish their own guidance and it changes, so start from the hours you really have, hold a steady rhythm and adjust using your own results.
 
 Q: What are content pillars?
 A: Content pillars are three to five recurring topics an account posts about, each tied to something the audience needs and something the business can prove. They make planning faster because every idea either fits a pillar or is dropped.
 
-Q: How many hashtags should I use?
-A: There is no fixed number that works everywhere. How much hashtags matter differs by platform and changes over time, so check each platform's current creator guidance and use a few specific, on-topic tags rather than many generic ones.
+Q: How many hashtags should I use on Instagram?
+A: There is no fixed number that works everywhere, and platform advice on hashtags changes over time. Check the platform's current creator guidance and use a few specific, on-topic tags, and put the words people search for in the caption and on-screen text too.
 
-Q: Should I delete negative comments?
-A: Not if they are honest criticism. Reply calmly, fix what you can and move details to a private message. Hide or remove only comments that break your published rules, such as hate, threats, spam, scams or personal data.
+Q: How do you respond to negative comments on social media?
+A: Reply in public, calmly and quickly, with a specific apology or correction, then move order or account details to a private message. Do not delete honest criticism; hide or remove only comments that break your published rules, such as hate, threats, spam, scams or personal data.
 
 Q: Can I repost a customer's photo if they tagged my brand?
-A: A tag is not permission. Ask the creator for permission for the specific use, credit them, and keep a record of their reply, especially before using their content in ads or on your website.
+A: A tag is not permission. Ask the creator for permission for the specific use, credit them, and keep a record of their reply, and ask again before using it in ads or on your website.
 
-Q: What should a monthly social media report include?
-A: A short headline on the month's goal and result, a few goal and health metrics with stated definitions, the top and bottom posts with reasons, community activity, paid results kept separate from organic, and three decisions for next month.
+Q: How do you calculate engagement rate?
+A: Divide a post's engagements (reactions, comments, shares and saves) by its reach, its views or the follower count, then multiply by 100. The three methods give different numbers, so state which one you use and never compare rates worked out in different ways.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3711,25 +3717,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/socia
 - Source: https://github.com/asimcreative/startup-finance-skills
 - Live page: https://asimcreative.github.io/startup-finance-skills/
 
-Startup Finance Skills is a free, open-source collection of 17 agent skills for founders who run the numbers of an early-stage company: runway and burn, cash forecasts, unit economics, budgets, fundraising documents, cap tables, SAFEs and term sheets. Each skill is a SKILL.md file that teaches an agent what to collect first, how to calculate step by step, the traps that make startup numbers wrong and what to check before anything reaches an investor or a board. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Startup Finance Skills is a free, open-source collection of 17 agent skills for founders who run the numbers of an early-stage company: a runway calculator, burn rate, a 13-week cash flow forecast, SaaS metrics, CAC and LTV, an operating budget, cap tables, SAFE conversion, dilution, term sheets, investor updates and board packs. Each skill is a SKILL.md file that teaches an agent what to collect first, how to calculate step by step with worked examples, the traps that make startup numbers wrong and what to check before anything reaches an investor or a board. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: How do you calculate startup runway?
-A: Take cash you can actually use (bank balance minus money you must hold or refund) and project it month by month with planned costs and contracted revenue, then find the month it drops below the minimum balance you want to keep. Dividing cash by last month's burn is a quick check, but it hides hires, annual bills and late payments.
+A: Take cash you can actually use (bank balance minus money you must hold or refund) and project it month by month with planned costs and contracted revenue, then find the month it drops below the minimum balance you want to keep. Dividing cash by average monthly net burn is a quick check, but it hides new hires, annual bills and late payments.
 
 Q: What is the difference between gross burn and net burn?
-A: Gross burn is all the operating cash a company pays out in a month. Net burn is gross burn minus cash received from customers and other operating income. Fundraising proceeds and loans are financing, so they are not subtracted.
+A: Gross burn is all the operating cash a company pays out in a month. Net burn is gross burn minus cash received from customers and other operating income. Money from fundraising and loans is financing, so it is not subtracted.
 
 Q: What is the difference between pre-money and post-money valuation?
-A: Pre-money is the value agreed for the company before the new investment; post-money is pre-money plus the new money. A new investor's ownership is their investment divided by the post-money valuation, as long as the option pool and any conversions are counted inside the pre-money.
+A: Pre-money is the value agreed for the company before the new investment; post-money is pre-money plus the new money. A new investor owns their investment divided by the post-money valuation, as long as the option pool increase and any SAFE conversions are counted inside the pre-money.
 
 Q: How does a SAFE convert into shares?
-A: At a priced round, a SAFE usually converts at the lower of a price set by its valuation cap and a price set by its discount to the round price. The exact share count depends on whether the cap is pre-money or post-money and on how the document defines the company's capitalisation, so read the signed document.
+A: At a priced round, a SAFE usually converts at whichever price gives the holder more shares: the price set by its valuation cap or the round price less its discount. The share count depends on whether the cap is pre-money or post-money and on how the signed document defines the company capitalization, so always work from the document itself.
 
 Q: What does a 1x non-participating liquidation preference mean?
-A: When the company is sold, the investor can take either the amount they invested or their percentage of the sale as if they held common shares, whichever is larger, but not both. Participating preferred takes its money back and then also shares in what is left.
+A: When the company is sold, the investor takes either the amount they invested or their percentage of the sale as if they held common shares, whichever is larger, but not both. Participating preferred takes its money back and then also shares in what is left.
 
-Q: How big should an option pool be?
-A: Size it from the hires you plan before the next round, with a grant range for each level and a reserve, rather than from a fixed percentage. A pool larger than the plan needs dilutes founders for hires that may never happen, especially when it is added inside the pre-money.
+Q: What is a 13-week cash flow forecast?
+A: It is a week-by-week view of the bank balance for the next quarter, built from named customer receipts and payments on their real due dates. It shows a cash shortfall in a specific week, such as a payroll date, that a monthly runway model averages away.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3748,22 +3754,22 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/start
 - Source: https://github.com/asimcreative/stock-research-skills
 - Live page: https://asimcreative.github.io/stock-research-skills/
 
-Stock Research Skills is a free, open-source collection of 18 agent skills for researching a listed company: reading the annual report, checking the balance sheet and cash flow, calculating ratios, taking earnings call notes and learning valuation basics. Each skill is a SKILL.md file that tells an AI agent what to gather first, the order of work, the traps to avoid and how to check the result. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Stock Research Skills is a free, open-source collection of 18 agent skills for fundamental analysis of stocks: how to read an annual report or 10-K, analyse the balance sheet and cash flow, calculate ratios such as ROE and ROIC, take earnings call notes, and value a company with P/E, EV/EBITDA or a simple DCF. Each skill is a SKILL.md file that tells an AI agent what to gather first, the order of work, the traps to avoid and how to check the result, and none of them gives buy or sell calls. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
-Q: What is fundamental analysis of a stock?
-A: Fundamental analysis studies the business behind a share: what it sells, how profitable it is, how much cash it produces, how much it owes and what the market price implies. Its main sources are the company's own filings, such as the annual report and interim reports.
+Q: How do I do fundamental analysis of a stock?
+A: Start with the company's own filings, such as the annual report (Form 10-K in the US) from its investor relations page or the regulator's filing system. Learn how the business makes money, then check revenue growth and margins, cash flow, debt and share count, and only then compare the share price with what the business earns.
 
-Q: Where do I find a company's annual report?
-A: On the company's investor relations page, and in the official filing system of the regulator or stock exchange where it is listed. In the US the yearly filing is the Form 10-K; other countries use their own names and systems.
+Q: What is a good P/E ratio?
+A: There is no single good P/E. It depends on the industry, growth, debt, interest rates and where the business is in its cycle, so compare it with the company's own history and close peers, and check whether it uses statutory or adjusted earnings. A low P/E at peak profits can be a value trap.
 
 Q: What is the difference between P/E and EV/EBITDA?
-A: P/E compares the share price with earnings per share, so it looks only at shareholders. EV/EBITDA compares enterprise value (market value plus debt and other claims, minus cash) with operating earnings before depreciation, so it looks at the whole business regardless of how it is financed.
+A: P/E compares the share price with earnings per share, so it looks only at shareholders. EV/EBITDA compares enterprise value (market value plus debt and other claims, minus cash) with operating earnings before depreciation and amortisation, so it looks at the whole business regardless of how it is financed.
 
-Q: Why can reported profit differ from cash flow?
-A: Profit records revenue and costs when they are earned or incurred, while cash flow records when money actually moves. Customers paying late, inventory building up, non-cash charges and capitalised costs all open a gap between the two.
+Q: How do you calculate free cash flow?
+A: The common simple version is cash from operations minus capital expenditure, including spending on intangible assets. There is no single official definition, so write down the one you use; for IFRS reporters also subtract lease payments, which sit in financing cash flow, so companies that lease and own assets compare fairly.
 
 Q: Is a DCF valuation accurate?
-A: A discounted cash flow estimate is only as good as its assumptions, and small changes in the discount rate or long-term growth move the result a lot. It is most useful for seeing which assumptions matter and what the current price seems to assume, not for a precise value.
+A: A discounted cash flow estimate is only as good as its assumptions, and small changes in the discount rate or terminal growth move the result a lot. It is most useful for seeing which assumptions matter and what growth the current price implies, not for a precise value.
 
 Q: Can these skills tell me which stocks to buy?
 A: No. They teach a research process and help organise evidence, but they make no buy or sell recommendations. Investment decisions are yours, and personal advice should come from a licensed adviser.
@@ -3785,25 +3791,25 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/stock
 - Source: https://github.com/asimcreative/trading-skills
 - Live page: https://asimcreative.github.io/trading-skills/
 
-Trading Skills is a free, open-source collection of 18 agent skills for people learning to trade: reading charts, sizing positions, setting loss limits, backtesting fairly and keeping a journal that can be measured. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one trading task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Trading Skills is a free, open-source collection of 18 agent skills for learning to trade with a plan: a position size calculator, risk management and daily loss limits, stop loss placement, backtesting without look-ahead bias, paper trading and a trading journal you can measure in R. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one trading task, for stocks, forex, futures or crypto. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: How much should I risk per trade?
-A: There is no single right number. Many educators describe risking a small fixed fraction of the account per trade so that a long losing streak stays survivable; the risk-limits-setup skill shows what a streak of losses costs at different risk levels so you can choose your own.
+A: There is no single right number; it depends on your account, your method and how much you can afford to lose. Many educators describe risking a small fixed fraction of the account per trade so that a long losing streak stays survivable, and the risk-limits-setup skill shows what a run of losses costs at each level so you can choose your own.
 
 Q: How do I calculate position size?
-A: Decide the money you accept losing if the stop is hit, then divide it by the loss per unit between entry and stop, including the contract or lot multiplier and costs. Round down to the size your broker allows, and recheck that the loss at the stop stays within your limit.
+A: Decide the money you accept losing if the stop is hit, then divide it by the loss per unit between entry and stop, including the contract or lot multiplier and costs. Round down to the size your broker allows, and check that the loss at the stop stays within your limit.
 
-Q: How many trades do I need to know if a strategy works?
-A: It depends on how spread out the results are. The margin of error on average R per trade shrinks with the square root of the number of trades, so small samples of 20 or 30 trades usually cannot tell a small edge from luck; the trade-statistics-calculator skill shows the range for your own trades.
+Q: Where should I put my stop loss?
+A: Put it at the price that proves your trade idea wrong, such as beyond the swing low or the far edge of the level the trade depends on, plus a small buffer for normal noise and spread. Then size the trade from that distance; do not move the stop closer just to trade a bigger size.
 
 Q: What is expectancy in trading?
-A: Expectancy is the average result per trade measured in R, where R is the amount risked. It equals win rate times average win plus loss rate times average loss, and it has to stay positive after costs for a method to have made money in the sample tested.
+A: Expectancy is the average result per trade measured in R, where R is the amount risked. It equals win rate times average win plus loss rate times average loss (with the average loss as a negative number), and it has to stay positive after costs, over a large enough sample, before it says anything about a method.
+
+Q: How do I backtest a trading strategy without fooling myself?
+A: Write exact rules before looking at results, use data that includes delisted instruments, fill signals at the next bar with realistic costs, and keep an out-of-sample period you look at only once. Record how many variants you tried, because testing many and keeping the best one makes luck look like an edge.
 
 Q: Is paper trading worth it?
 A: It is useful for learning order types, following rules and building a first sample of trades without losing money. It does not reproduce real fills or the stress of real losses, so live results are usually worse, and many people start live with much smaller risk than they plan to use later.
-
-Q: Can these skills tell me what to buy or sell?
-A: No. They do not give trade calls, forecasts or promises of profit, and they never place orders. They help you write, test and follow your own rules, and they tell you to confirm anything involving real money with a licensed professional.
 
 Q: What are agent skills?
 A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
@@ -3822,10 +3828,13 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/tradi
 - Source: https://github.com/asimcreative/urdu-content-skills
 - Live page: https://asimcreative.github.io/urdu-content-skills/
 
-Urdu Content Skills is a free, open-source collection of 16 agent skills for writing in Urdu and Roman Urdu: posts, video and voice-over scripts, product text, customer messages, translation, proofreading and Urdu websites. Each skill is a SKILL.md file that tells an agent what to ask first, how to get Urdu spelling, grammar and Unicode right, and what to check before anything goes out. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+Urdu Content Skills is a free, open-source collection of 16 agent skills for Urdu content writing and translation: English to Urdu and Urdu to English translation, Roman Urdu to Urdu script, Roman Urdu spelling, Urdu proofreading, social media posts, video and voice-over scripts, product descriptions, customer messages, Urdu subtitles and Urdu website localization. Each skill is a SKILL.md file that tells an agent what to ask first, how to get Urdu spelling, grammar and Unicode right, and what to check before anything goes out. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
 
 Q: What is the difference between Urdu script and Roman Urdu?
 A: Urdu script is the right-to-left Perso-Arabic script, usually shown in the Nastaliq style. Roman Urdu is Urdu written in Latin letters, common on phones and social media in Pakistan. These skills handle both and help you choose one per audience and channel.
+
+Q: How do I convert Roman Urdu to Urdu script correctly?
+A: Convert by word, not by letter: many Urdu sounds have two to four letters (for example س ص ث for s), so "zaroor" must become ضرور and not زرور. The roman-urdu-to-urdu-script skill does this and lists names and doubtful words for a native reader to confirm.
 
 Q: Is there a standard spelling for Roman Urdu?
 A: No. There is no official Roman Urdu spelling, so people write the same word in several ways. The roman-urdu-style-guide skill helps you choose one spelling per word, write it down as a house style and apply it everywhere.
