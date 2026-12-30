@@ -4,12 +4,15 @@ Allow: /
 Sitemap: https://asimcreative.github.io/sitemap.xml
 Sitemap: https://asimcreative.github.io/answer-engine-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/asimcreative.github.io/sitemap.xml
+Sitemap: https://asimcreative.github.io/bakery-preorder-board/sitemap.xml
 Sitemap: https://asimcreative.github.io/bookkeeping-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/cafe-loyalty-card/sitemap.xml
 Sitemap: https://asimcreative.github.io/content-marketing-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/crypto-research-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/data-analysis-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/email-marketing-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/financial-modeling-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/food-delivery-dispatch/sitemap.xml
 Sitemap: https://asimcreative.github.io/forex-trading-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/freelancing-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/invoicing-skills/sitemap.xml
@@ -17,9 +20,11 @@ Sitemap: https://asimcreative.github.io/local-seo-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/options-learning-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/paid-ads-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/personal-finance-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/restaurant-qr-ordering/sitemap.xml
 Sitemap: https://asimcreative.github.io/seo-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/social-media-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/startup-finance-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/stock-research-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/table-reservation-book/sitemap.xml
 Sitemap: https://asimcreative.github.io/trading-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/urdu-content-skills/sitemap.xml

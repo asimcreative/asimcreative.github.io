@@ -6,6 +6,7 @@
 - All repositories: https://github.com/asimcreative?tab=repositories
 - Live demo directory: https://asimcreative.github.io/
 - Every agent skill in one searchable list: https://asimcreative.github.io/skills/
+- Free business app demos with videos: https://asimcreative.github.io/apps/
 - Full text with each project's FAQ: https://asimcreative.github.io/llms-full.txt
 - Licences: MIT for most code, GPL-2.0-or-later for WordPress plugins and themes; see each repository
 
@@ -3887,3 +3888,187 @@ A: Run npx skills update, or /plugin marketplace update web-dev-skills in Claude
 
 Q: Can I suggest a skill?
 A: Yes. Open an issue with the job you want done, or read CONTRIBUTING.md.
+
+## Business app demos
+
+### bakery-preorder-board
+
+- Source: https://github.com/asimcreative/bakery-preorder-board
+- Live page: https://asimcreative.github.io/bakery-preorder-board/
+
+Bakery Pre-order Board is a free, open-source cake and bakery pre-order system that lets customers order for a pickup day and time from their phone, while the bakers see one bake list for each day and the counter sees which orders are ready. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does a cake pre-order system work?
+A: Customers choose what they want and a pickup day and time ahead of time. The bakery sees every order for each day in one list, bakes to that list and has the order ready at the time the customer picked.
+
+Q: Can customers write a message on the cake?
+A: Yes. Products marked for writing have a box for up to 30 letters. The writing shows on the bake list, the order and the pickup card, so the decorator and the counter see the same words.
+
+Q: How do pickup time slots stop the bakery from getting too many orders?
+A: You set the slot length and how many orders each slot can take in Settings. When a slot has that many orders it shows as full and customers pick another time.
+
+Q: Can I take an advance payment for big cake orders?
+A: You can record an advance and how it was paid, cash or bank transfer, on each order. The demo does not take online or card payments; it keeps a record of money staff have received.
+
+Q: Can the bakery stop taking orders for one item?
+A: Yes. Turn off Taking orders for a product on the products screen and it shows as not taking orders on the customer screen at once.
+
+Q: Is Bakery Pre-order Board free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### cafe-loyalty-card
+
+- Source: https://github.com/asimcreative/cafe-loyalty-card
+- Live page: https://asimcreative.github.io/cafe-loyalty-card/
+
+Cafe Loyalty Card is a free, open-source digital stamp card for cafes and coffee shops that lets staff add a stamp for each visit by the customer's phone number, gives a free item after a set number of stamps and shows the owner who the regulars are. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does a digital stamp card work?
+A: Instead of a paper card, the stamps are saved against the customer's phone number. Staff type the number at the counter and add a stamp for the visit, and the customer can open their card on their phone at any time.
+
+Q: Do customers need to install an app?
+A: No. The customer card is a normal web page. In this demo the customer opens it by typing their phone number.
+
+Q: How do I stop staff from adding extra stamps?
+A: The counter warns when the same card was stamped within a set number of hours, and every stamp is listed with its time on the card and in the report. In a real setup each staff member would also have their own account.
+
+Q: Can I change how many stamps earn a free item?
+A: Yes. Set it in Settings, from 3 to 20. Cards keep the stamps they already have, and each free item uses up the number of stamps that was set when it was given.
+
+Q: Can I see who my regular customers are?
+A: Yes. The regulars report lists the customers with the most visits in the last 7, 30 or 90 days, and the customers list has a Regulars filter. You choose how many visits in 30 days make someone a regular.
+
+Q: Can I message customers who stopped coming?
+A: The report and the customers list show who has not visited for a set number of days, and you can download the list as a CSV. The demo does not send messages itself.
+
+Q: Is Cafe Loyalty Card free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### food-delivery-dispatch
+
+- Source: https://github.com/asimcreative/food-delivery-dispatch
+- Live page: https://asimcreative.github.io/food-delivery-dispatch/
+
+Food Delivery Dispatch is a free, open-source delivery dispatch board for restaurants that shows every incoming delivery order, lets you assign a rider and follows each order from cooking to the customer's door. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: What is a delivery dispatch system for a restaurant?
+A: It is a screen that shows every delivery order and who is taking it. Staff see which orders are cooking, which are ready and waiting for a rider, and which are on the way, so no order is forgotten and riders are sent in a sensible order.
+
+Q: How do riders get their orders?
+A: When dispatch assigns an order, it shows on that rider's phone in the rider app with the address, the customer's number and the amount to collect. In this demo the rider app works in the same browser; a real setup needs a small server so each rider's phone gets the order.
+
+Q: How is the delivery time worked out?
+A: Each order records when it was placed, ready, picked up and delivered. Order to door is the time from placed to delivered, and the report splits it into kitchen, waiting for a rider and road time, and compares it with the promised time you set.
+
+Q: Does it track riders on a map?
+A: No. There is no GPS or map in this demo. The board shows each rider's status and orders, and the rider taps Picked up and Delivered, which gives the times for the report.
+
+Q: How does it handle cash on delivery?
+A: The rider app shows the amount to collect. After delivery the cash is counted against the rider, and when the rider hands it in, staff tap Take cash on the riders screen to record it.
+
+Q: Can I set my own delivery areas and fees?
+A: Yes. On the settings screen you add areas with a rough distance and your own delivery fee, and the customer picks their area when ordering. The demo fees and menu prices are made up.
+
+Q: Is Food Delivery Dispatch free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### restaurant-qr-ordering
+
+- Source: https://github.com/asimcreative/restaurant-qr-ordering
+- Live page: https://asimcreative.github.io/restaurant-qr-ordering/
+
+Restaurant QR Ordering is a free, open-source QR code menu and table ordering system that lets guests order from their table, call a waiter and ask for the bill on their phone, while the kitchen sees each order at once. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does QR code table ordering work?
+A: Each table has its own QR code. Scanning it opens the menu on the guest's phone with the table number set, so the order reaches the kitchen with the right table and no waiter has to write it down.
+
+Q: Do guests need to install an app to order?
+A: No. The QR code opens a normal web page in the phone's browser. Guests do not install anything or make an account.
+
+Q: Can I make QR codes for my own tables?
+A: Yes. The QR codes screen makes one code per table. Put your own menu address in the Menu address box, then print the cards.
+
+Q: Does it take online payments?
+A: No. The guest picks cash or bank transfer when asking for the bill, and staff tap Paid once they have received the money. There is no card payment in this demo.
+
+Q: Can the kitchen hear when a new order comes in?
+A: Yes. Turn on sound on the kitchen or tables screen and it plays a short chime for each new order or call. Browsers only allow sound after a tap, so it starts off.
+
+Q: How do I add service charge or tax to the bill?
+A: Enter the percent in Settings on the menu screen. Both are worked out on the item subtotal. The rules differ by place, so check the rate that applies to you.
+
+Q: Is Restaurant QR Ordering free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### table-reservation-book
+
+- Source: https://github.com/asimcreative/table-reservation-book
+- Live page: https://asimcreative.github.io/table-reservation-book/
+
+Table Reservation Book is a free, open-source restaurant table booking system where guests pick a day, time and party size on their phone, and the host sees the whole day by table and time. The host seats guests, adds walk-ins and marks no-shows in one tap. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does an online table reservation system work?
+A: Guests choose a day, time and party size on a web page. The system only offers times when a table that fits is free, holds that table for the booking, and shows it to the host on the day view.
+
+Q: How does it stop two guests getting the same table?
+A: Each table can hold only one booking at a time. A new booking, a move or a walk-in is checked against every booking on that table, and the screen refuses one that overlaps.
+
+Q: How do I deal with no-shows?
+A: After the booking time, the host taps No-show. The table is free again at once, and the next time that phone number books, the host sees how many times it did not come.
+
+Q: Can it take walk-in guests too?
+A: Yes. Tap Walk-in, choose the party size and pick one of the free tables. It shows if a table has a booking later, so a walk-in does not block it.
+
+Q: Can guests book a table without installing an app?
+A: Yes. The booking page is a normal web page that works in the phone's browser. Guests do not install anything or make an account.
+
+Q: Does it take deposits or payments online?
+A: No. You can set a deposit for large groups, and staff mark it as received in cash or by bank transfer. There are no card payments in this demo.
+
+Q: Is Table Reservation Book free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
