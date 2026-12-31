@@ -3195,6 +3195,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/bookkeeping-skills. Corrections with a source are the most welcome.
 
+### brand-strategy-skills
+
+- Source: https://github.com/asimcreative/brand-strategy-skills
+- Live page: https://asimcreative.github.io/brand-strategy-skills/
+
+Brand Strategy Skills is a free, open-source collection of 17 agent skills for brand strategy: a brand discovery interview, competitor analysis, buyer personas, a positioning statement, a messaging framework, a brand voice guide, business name ideas with trademark and domain checks, taglines, a logo design brief and brand guidelines. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the common traps and the checks for one brand task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is a brand strategy?
+A: A brand strategy is the set of decisions about who the business serves, what customers compare it with and why they should choose it, and how it looks and sounds as a result. In practice it covers positioning, audience, messaging, voice, name and visual identity, written down so everyone applies them the same way.
+
+Q: How do I write a brand positioning statement?
+A: Name the target customer and their need, the category they would file you under, the one benefit you deliver better than the alternatives, and the proof. A common template is: For <customer> who <need>, <brand> is the <category> that <difference>; unlike <alternative>, we <proof>. Then swap in a competitor's name: if the sentence still fits, it is not a real difference.
+
+Q: How do I check if a business name is trademarked?
+A: Search the official trademark register of every country where you will trade, for the exact name and for similar spellings and sounds, in the classes that cover your goods and services, and include pending applications. A free domain or a registered company name does not mean the name is free to use as a brand. A quick screen only rules names out; a trademark attorney should clear the finalists.
+
+Q: What should brand guidelines include?
+A: For a small business: a one-line description of the brand, logo versions with clear space and minimum size, colour codes for screen and print with text pairs that pass a contrast check, one or two fonts with fallbacks, image examples, a short voice summary and real examples of the rules applied.
+
+Q: What is the difference between brand voice and tone?
+A: Voice is the brand's personality in writing and stays the same everywhere. Tone is how that voice adjusts to the moment: warmer in a complaint reply, plainer in an error message, lighter in a launch post.
+
+Q: When should a business rebrand?
+A: When the brand itself is the problem: a name that limits growth, a trademark conflict, a merger, or a look far behind the market. If sales are down because of product, price or channel, a new logo will not fix it, so choose the smallest change that solves the real problem.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/brand-strategy-skills. Corrections with a source are the most welcome.
+
+### cold-outreach-skills
+
+- Source: https://github.com/asimcreative/cold-outreach-skills
+- Live page: https://asimcreative.github.io/cold-outreach-skills/
+
+Cold Outreach Skills is a free, open-source collection of 15 agent skills for cold email and B2B outreach: defining an ideal customer profile, building a lawful prospect list, researching accounts, writing personalized first lines, subject lines and follow-up sequences, setting up SPF, DKIM and DMARC, fixing emails that go to spam, and checking CAN-SPAM, GDPR and CASL rules. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one outreach task, for founders, freelancers and sales teams. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: Is cold emailing legal?
+A: It depends mainly on where the recipient is. The US allows commercial email without prior consent if each message meets CAN-SPAM conditions such as a postal address and a working opt-out, while Canada and several EU countries require consent, and the UK treats companies and sole traders differently. Check the official regulator for each recipient country and ask a lawyer before sending at volume.
+
+Q: How many cold emails can I send per day without going to spam?
+A: There is no safe number that fits every sender. It depends on the domain's age and authentication, the list quality and the mailbox provider, so start low on a warmed-up mailbox, raise volume in small steps, and stop raising it as soon as bounces, complaints or spam placement go up.
+
+Q: How many follow-up emails should I send after no reply?
+A: Many teams use three to five touches in total over a few weeks, with growing gaps and each message adding something new. Stop at once for any reply, opt-out or bounce, and treat "not interested" as an opt-out.
+
+Q: What is a good reply rate for cold email?
+A: There is no universal benchmark: it varies with market, offer, list quality and region, and published figures are rarely measured the same way. Compare your own segments and past campaigns on replies, positive replies and meetings, and treat small samples as hints, not proof.
+
+Q: Do I need SPF, DKIM and DMARC for cold email?
+A: Yes. Large mailbox providers publish sender requirements that include SPF and DKIM authentication and a DMARC record aligned with the From domain, and they have tightened them in recent years. Check each provider's current sender guidelines before launch.
+
+Q: Should I send cold email from my main domain?
+A: Many teams use a second domain so that a reputation problem does not affect invoices and customer mail, but it must clearly belong to the same company. Either way, set up SPF, DKIM and DMARC, warm up slowly and keep daily volume modest.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/cold-outreach-skills. Corrections with a source are the most welcome.
+
 ### content-marketing-skills
 
 - Source: https://github.com/asimcreative/content-marketing-skills
@@ -3232,6 +3306,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/content-marketing-skills. Corrections with a source are the most welcome.
 
+### copywriting-skills
+
+- Source: https://github.com/asimcreative/copywriting-skills
+- Live page: https://asimcreative.github.io/copywriting-skills/
+
+Copywriting Skills is a free, open-source collection of 17 agent skills for copywriting: copy briefs, customer research, value propositions, headlines, landing page copy, product descriptions, calls to action, pricing pages, UX microcopy, meta descriptions, A/B tests and clarity edits. Each skill is a SKILL.md file that teaches an AI agent the questions to ask, the order of work, the traps and the checks for one copywriting job, and it never invents testimonials, numbers or guarantees. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the difference between a feature and a benefit in copywriting?
+A: A feature is what the product is or does, such as nightly bank sync. A benefit is what that changes for the reader, such as numbers that are right when a client asks for a quote. Strong copy usually leads with the benefit and gives the feature as the reason to believe it.
+
+Q: How long should a landing page be?
+A: As long as the reader needs to make the decision. A free signup from a warm ad can work with a short page, while an expensive or unfamiliar purchase needs more sections for proof, objections and the offer. List what the reader must believe before acting, and give each belief a section.
+
+Q: What makes a good call to action?
+A: A good call to action starts with a verb, says what the reader gets, and matches what actually happens after the click. A short line near the button that removes one fear, such as whether a card is needed, helps if it is true.
+
+Q: Can AI write good marketing copy?
+A: An AI agent can draft fast and give many options, but the copy is only as good as the brief, the customer research and the facts it is given. These skills make the agent ask for the reader, the offer and the proof first, refuse to invent claims, and hand the draft back for a person to check and publish.
+
+Q: Can I use customer reviews as testimonials on my website?
+A: Use only real reviews, do not change their meaning, and get the customer's permission before featuring their name or words in marketing. Rules on endorsements and disclosure of paid or gifted reviews differ by country, so check your advertising regulator's guidance.
+
+Q: How long should a meta description be?
+A: There is no fixed character limit, because search engines cut snippets by display width and may rewrite them. Put the most important words first, make the opening make sense on its own, and check the length in a current preview tool.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/copywriting-skills. Corrections with a source are the most welcome.
+
+### crm-skills
+
+- Source: https://github.com/asimcreative/crm-skills
+- Live page: https://asimcreative.github.io/crm-skills/
+
+CRM Skills is a free, open-source collection of 17 agent skills for setting up and running a CRM in a small sales team: choosing a CRM, designing sales pipeline stages and fields, importing and cleaning contact data, merging duplicates, qualifying and routing leads, reviewing stale deals, and building win rate reports and sales forecasts. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one CRM task, and it asks before changing any record. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How many stages should a sales pipeline have?
+A: Most small teams do well with four to seven open stages plus closed won and closed lost. Each stage should describe something the buyer has done, with an exit rule clear enough that two people would put a deal in the same stage.
+
+Q: How do you calculate win rate in sales?
+A: Divide deals won by deals won plus deals lost, counting only deals that closed in the period. Leave open deals out, and close silent deals as lost first, or the rate will mislead.
+
+Q: What is a weighted pipeline forecast?
+A: It is the sum of each open deal amount multiplied by the chance of winning at its stage. Take the chance from your own closed deals where possible, because the default stage percentages in a CRM are only placeholders.
+
+Q: How do I find and merge duplicate contacts in a CRM?
+A: Compare normalised keys such as lower-cased email, phone in international format and website domain, sort matches by confidence, and agree which record and field values survive. Back up first, review the list, and merge a few pairs before the rest, since many CRMs cannot undo a merge.
+
+Q: Do I need a CRM or is a spreadsheet enough?
+A: For one person with a small number of active conversations a spreadsheet can be enough. Once several people talk to the same customers, follow-ups get missed, or nobody can see the pipeline without asking around, a CRM usually pays for the effort.
+
+Q: What is the difference between an MQL and an SQL?
+A: An MQL (marketing qualified lead) usually fits your target customer and has shown some interest, while an SQL (sales qualified lead) has been checked by sales against agreed qualification rules. Neither term has a fixed definition, so write down what each means for your team.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/crm-skills. Corrections with a source are the most welcome.
+
 ### crypto-research-skills
 
 - Source: https://github.com/asimcreative/crypto-research-skills
@@ -3268,6 +3416,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/crypto-research-skills. Corrections with a source are the most welcome.
+
+### customer-success-skills
+
+- Source: https://github.com/asimcreative/customer-success-skills
+- Live page: https://asimcreative.github.io/customer-success-skills/
+
+Customer Success Skills is a free, open-source collection of 17 agent skills for customer success managers (CSMs): customer onboarding plans, success plans, customer health scores, QBRs, renewal reviews, churn analysis, churn interviews, NRR and GRR calculations and upsell conversations. Each skill is a SKILL.md file that teaches an AI agent what to ask first, the order of work, the traps and the checks for one real customer success task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is a customer health score and how do you build one?
+A: A customer health score combines signals such as product use, outcomes reached, relationships, support issues and payment history into one rating that predicts whether an account will renew, shrink or grow. Build it from signals you can measure, then test it on past renewals: red accounts should have churned clearly more than green ones, or the score needs work.
+
+Q: How do you calculate net revenue retention (NRR)?
+A: NRR = (starting recurring revenue + expansion - churned revenue - contraction) / starting recurring revenue, using only customers who were there at the start of the period. Gross revenue retention (GRR) is the same without expansion, so GRR can never exceed 100% while NRR can. New customers are left out of both.
+
+Q: How do you reduce customer churn?
+A: Find the real causes first by coding cancellation reasons from notes and interviews, not the dropdown, and weighting them by revenue. Most controllable churn traces back to customers who never reached first value, value the buyer never saw, or a single champion who left, so the fixes are a sharper onboarding plan, regular value reviews and contact with more people in each account.
+
+Q: What should a QBR cover in customer success?
+A: A quarterly business review should cover the customer's goals, results against them in their own numbers, what helped and what did not, goals for the next period, a plan with owners, and the decisions you need from them. Usage charts belong only where they explain a result.
+
+Q: How many accounts should a customer success manager handle?
+A: There is no single right number, because it depends on account size, complexity and what each tier is promised. Estimate the hours each tier needs per account per year, multiply by the number of accounts and compare with the hours your CSMs really have for customer work.
+
+Q: What questions should you ask in a churn interview?
+A: Walk through the decision in time order: what they hoped for when buying, what worked, when they first had doubts and what happened then, what alternatives they looked at, who decided, and what one change would have made them stay. Do not defend the product or pitch during the call.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/customer-success-skills. Corrections with a source are the most welcome.
 
 ### data-analysis-skills
 
@@ -3454,6 +3639,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/freelancing-skills. Corrections with a source are the most welcome.
 
+### influencer-marketing-skills
+
+- Source: https://github.com/asimcreative/influencer-marketing-skills
+- Live page: https://asimcreative.github.io/influencer-marketing-skills/
+
+Influencer Marketing Skills is a free, open-source collection of 17 agent skills for influencer marketing: finding and vetting creators, checking for fake followers, outreach emails and DMs, rate negotiation, briefs, contracts, #ad disclosure, tracking and campaign ROI reports. Each skill is a SKILL.md file that tells an agent what to ask first, the order of work, the traps to avoid and what to confirm with you before anything is sent or spent. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I know if an influencer has fake followers?
+A: No single number proves it. Look at several signals together: sudden follower jumps, engagement far from similar creators, generic or bot-like comments, and an audience in countries that do not match the content, then ask the creator for screenshots of their own audience insights.
+
+Q: How do you calculate influencer engagement rate?
+A: A common method is median engagement per post (likes plus comments, and saves and shares where visible) divided by followers, over the last 10 to 15 non-sponsored posts. Engagement divided by reach is more accurate but needs the creator's insights, and you should use the same formula for every creator you compare.
+
+Q: How much should I pay an influencer?
+A: There is no reliable standard rate: prices depend on platform, country, niche, format, usage rights and exclusivity, and they change. Get quotes for the same deliverables, work out the cost per 1,000 views from the creator's typical results, and compare it with what your goal can afford.
+
+Q: Do gifted products need to be disclosed as ads?
+A: In many countries, yes: regulators usually treat a free product as a material connection that viewers should be told about, even with no payment. The exact wording and rules differ by country, so check the current guidance from the consumer protection and advertising bodies where the creator and audience are.
+
+Q: What are usage rights in an influencer contract?
+A: Usage rights say where, for how long and in which countries the brand may reuse the creator's content, such as on its own pages, in paid ads or on its website. They are often priced separately from the post itself, so ask for only the rights you will use.
+
+Q: How do you measure the ROI of an influencer campaign?
+A: Set one goal and metric before launch, give each creator a tagged link and a unique code, record a baseline, then compare tracked results and total cost after the campaign. Report profit after product margin, not only revenue, and state what the tracking cannot capture.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/influencer-marketing-skills. Corrections with a source are the most welcome.
+
 ### invoicing-skills
 
 - Source: https://github.com/asimcreative/invoicing-skills
@@ -3527,6 +3749,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/local-seo-skills. Corrections with a source are the most welcome.
+
+### marketing-analytics-skills
+
+- Source: https://github.com/asimcreative/marketing-analytics-skills
+- Live page: https://asimcreative.github.io/marketing-analytics-skills/
+
+Marketing Analytics Skills is a free, open-source collection of 17 agent skills for marketing analytics: UTM link building, tracking plans, analytics event QA, ad conversion tracking, funnel and cohort analysis, attribution models, A/B test significance, incrementality tests, marketing mix models and marketing dashboards. Each skill is a SKILL.md file that teaches an AI agent one real analytics job, step by step, with the checks an experienced marketing analyst would run. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is a tracking plan in analytics?
+A: A tracking plan is a shared document that lists every analytics event, the exact moment it fires, its properties and allowed values, and the business question it answers. It keeps web, app and server tracking consistent and gives QA something to test against.
+
+Q: What should I put in utm_medium?
+A: Use a short fixed list of channel types such as email, social, paid_social, cpc, display, affiliate and referral, all lowercase. Check them against your analytics tool's channel grouping rules, or visits can land in an unassigned or other bucket.
+
+Q: Why do ad platforms report more conversions than my shop?
+A: Each platform counts the conversions it can link to its own ads, using its own window and often counting ad views, so two platforms can claim the same order. Browser and server events that are not deduplicated can also double counts. Use your own order records for the total.
+
+Q: Is last-click attribution wrong?
+A: It is not wrong, but it answers a narrow question: which tracked touch came last. It favours channels that close, such as brand search and email, and ignores touches tracking never saw. To learn whether a channel causes extra sales, run an incrementality test.
+
+Q: What is the difference between ROAS and ROI?
+A: ROAS is attributed revenue divided by ad spend. ROI is the gross profit the activity brought minus its cost, divided by that cost, so it needs your margin. At a 30% margin, a ROAS of 3 still loses money, because break-even ROAS is 1 divided by the margin, about 3.33.
+
+Q: How long should an A/B test run?
+A: Set the length before launch from a sample size calculation, and cover at least one full week, preferably two, so weekday patterns balance. Do not stop the moment the result looks significant, because repeated peeking raises the chance of a false winner.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/marketing-analytics-skills. Corrections with a source are the most welcome.
 
 ### options-learning-skills
 
@@ -3638,6 +3897,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/personal-finance-skills. Corrections with a source are the most welcome.
+
+### product-launch-skills
+
+- Source: https://github.com/asimcreative/product-launch-skills
+- Live page: https://asimcreative.github.io/product-launch-skills/
+
+Product Launch Skills is a free, open-source collection of 20 agent skills for planning, running and reviewing a product or feature launch. Each skill is a SKILL.md file that walks an agent through one launch job, such as a launch plan template, a waitlist page, a go/no-go checklist, a launch day runbook, launch emails, release notes or a post-launch retrospective, with checklists, templates and the traps to avoid. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How far in advance should you plan a product launch?
+A: It depends on the size of the launch. A major new product often needs several weeks for message, assets, support training and testing, while a small feature can ship with release notes in days. The launch-tier-sizing skill helps decide how much work a release deserves.
+
+Q: What should be on a product launch checklist?
+A: At minimum: signup and payment tested end to end on production, help docs and saved replies for support, tracking tested, every link and price checked across page, emails and posts, a rollback or kill switch, and a named person who says go. The launch-readiness-review skill turns this into a go/no-go checklist with evidence for each line.
+
+Q: Do I need a waitlist before launching?
+A: No. A waitlist helps when you want to test demand, build an audience to tell on launch day, or let people in gradually. If you can launch to existing customers or channels you already have, you can skip it.
+
+Q: What is a go/no-go meeting for a launch?
+A: It is a short meeting a few days before launch where the team checks written criteria such as signup, payment, support and rollback, and a named decision maker says go or not yet. It exists so problems are found while there is still time to fix them.
+
+Q: How do you measure if a product launch was successful?
+A: Pick one primary metric tied to the launch goal, such as activated signups or paid conversions, set a baseline from your own history and a target range before launch, and add guardrails like error rate and support load. Compare day 1, day 7 and day 14 separately, because launch spikes fade.
+
+Q: Is it okay to ask people to upvote my launch on directory sites?
+A: Many directory and community sites forbid asking for votes or coordinating them, and may hide or remove listings that do. Read each site's current rules and invite people to look and give feedback only in the ways the rules allow.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/product-launch-skills. Corrections with a source are the most welcome.
+
+### sales-skills
+
+- Source: https://github.com/asimcreative/sales-skills
+- Live page: https://asimcreative.github.io/sales-skills/
+
+Sales Skills is a free, open-source collection of 18 agent skills for B2B sales: prospect research, cold email, discovery call questions, BANT and MEDDICC deal qualification, product demos, objection handling, sales proposals, price negotiation, pipeline reviews and follow-up emails. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the checks for one real sales task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What questions should I ask on a discovery call?
+A: Ask why they are looking now, how the work is done today, where it breaks with a recent example, what that costs, what they tried before, who else decides, and what date matters. Five to eight good questions with follow-ups beat a long list read in order.
+
+Q: What is the difference between BANT and MEDDICC?
+A: BANT checks Budget, Authority, Need and Timeline and suits smaller, faster deals. MEDDICC checks Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion and Competition, and suits larger deals with several people involved; MEDDPICC adds the Paper process.
+
+Q: How do I handle a price objection in sales?
+A: First find out what the price is being compared with: a rival quote, the available budget, or the value the buyer expects. Then answer that specific concern with the buyer's own numbers or a different scope, and trade any concession for something in return rather than discounting straight away.
+
+Q: How many times should I follow up with a prospect who does not reply?
+A: A few useful touches over two to four weeks, each with a real reason to reply, then a polite message saying you will stop. Always honour a request to stop at once, and check the outreach rules in the buyer's country.
+
+Q: What is a good sales pipeline coverage ratio?
+A: There is no single right ratio. Coverage is open pipeline closing in the period divided by the target still to close, and the coverage you need is roughly 1 divided by your own win rate by value, so a team that wins 25% of its pipeline value needs about 4 times coverage.
+
+Q: Is cold email legal?
+A: It depends on where you and the recipient are and how you got the address. Some countries allow business email with an opt-out and accurate sender details, while others need prior consent, so check the official regulator's guidance and your company's policy before sending.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/sales-skills. Corrections with a source are the most welcome.
 
 ### seo-skills
 
@@ -3861,6 +4194,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/urdu-content-skills. Corrections with a source are the most welcome.
 
+### video-marketing-skills
+
+- Source: https://github.com/asimcreative/video-marketing-skills
+- Live page: https://asimcreative.github.io/video-marketing-skills/
+
+Video Marketing Skills is a free, open-source collection of 17 agent skills for short-form video marketing on Reels, TikTok and YouTube Shorts: video hooks, short video scripts, storyboards and shot lists, SRT subtitles, post captions and hashtags, thumbnails, titles, editing plans, posting schedules and retention analysis. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one video task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How long should a short marketing video be?
+A: As long as its one point needs and no longer. A quick tip may fit in 15 seconds and a before and after with steps may need a minute; time the speaker's real pace and cut ideas, not words, until the script fits.
+
+Q: How do you write a good hook for a Reel or TikTok?
+A: Make the first frame, the first spoken line and the on-screen text point at one specific promise, with no logo or greeting first. Then check that the video really delivers that promise, because a hook that overpromises wins the stop and loses the viewer seconds later.
+
+Q: What is the best time to post on Instagram Reels or TikTok?
+A: There is no single best time for every account. Check when your own followers are active in your analytics, rotate two or three slots over several weeks, and compare results by slot; the video itself usually matters more than the minute it was posted.
+
+Q: What is a good audience retention rate on YouTube?
+A: There is no fixed good number, because retention depends on length, topic and where viewers came from. Compare a video with your own recent videos of similar length and type, and look at where the curve drops rather than at one average.
+
+Q: Can I use popular songs in videos for my business?
+A: Usually not without a licence, and a short clip or a credit to the artist is not a licence. Some platforms offer music cleared for business accounts, but terms differ by platform, account type and country, so check the current terms and keep a record of every licence.
+
+Q: What is the difference between SRT and VTT subtitle files?
+A: Both are plain text caption files with numbered or listed cues and start and end times. SRT uses a comma before the milliseconds and is the most widely accepted; WebVTT starts with a WEBVTT header, uses a full stop before the milliseconds and supports some styling and positioning on the web.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/video-marketing-skills. Corrections with a source are the most welcome.
+
 ### web-dev-skills
 
 - Source: https://github.com/asimcreative/web-dev-skills
@@ -3962,6 +4332,80 @@ A: Use it to try the idea, show a client or start your own version. A real busin
 Q: Can I get a custom version?
 A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
 
+### catering-quote-builder
+
+- Source: https://github.com/asimcreative/catering-quote-builder
+- Live page: https://asimcreative.github.io/catering-quote-builder/
+
+Catering Quote Builder is a free, open-source catering quote maker that works out the price of an event from dishes priced per guest, the guest count, service charges and extras, then gives a clean quote to print or share. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How do I work out a catering price per head?
+A: Add up the per guest price of each dish on the menu, then multiply by the guest count. This tool does that for you and adds service charges, extras, any discount and tax on top, so you see the full total and the real price per guest.
+
+Q: Can I charge waiters by the number of guests?
+A: Yes. Set a service charge to one for every so many guests, for example one waiter for every 25 guests. The quote works out how many are needed for the guest count and the amount.
+
+Q: Can I print the quote or send it as a PDF?
+A: Yes. Tap Print in the builder or Print or save as PDF on the client view. The page prints only the quote, and your browser can save it as a PDF to send on WhatsApp or email.
+
+Q: What happens to old quotes when I change my prices?
+A: Nothing. Each dish, charge and extra keeps the price it had when it was added to the quote. New quotes use the new prices.
+
+Q: Does it add tax for me?
+A: Only the rate you enter. Tax starts at 0% because the rate depends on your city and business, so check the rate that applies to you and enter it in Settings.
+
+Q: Can the client accept the quote online?
+A: In the demo the client view has Accept and Ask for changes buttons, and the answer shows on the staff screens in the same browser. A real setup needs a small server so the client's phone and your laptop share data.
+
+Q: Is Catering Quote Builder free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### cloud-kitchen-order-board
+
+- Source: https://github.com/asimcreative/cloud-kitchen-order-board
+- Live page: https://asimcreative.github.io/cloud-kitchen-order-board/
+
+Cloud Kitchen Order Board is a free, open-source kitchen display system that puts orders from several food brands and channels on one board, with a prep timer on every ticket and late orders shown in red. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: What is a cloud kitchen order board?
+A: It is a screen in the kitchen that shows every open order in one place, sorted by when it came in. A cloud kitchen that cooks for several brands uses it so cooks work from one queue instead of separate tablets for each brand and app.
+
+Q: How is the prep target for an order worked out?
+A: Each dish has a prep time in minutes. The target for an order is the prep time of its slowest dish, and the timer runs from the moment the order is received until it is marked ready.
+
+Q: Does it connect to delivery apps automatically?
+A: No. In this demo staff type in orders from each channel on the New order screen. A real version would need each app's own order connection, which depends on your agreement with them.
+
+Q: When does an order count as late?
+A: When the time from receiving it to marking it ready is longer than its prep target. The board warns a few minutes before that; you set how many minutes in Setup.
+
+Q: Can I see sales and prep times for each brand?
+A: Yes. The day summary shows orders, sales, average prep time and late orders for each brand and each channel, for today or any earlier day.
+
+Q: Can it work out channel commission?
+A: You can enter the fee percent each channel keeps in Setup, and the day summary shows sales after fees. It starts at 0 because every agreement is different.
+
+Q: Is Cloud Kitchen Order Board free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
 ### food-delivery-dispatch
 
 - Source: https://github.com/asimcreative/food-delivery-dispatch
@@ -3988,6 +4432,80 @@ Q: Can I set my own delivery areas and fees?
 A: Yes. On the settings screen you add areas with a rough distance and your own delivery fee, and the customer picks their area when ordering. The demo fees and menu prices are made up.
 
 Q: Is Food Delivery Dispatch free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### hotel-front-desk
+
+- Source: https://github.com/asimcreative/hotel-front-desk
+- Live page: https://asimcreative.github.io/hotel-front-desk/
+
+Hotel Front Desk is a free, open-source front desk system for small hotels and guest houses that shows every room by date, checks guests in and out, keeps each guest's folio with extras and payments, and tracks housekeeping status for each room. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: What is a room grid or tape chart in a hotel?
+A: It is a chart with one row per room and one column per night. Each booking is a bar across the nights it covers, so the desk can see free rooms at a glance. This demo draws it for two weeks at a time.
+
+Q: What is a guest folio?
+A: A folio is the running bill for one stay. It lists each room night, every extra such as breakfast or laundry, and the payments made, so the balance due is always clear at check-out.
+
+Q: How does housekeeping know which room to clean?
+A: When the desk checks a guest out, the room turns dirty on the housekeeping screen. Rooms with a guest arriving today, or a rush clean, are listed first, and staff mark each room Cleaning or Clean from their phone.
+
+Q: Can it stop double bookings?
+A: Yes. When you book or check in, the app checks the other bookings for that room and will not save one that overlaps on any night.
+
+Q: Does it take online payments?
+A: No. Paid records cash or a bank transfer that the desk has received. There are no card payments in this demo.
+
+Q: How is hotel tax worked out?
+A: You enter one tax percent in Settings and it is added to the folio total. Tax on hotel stays differs by province and changes over time, so check the rate that applies to you.
+
+Q: Is Hotel Front Desk free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### juice-bar-counter
+
+- Source: https://github.com/asimcreative/juice-bar-counter
+- Live page: https://asimcreative.github.io/juice-bar-counter/
+
+Juice Bar Counter is a free, open-source counter ordering and token system for juice bars and shake shops: staff tap big drink buttons, take cash or a bank transfer and hand over a token, and the pickup screen calls the number when the drink is ready. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does a token system work at a juice bar?
+A: Each paid order gets a number. The customer waits with the number, and when the drink is ready the number shows on the pickup screen and is called out, so staff do not have to shout names over a busy counter.
+
+Q: Can the pickup screen call numbers out loud?
+A: Yes. Tap Turn on calling sound on the pickup screen and each ready number plays a chime and is read out with the browser's speech voice. Browsers only allow sound after a tap, so it starts off, and you can mute it.
+
+Q: Do token numbers start again every day?
+A: Yes. The first order of each day gets the first token number from Settings, and each order after it gets the next number.
+
+Q: Can I see which drinks sell best?
+A: Yes. Daily sales lists every drink with regular and large glasses counted apart, the amount sold and its share of sales, for today or any earlier day.
+
+Q: Does it take card payments?
+A: No. Staff choose cash or bank transfer and tap Paid once they have the money. The demo has no card payments and no payment gateway.
+
+Q: Can I add tax to the price?
+A: You can enter a tax percent in Settings, and it is added on top of the drinks. Tax rules differ by place, so check the rate that applies to your shop.
+
+Q: Is Juice Bar Counter free?
 A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
 
 Q: Where is the data stored?
@@ -4062,6 +4580,43 @@ Q: Does it take deposits or payments online?
 A: No. You can set a deposit for large groups, and staff mark it as received in cash or by bank transfer. There are no card payments in this demo.
 
 Q: Is Table Reservation Book free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### tiffin-service-manager
+
+- Source: https://github.com/asimcreative/tiffin-service-manager
+- Live page: https://asimcreative.github.io/tiffin-service-manager/
+
+Tiffin Service Manager is a free, open-source tiffin and home-cooked meal subscription manager that keeps customers and their plans, works out how many tiffins to cook each day, gives riders an ordered route list and turns skipped days into a correct monthly bill. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does billing work for a tiffin service when customers skip days?
+A: Each plan has a price per meal. The bill counts the meals that were due in the month, leaves out skipped meals and meals the rider marked as not delivered, multiplies by the plan price and adds any extras. Weekly off days and paused days are not counted.
+
+Q: Can customers skip a meal themselves?
+A: Yes. On the My tiffin screen a customer taps a meal to skip it or bring it back. Lunch and dinner each have a cutoff time that you set, and after it the meal is locked so the kitchen count stays final.
+
+Q: How does the kitchen know how many tiffins to cook?
+A: The Kitchen screen counts every customer who gets that meal on that day, minus skips, and splits the number by plan and by route. It also adds up the roti for each plan and lists customer notes.
+
+Q: Does it track tiffin boxes that customers keep?
+A: Yes. Each delivered tiffin adds boxes to that customer, and the rider records the empty boxes collected. The Customers and Deliveries screens show how many boxes each customer still has.
+
+Q: Can I change the currency, off days and prices?
+A: Yes. The Menu and plans screen has the currency, weekly off days, plan prices, roti per tiffin, skip cutoff times and delivery times.
+
+Q: Does it take online payments?
+A: No. You record cash or bank transfer payments after you receive them. There is no card payment in this demo.
+
+Q: Is Tiffin Service Manager free?
 A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
 
 Q: Where is the data stored?
