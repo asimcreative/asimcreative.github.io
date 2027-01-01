@@ -1287,6 +1287,13 @@ A: Yes. Every common Pakistani mobile format, including +92, 0092 and Urdu digit
 
 ## Online tools & JS libraries
 
+### agent-skills-directory
+
+- Source: https://github.com/asimcreative/agent-skills-directory
+- Live page: https://asimcreative.github.io/agent-skills-directory/
+
+A searchable index of public agent skills (SKILL.md files) found on GitHub. It lists each skill's name, a short description, the repository, stars, license and last push date, and links to the original source. It is a static site on GitHub Pages: no server, no account, no API key in the browser.
+
 ### color-palette-generator
 
 - Source: https://github.com/asimcreative/color-palette-generator
@@ -1446,6 +1453,13 @@ A: No. Errors work without it; the file just gives a sensible default look and i
 
 Q: How do I run the tests?
 A: npm test runs the suite with Node's built-in test runner, against the source and against the bundled builds. npm run build rebuilds dist/. There are no dependencies to install.
+
+### free-business-apps
+
+- Source: https://github.com/asimcreative/free-business-apps
+- Live page: https://asimcreative.github.io/apps/
+
+10 free, open-source business apps for food and hospitality. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.
 
 ### github-profile-readme-generator
 
@@ -1725,6 +1739,13 @@ A: No. It is readable text with the account title, IBAN and amount. Use the UPI 
 
 Q: Is Kanji mode supported?
 A: No. Text in other scripts (Urdu, Arabic, Chinese, emoji) is stored as UTF-8 in byte mode, which current phone cameras read correctly.
+
+### seo-aeo-geo-audit
+
+- Source: https://github.com/asimcreative/seo-aeo-geo-audit
+- Live page: https://asimcreative.github.io/seo-aeo-geo-audit/
+
+One command audits any website for Google, featured snippets and AI search, scores every area, ranks the fixes, and then your coding agent fixes them.
 
 ### seo-meta-preview
 
@@ -3121,6 +3142,13 @@ A: Yes. The handbook is MIT licensed. Keep the copyright notice and a link back 
 
 ## Agent skills
 
+### agent-skills
+
+- Source: https://github.com/asimcreative/agent-skills
+- Live page: https://asimcreative.github.io/agent-skills/
+
+Agent Skills is one Claude Code plugin marketplace for every free skill collection by Muhammad Asim Saleem: 55 plugins with 1106 skills. Add the marketplace once, then install any collection by name.
+
 ### answer-engine-skills
 
 - Source: https://github.com/asimcreative/answer-engine-skills
@@ -3231,6 +3259,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/brand-strategy-skills. Corrections with a source are the most welcome.
+
+### business-plan-skills
+
+- Source: https://github.com/asimcreative/business-plan-skills
+- Live page: https://asimcreative.github.io/business-plan-skills/
+
+Business Plan Skills is a free, open-source collection of 19 agent skills that help you write a business plan: a lean canvas, TAM, SAM and SOM market sizing with real sources, startup costs, a sales forecast and financial projections, break-even, a plan for a bank loan and a pitch deck, plus a strict review before you send it. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the checks for one planning task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What should a business plan include?
+A: Most plans cover the business and its owners, the customer and problem, the product, the market with sources, competition, marketing and sales, operations, team, milestones, risks and a financial plan with startup costs, forecast, cash flow and break-even. The order and depth depend on the reader, and if a bank, funder or programme publishes a template, follow theirs.
+
+Q: How do you calculate TAM, SAM and SOM?
+A: Count the buyers who fit your segment in the market you can serve now and multiply by what each spends per year on this kind of solution: that is SAM. Repeat for every segment and region you could ever serve to get TAM. SOM is the share of SAM you can win in a stated period, capped by how many customers your sales and delivery can handle, and every input needs a source and year or an assumption label.
+
+Q: What is a lean canvas?
+A: A lean canvas is a one-page business model with nine boxes: problem, customer segments, unique value proposition, solution, channels, revenue streams, cost structure, key metrics and unfair advantage. It is adapted from the Business Model Canvas and is meant for testing a new idea quickly, so each box should be marked as known, believed or guessed.
+
+Q: How do I calculate my break-even point?
+A: Subtract the variable cost of one unit from its price to get the contribution per unit, then divide fixed costs for the period by that contribution and round up. For example, fixed costs of 2,850 a month and a contribution of 11 per unit give 260 units a month. Include the owner's pay, and for a cash view add loan repayments.
+
+Q: How do I make financial projections for a new business?
+A: Build sales from drivers you can check, such as visitors, conversion and order value, or staff, hours and rate, with a ramp-up from opening and a cap at capacity. Turn them into profit and a separate monthly cash flow, then make low, base and high cases by changing the least certain drivers. Have an accountant review the projections before you use them to borrow or raise money.
+
+Q: What do banks look for in a business plan?
+A: Mainly whether the business can repay the loan from its own cash flow, even if sales come in lower than planned. They also look at how much the owner puts in, the owner's experience and credit history, any security, and how realistic the assumptions are. Each lender sets its own criteria, so ask for its requirements and document list.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/business-plan-skills. Corrections with a source are the most welcome.
 
 ### cold-outreach-skills
 
@@ -3454,6 +3519,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/customer-success-skills. Corrections with a source are the most welcome.
 
+### customer-support-skills
+
+- Source: https://github.com/asimcreative/customer-support-skills
+- Live page: https://asimcreative.github.io/customer-support-skills/
+
+Customer Support Skills is a free, open-source collection of 19 agent skills for customer service and help desk work: writing ticket replies, responding to angry customers, handling refund requests, escalating tickets, building canned responses, writing knowledge base articles and reporting support metrics such as first response time and CSAT. Each skill is a SKILL.md file that teaches an AI agent what to find out first, the order of work, the traps and the checks for one support task, and it drafts for a person to approve. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do you respond to an angry customer?
+A: Restate their problem in specific words, including what it cost them, own the part that was the company's fault once and plainly, then give a concrete fix or a real choice with a time for the next step. Keep it short, and set a calm boundary if the messages become abusive.
+
+Q: What makes a good customer support reply?
+A: It answers the real question in the first lines, gives numbered steps using the exact labels on screen, says what happens next and when, and gives one clear way to come back. The test is whether the customer can act without writing back.
+
+Q: How do I say no to a refund request politely?
+A: Give the decision in the first two lines, explain the reason in plain words, and offer the best alternative the policy allows, such as credit or a plan change. Check first that the customer has no legal right to a refund where they live, because consumer law can override store policy.
+
+Q: When should a support ticket be escalated?
+A: When the fix needs access or authority the current person does not have, when it is a likely bug or security issue affecting others, or when someone's safety or a legal threat is involved. Escalate with a handoff note that states the impact, the exact ask and what was already tried.
+
+Q: How do you calculate first response time?
+A: Measure the time from when the ticket was created to the first public reply from a person, not an automatic acknowledgement, and say whether you count calendar hours or business hours. Report the median and the 90th percentile rather than the average, and show the unanswered backlog next to it, because tickets with no reply yet are left out of the number.
+
+Q: Can these skills send replies or issue refunds by themselves?
+A: No. The skills tell the agent to draft and check, then hand over to a person. Sending replies, issuing refunds, changing accounts, bulk actions and public posts all wait for the user's explicit approval.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/customer-support-skills. Corrections with a source are the most welcome.
+
 ### data-analysis-skills
 
 - Source: https://github.com/asimcreative/data-analysis-skills
@@ -3639,6 +3741,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/freelancing-skills. Corrections with a source are the most welcome.
 
+### hr-recruiting-skills
+
+- Source: https://github.com/asimcreative/hr-recruiting-skills
+- Live page: https://asimcreative.github.io/hr-recruiting-skills/
+
+HR and Recruiting Skills is a free, open-source collection of 16 agent skills for HR and recruiting: writing job descriptions, screening resumes, structured interview questions, take-home tests, reference checks, offer letters, rejection emails, recruiting metrics and 30-60-90 day onboarding plans. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the fair hiring checks for one recruiting task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is a structured interview?
+A: A structured interview asks every candidate the same job-related questions in the same order and scores each answer against written anchors for weak and strong answers. Research on hiring methods has found it predicts job performance better than an unstructured conversation, and it is easier to show it was fair.
+
+Q: What should a job description include?
+A: The title people search for, a short summary of the work, what the person will do, a short list of true requirements, pay, location and working pattern, and how the hiring process works. Leave out any requirement the process will never test.
+
+Q: What questions are illegal to ask in a job interview?
+A: In many countries you should not ask about age, marriage, pregnancy or children, religion, ethnicity or national origin, health or disability, and in a growing number of places salary history. The protected list and the rules differ by country and region, so check the law where you hire and keep every question tied to the job.
+
+Q: What is the difference between time to hire and time to fill?
+A: Time to hire counts the days from a candidate's first application or contact to the day they accept the offer. Time to fill usually starts earlier, when the role is approved or posted. Write down which start point your team uses and report the median.
+
+Q: What is the four-fifths rule in hiring?
+A: It is a rule of thumb in United States federal guidelines: if one group's selection rate at a stage is below 80% of the highest group's rate, that may indicate adverse impact worth reviewing. It is a screening check, small samples make it unreliable, and other countries use different tests.
+
+Q: How do you write a candidate rejection email?
+A: Say the decision in the first sentence, thank the person for the time they gave, and match the effort to the stage: one line after an application, a personal note after interviews. Give only reasons that are in the written decision record, and never anything about a protected trait.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/hr-recruiting-skills. Corrections with a source are the most welcome.
+
 ### influencer-marketing-skills
 
 - Source: https://github.com/asimcreative/influencer-marketing-skills
@@ -3786,6 +3925,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/marketing-analytics-skills. Corrections with a source are the most welcome.
+
+### meeting-skills
+
+- Source: https://github.com/asimcreative/meeting-skills
+- Live page: https://asimcreative.github.io/meeting-skills/
+
+Meeting Skills is a free, open-source collection of 17 agent skills that help you run better meetings: decide whether to meet, write a meeting agenda, facilitate, take meeting minutes, log decisions and follow up on action items. Each skill is a SKILL.md file that teaches an AI agent the questions to ask, the order of work, the traps and the checks for one meeting task, from a daily standup or retrospective to a board meeting. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What should a meeting agenda include?
+A: A one-sentence purpose, the outcomes wanted, and items written as questions, each with a type (decide, discuss or inform), a lead, a time box and any pre-read. Keep the first few minutes for an agenda check and the last few for reading back decisions and actions.
+
+Q: What is the difference between meeting minutes and meeting notes?
+A: Notes are an informal record for the team, usually decisions and actions with a little context. Minutes are a more formal record, often required for boards and committees, that list attendance, exact resolutions and how they were decided, and they are usually approved at the next meeting.
+
+Q: How do I write action items that get done?
+A: Give every action a concrete verb, one named owner, a due date the owner agreed to, and a clear description of what exists when it is finished. Track them in one list and follow up before the due date rather than at the next meeting.
+
+Q: How do you run an effective meeting?
+A: Start with one clear purpose and an agenda of questions with time boxes, say how decisions will be made before discussing them, and keep the last few minutes to read back decisions, owners and dates. Then send a short recap the same day.
+
+Q: What is a quorum in a meeting?
+A: A quorum is the minimum number or share of members who must be present for a formal meeting to make valid decisions. The figure is set by the body's own governing documents and sometimes by law, so check those rather than assuming a number.
+
+Q: Is it legal to record a meeting?
+A: It depends on where the participants are, because recording and consent laws differ by country and sometimes by region, and many organisations also have their own policy. Tell people before you record, and check the law and your policy if you are unsure.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/meeting-skills. Corrections with a source are the most welcome.
+
+### operations-skills
+
+- Source: https://github.com/asimcreative/operations-skills
+- Live page: https://asimcreative.github.io/operations-skills/
+
+Operations Skills is a free, open-source collection of 18 agent skills for operations management: write SOPs and checklists, map processes, run shift and role handovers, find the bottleneck, plan staffing capacity, set operations KPIs and fix recurring problems with root cause analysis. Each skill is a SKILL.md file that teaches an AI agent what to ask first, the order of work, the traps and how to check the result for one operations job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is an SOP and how do I write one?
+A: An SOP (standard operating procedure) is the agreed, written way to do one recurring task so the result is the same whoever does it. Write it from watching the people who do the task well, one action per step with the expected result, then have someone new follow it alone and fix every point where they hesitate.
+
+Q: What is the difference between an SOP and a checklist?
+A: An SOP explains how to do a task step by step, so someone can learn and follow it. A checklist is a short memory aid for people who already know the task, used at a set moment to catch the few steps that are easy to miss and costly when missed.
+
+Q: What is a RACI matrix?
+A: A RACI matrix is a table of tasks and roles that marks who is Responsible for doing the work, who is Accountable for the outcome, who is Consulted before and who is Informed after. Each task should have exactly one Accountable role.
+
+Q: How do I find the bottleneck in a process?
+A: Look for the step with the biggest growing queue in front of it, that is busy all the time while later steps wait, and that has the lowest capacity compared with demand. Confirm it with capacity numbers for each step, because the busiest-looking team is not always the constraint.
+
+Q: What should a shift handover include?
+A: In a fixed order: anything critical right now, open work with its exact state, things to watch, expected events in the next shift and changes from normal. End with the incoming person repeating back the critical and open items so mistakes are caught before the outgoing person leaves.
+
+Q: What is the 5 whys method?
+A: The 5 whys is a root cause method where you keep asking why a problem happened until you reach a cause the process can control. Five is a habit, not a rule, and each answer should be checked against evidence, or the chain is only a story.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/operations-skills. Corrections with a source are the most welcome.
 
 ### options-learning-skills
 
@@ -3935,6 +4148,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/product-launch-skills. Corrections with a source are the most welcome.
 
+### product-management-skills
+
+- Source: https://github.com/asimcreative/product-management-skills
+- Live page: https://asimcreative.github.io/product-management-skills/
+
+Product Management Skills is a free, open-source collection of 16 agent skills for product managers: write a problem statement or PRD, plan and synthesize user interviews, test assumptions, split epics into user stories with acceptance criteria, prioritize a backlog with RICE or cost of delay, build a Now, Next, Later roadmap, define product metrics and write release notes. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one product task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What should a PRD include?
+A: A PRD (product requirements document) states the problem and its evidence, goals and non-goals, the users and their scenarios, numbered testable requirements ranked by need, edge cases, success metrics, risks, rollout and open questions. Write the problem statement first; a PRD built on a problem nobody agreed gets rewritten in review.
+
+Q: How do you calculate a RICE score?
+A: RICE score = (reach x impact x confidence) / effort. Reach is how many people or accounts the item affects in a set period, impact uses a small fixed scale agreed by the team, confidence is a percentage entered as a decimal, and effort is total team time such as person-months.
+
+Q: How many user interviews are enough?
+A: There is no fixed number. Many teams start with about five to eight interviews per user segment and stop when new calls stop revealing new patterns; if each call still surprises you, keep going.
+
+Q: What is an opportunity solution tree?
+A: It is a diagram, popularised by product coach Teresa Torres, that links one product outcome to the customer needs (opportunities) that could move it, several solutions for a chosen need, and the assumptions each solution depends on. It helps teams compare options instead of committing to the first idea.
+
+Q: How do you write acceptance criteria for a user story?
+A: Write each criterion as a concrete pass or fail example, often in Given, When, Then form, and include at least one unhappy path such as empty input, missing permission or a failed outside service. If a story needs many more than about seven criteria, split the story.
+
+Q: Should a product roadmap have dates?
+A: Near-term planned work can carry dates, and real commitments such as contracts or regulations must. Further out, many teams show problems and outcomes in Now, Next and Later horizons instead, because certainty falls off with time.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/product-management-skills. Corrections with a source are the most welcome.
+
+### project-management-skills
+
+- Source: https://github.com/asimcreative/project-management-skills
+- Live page: https://asimcreative.github.io/project-management-skills/
+
+Project Management Skills is a free, open-source collection of 20 agent skills for project managers, covering the whole project life cycle from charter to close-out: scope statements, work breakdown structures (WBS), PERT estimates, critical path schedules, budgets, risk registers, RACI matrices, change requests, earned value (EVM), RAG status reports and lessons learned. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the formulas with worked examples, the traps and the checks for one project management task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the critical path in project management?
+A: It is the longest chain of dependent tasks from start to finish, and it sets the earliest possible end date. Tasks on it have zero total float, so any delay to them delays the project unless something else changes.
+
+Q: What is the difference between a risk and an issue?
+A: A risk is something that may happen and would affect the project; an issue is something that has already happened or is certain. Risks go in the risk register with responses and triggers, and issues go in the issue log with an owner and a dated next action.
+
+Q: How do you calculate a PERT estimate?
+A: Ask for an optimistic (O), a most likely (M) and a pessimistic (P) value. The PERT mean is (O + 4M + P) / 6 and a rough standard deviation is (P - O) / 6; present the result as a range rather than a single promise.
+
+Q: How do you calculate CPI and SPI in earned value management?
+A: CPI is earned value divided by actual cost (EV / AC) and SPI is earned value divided by planned value (EV / PV). A value below 1 means over cost or behind schedule, and BAC / CPI gives one common estimate at completion.
+
+Q: What should a weekly project status report include?
+A: Lead with the overall RAG rating and any decisions needed from the reader, then milestones with baseline and forecast dates, budget against forecast, the top risks and issues with actions, and what is planned next. Keep it to one page and give a reason and recovery action for every amber or red.
+
+Q: How do you prevent scope creep in a project?
+A: Write a scope statement with clear exclusions and testable acceptance criteria, and agree a change control process at the start. Then route every request that alters the agreed scope through an impact analysis and a decision by the named approver, and report the total effect of approved changes.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/project-management-skills. Corrections with a source are the most welcome.
+
 ### sales-skills
 
 - Source: https://github.com/asimcreative/sales-skills
@@ -4008,6 +4295,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/seo-skills. Corrections with a source are the most welcome.
+
+### small-business-skills
+
+- Source: https://github.com/asimcreative/small-business-skills
+- Live page: https://asimcreative.github.io/small-business-skills/
+
+Small Business Skills is a free, open-source collection of 17 agent skills for small business owners and freelancers: product pricing, hourly rates, break-even, a 13-week cash flow forecast, overdue invoices, bookkeeping, supplier quotes and negotiation, inventory reorder points, hiring costs, owner pay and a weekly KPI scorecard. Each skill is a SKILL.md file that teaches an agent the questions to ask, the formulas, the traps and the checks for one business task, with worked examples. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the difference between margin and markup?
+A: Markup is profit as a share of cost; margin is profit as a share of the selling price. An item that costs 10 and sells for 15 has a 50% markup but only a 33% margin, so mixing them up leads to prices that are lower than intended.
+
+Q: How do I calculate my break-even point?
+A: Divide monthly fixed costs by the contribution each sale leaves after its variable costs. Include the owner's own pay in fixed costs, then convert the answer to a daily or weekly figure so it can be checked against real trading.
+
+Q: Why does my business show a profit but have no cash?
+A: Profit counts sales when they are made, while cash arrives when customers pay. Late payers, stock bought ahead of sales, loan repayments, tax bills and owner drawings all take cash without showing as a loss, which a week-by-week cash flow forecast makes visible.
+
+Q: How much should I pay myself as a small business owner?
+A: Start from average monthly profit, take off a tax reserve your accountant confirms, loan repayments and a top-up to a cash buffer, and pay yourself a steady amount from what is left. How owner pay is taxed depends on your country and business structure, so confirm the method with an accountant.
+
+Q: What numbers should a small business track every week?
+A: Five to ten numbers are enough: cash in the bank, money owed to you, sales, gross margin and a few leading numbers such as enquiries, quotes sent or bookings for next week. Write a clear definition for each so it is counted the same way every week.
+
+Q: How much should I charge per hour as a freelancer?
+A: Add up the yearly pay you need, business overheads, a tax reserve your accountant confirms and a profit margin, then divide by the hours you will really bill, not 52 weeks of 40 hours. Admin, sales calls, travel, holidays and sick days all take hours you cannot bill, so track your time for two weeks before trusting the figure.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/small-business-skills. Corrections with a source are the most welcome.
 
 ### social-media-skills
 
@@ -4119,6 +4443,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/stock-research-skills. Corrections with a source are the most welcome.
+
+### supply-chain-skills
+
+- Source: https://github.com/asimcreative/supply-chain-skills
+- Live page: https://asimcreative.github.io/supply-chain-skills/
+
+Supply Chain Skills is a free, open-source collection of 17 agent skills for procurement, purchasing and inventory work: finding and vetting suppliers, comparing quotes, writing purchase orders, measuring lead times, setting reorder points and safety stock, and working out landed cost for imported goods. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the formulas and the traps for one supply chain task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do you calculate a reorder point?
+A: Reorder point = average daily demand x average lead time in days + safety stock. Measure demand and lead time from your own records, and compare the reorder point with inventory position (on hand plus on order, minus stock already promised), not stock on hand alone.
+
+Q: How do you calculate safety stock?
+A: A common formula is safety stock = z x the square root of (lead time x demand variance + average demand squared x lead time variance), where z comes from the service level you choose, for example about 1.65 for 95%. Higher service levels and less reliable suppliers both need more safety stock.
+
+Q: What is landed cost?
+A: Landed cost is the full cost of getting a unit to your warehouse: the supplier price plus freight, insurance, duty, non-recoverable import taxes, customs brokerage, port and handling charges, inland delivery and bank costs. Shared costs are split across products by weight, volume or value, whichever drives that cost.
+
+Q: What is the difference between FOB and CIF?
+A: Under both Incoterms rules, risk passes to the buyer once the goods are on board the ship at the port of shipment. Under CIF the seller also pays freight and minimum insurance to the destination port, while under FOB the buyer arranges and pays those.
+
+Q: What is the economic order quantity (EOQ) formula?
+A: EOQ is the square root of (2 x yearly demand x cost per order / holding cost per unit per year). It balances ordering cost against holding cost, and in practice is rounded to carton multiples, supplier minimums and price breaks.
+
+Q: What is a three-way match in purchasing?
+A: A three-way match compares the purchase order, the goods receipt and the supplier invoice before payment. You pay for no more than the quantity accepted at no more than the agreed price, and hold any invoice that does not match until the difference is explained.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/supply-chain-skills. Corrections with a source are the most welcome.
+
+### team-management-skills
+
+- Source: https://github.com/asimcreative/team-management-skills
+- Live page: https://asimcreative.github.io/team-management-skills/
+
+Team Management Skills is a free, open-source collection of 18 agent skills for managers and team leads: one-on-one meetings, constructive feedback, delegation, team goals and OKRs, performance reviews, performance improvement plans (PIPs), promotion cases, conflict between team members and a first-90-days plan for new managers. Each skill is a SKILL.md file that teaches an AI agent what to ask first, the order of work, the traps and the checks for one management task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How often should a manager have one-on-ones with direct reports?
+A: Weekly or every two weeks is common, usually for about 30 minutes. Weekly suits new hires, new managers and times of change; much less often and the meeting tends to become a catch-up of stale news.
+
+Q: How do I give constructive feedback to an employee?
+A: Describe one specific moment, the behavior you saw and its effect, then make one clear request or ask a question. Give it soon and in private, avoid labels about character, and listen to their view before deciding what happened.
+
+Q: What should a performance improvement plan (PIP) include?
+A: Measurable expectations, the support the company will give, start and end dates with check-in dates, and the possible outcomes. It should follow earlier documented feedback, go through your HR process, and respect the employment rules where you work.
+
+Q: How do I delegate without micromanaging?
+A: Describe the outcome rather than the method, say plainly how much decision authority comes with the task, and agree check-in points in advance. Between check-ins, let the person work, and answer their questions with "what do you suggest?" first.
+
+Q: What should a new manager do in the first 90 days?
+A: Listen first: hold a one-on-one with every report and meet key partners before changing anything. Then pick one or two early wins the team asked for, agree priorities with your own boss, and hand off most of your old individual work.
+
+Q: How many OKRs or goals should a team have?
+A: Two or three for most teams. Each should describe an outcome with a few measures that have a starting value and a target, and the plan should list what the team will not do this period.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/team-management-skills. Corrections with a source are the most welcome.
 
 ### trading-skills
 
