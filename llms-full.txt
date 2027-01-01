@@ -1459,7 +1459,7 @@ A: npm test runs the suite with Node's built-in test runner, against the source 
 - Source: https://github.com/asimcreative/free-business-apps
 - Live page: https://asimcreative.github.io/apps/
 
-10 free, open-source business apps for food and hospitality. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.
+15 free, open-source business apps for small businesses, in 2 groups so far: Food and hospitality, Health and fitness. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.
 
 ### github-profile-readme-generator
 
@@ -3186,6 +3186,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/answer-engine-skills. Corrections with a source are the most welcome.
 
+### blog-writing-skills
+
+- Source: https://github.com/asimcreative/blog-writing-skills
+- Live page: https://asimcreative.github.io/blog-writing-skills/
+
+Blog Writing Skills is a free, open-source collection of 19 agent skills for writing blog posts with an AI agent: finding the angle, outlining, drafting in your voice, writing titles, intros and conclusions, editing, fact-checking, checking search intent and refreshing or pruning old posts. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one blogging task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I write a blog post step by step?
+A: Pick one reader and one promise, outline headings that each make a point, draft the body with your own examples, then write the intro, title and ending last. Edit structure before sentences, check every fact against a source, and run a pre-publish check before it goes live.
+
+Q: How long should a blog post be?
+A: There is no fixed ideal length. A post should be as long as it takes to keep its promise to the reader and no longer; look at what already serves your topic well and what your own readers finish, then cut anything that repeats or pads.
+
+Q: How do I write a good blog post introduction?
+A: Show the reader their own situation, say what the post gives them, and give one line on why you can be trusted, all within the first few sentences. Write or revise the intro last, once you know what the post really delivers.
+
+Q: What is search intent in blog writing?
+A: Search intent is the job a person wants done when they type a phrase: learn something, follow steps, compare options, buy, or reach a specific site. The quickest way to see it is to read the current results for that phrase and match their format, then add something they lack.
+
+Q: Should I update old blog posts or delete them?
+A: Refresh posts that still get readers or links but have stale facts or broken steps, at the same URL. Merge overlapping posts into the strongest one with a permanent redirect, and remove only posts with no readers, links or value, after taking a backup.
+
+Q: Is it okay to use AI to write blog posts?
+A: Google says it judges content on how helpful it is, not on how it was made, but content produced at scale mainly to manipulate rankings breaks its spam policies. These skills use the agent as an editor and drafting partner that keeps your voice, marks gaps instead of inventing facts, and leaves publishing to you.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/blog-writing-skills. Corrections with a source are the most welcome.
+
 ### bookkeeping-skills
 
 - Source: https://github.com/asimcreative/bookkeeping-skills
@@ -3370,6 +3407,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/content-marketing-skills. Corrections with a source are the most welcome.
+
+### contract-review-skills
+
+- Source: https://github.com/asimcreative/contract-review-skills
+- Live page: https://asimcreative.github.io/contract-review-skills/
+
+Contract Review Skills is a free, open-source collection of 19 agent skills for reviewing a contract before you sign: a contract review checklist, risky clause checks for NDAs, leases, job offers, freelance and service agreements, and clear questions to take to a lawyer. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one contract task, from a plain-English summary to the final check before signing. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What should I look for when reviewing a contract?
+A: Start with who the parties are, what each must do, the money, the dates and how the contract ends. Then check the risk clauses: liability caps, indemnities, ownership of work, confidentiality, restrictions after it ends, and where disputes go. Note anything blank, missing or linked to another document.
+
+Q: Can AI review a contract instead of a lawyer?
+A: No. An agent can read carefully, explain the wording, find gaps and prepare questions, but it cannot tell you how the law where you are applies to your facts or take responsibility for advice. Use it to prepare, then ask a qualified lawyer about anything important.
+
+Q: What is the difference between a limitation of liability clause and an indemnity?
+A: A limitation of liability clause caps how much a party can be made to pay if something goes wrong, often as a fixed sum or a share of the fees. An indemnity is a promise to cover the other side's losses from named events, such as a third-party claim, and it is often placed outside the cap. Check whether each is mutual and what it comes to in money.
+
+Q: How do I stop a contract from auto renewing?
+A: Find the renewal clause and the notices clause. Work out the last date to give notice, send it in the form and to the address the contract requires, well before that date, and keep proof of delivery. Some places add consumer rules on renewal, so check the local consumer authority too.
+
+Q: Are non-compete clauses enforceable?
+A: It depends heavily on where you are and on the details, and the rules change. Some places restrict or ban most non-competes for workers, others enforce them if they are reasonable in time, area and scope. Ask a local employment lawyer before relying on or ignoring one.
+
+Q: Can I ask to change a contract before signing?
+A: Usually yes, unless it is standard online terms. Ask for a few specific changes, with proposed wording and a business reason for each, and put the most important points first. Then compare the next draft to check the changes were made.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/contract-review-skills. Corrections with a source are the most welcome.
 
 ### copywriting-skills
 
@@ -3593,6 +3667,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/data-analysis-skills. Corrections with a source are the most welcome.
 
+### dropshipping-skills
+
+- Source: https://github.com/asimcreative/dropshipping-skills
+- Live page: https://asimcreative.github.io/dropshipping-skills/
+
+Dropshipping Skills is a free, open-source collection of 18 agent skills for running a dropshipping store: product research, supplier vetting, landed cost and break-even ROAS, pricing, honest shipping times, customer service replies, returns, late orders and chargebacks. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the checks for one dropshipping task, using your own numbers instead of guesses. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: Is dropshipping legal?
+A: Dropshipping as a business model is legal in many countries, but the store is usually treated as the seller, so it is responsible for product safety, honest advertising, consumer rights, tax and import rules in every market it sells to. Those rules differ by country, so check the official authorities and a local professional before you sell; the product-compliance-check and store-launch-checklist skills walk through the questions.
+
+Q: How do I calculate break-even ROAS for dropshipping?
+A: Break-even ROAS is net revenue per order divided by contribution before ads, where contribution is net revenue minus the full landed cost (product, shipping, fees and an allowance for refunds and chargebacks). For example, with a hypothetical 29.99 sale and 13.10 landed cost, contribution is 16.89 and break-even ROAS is 29.99 / 16.89 = 1.78.
+
+Q: How do I find a winning dropshipping product?
+A: No method can promise a winner. Score each idea on evidence you collect (demand over time, competition, margin after ads, shipping fit, return risk and legal limits), then run a small test with a loss cap you can afford and stop rules written before you spend.
+
+Q: How do I find a reliable dropshipping supplier?
+A: Shortlist two to four suppliers for the same product, read their recent negative reviews, test how they answer specific questions, and order a sample with the same shipping method your customers will get. Keep a second supplier that has also passed a sample.
+
+Q: How long should dropshipping delivery take?
+A: There is no single answer; it depends on the supplier's processing time, the shipping method and the destination. Measure your own delivered orders and show a range that about 9 out of 10 orders meet (the 90th percentile), not the supplier's fastest case.
+
+Q: Do dropshippers have to accept returns?
+A: In many countries online buyers have legal rights to cancel or to a remedy for faulty goods, and a store policy cannot remove them. The rules differ by country, so check the consumer authority's guidance for every market you sell to and cost your policy before publishing it.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/dropshipping-skills. Corrections with a source are the most welcome.
+
+### ecommerce-skills
+
+- Source: https://github.com/asimcreative/ecommerce-skills
+- Live page: https://asimcreative.github.io/ecommerce-skills/
+
+Ecommerce Skills is a free, open-source collection of 20 agent skills for running an online store: product page audits, checkout and cart abandonment fixes, shipping rates and free shipping thresholds, return and shipping policies, abandoned cart emails, discount break-even math, order fraud review and weekly sales reports. Each skill is a SKILL.md file that teaches an agent what to find out first, the order of work, the common traps and how to check the result for one store task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is a good conversion rate for an online store?
+A: There is no single good number, because it depends on price, product type, traffic source and device mix. Compare your store with its own past weeks and by traffic source; the weekly-store-report skill splits a sales change into sessions, conversion rate and average order value.
+
+Q: How do I work out how much a discount really costs?
+A: Divide the margin per unit before the discount by the margin per unit after it: that is how many times your normal unit sales you need to earn the same profit. For example, an item at 40 with 20 margin keeps only 10 at 25% off, so you must sell twice as many; if the margin after the discount is zero or negative, more sales only lose more.
+
+Q: Should I offer free shipping or a free shipping threshold?
+A: Only where the margin pays for it. Work out what each parcel really costs to send, then check that the smallest order at the threshold still makes money after shipping and fees, and count the shipping income you lose on orders that were already above the threshold.
+
+Q: How long should my return window be?
+A: It is a business choice, but where a country sets a legal minimum for online purchases your window cannot be shorter, and those rules differ by country and product type. Check the official consumer guidance for each market, then choose a window your warehouse can handle.
+
+Q: How do I reduce cart abandonment?
+A: Fix the causes first: show shipping costs early, allow guest checkout, cut extra fields, offer the payment methods your market expects and make error messages clear. Then add a short reminder sequence for people who gave valid consent, and measure it against a holdout group to see how many orders it really recovered.
+
+Q: What should I do when a customer says the parcel was delivered but not received?
+A: Check the carrier's delivery proof, ask the customer to check neighbours and safe places and confirm the address, then open a carrier claim within the carrier's deadline. In many markets the goods stay at the seller's risk until the customer receives them, so decide on a reship or refund rather than leaving the customer to deal with the carrier.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/ecommerce-skills. Corrections with a source are the most welcome.
+
 ### email-marketing-skills
 
 - Source: https://github.com/asimcreative/email-marketing-skills
@@ -3629,6 +3777,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/email-marketing-skills. Corrections with a source are the most welcome.
+
+### event-planning-skills
+
+- Source: https://github.com/asimcreative/event-planning-skills
+- Live page: https://asimcreative.github.io/event-planning-skills/
+
+Event Planning Skills is a free, open-source collection of 17 agent skills for event planning and event management: writing the event brief, building an event budget with cost per head, finding and contracting a venue, catering numbers, invitations and RSVP tracking, a minute-by-minute run sheet, a risk assessment and a post-event report. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one event planning task, and it asks you before anything is booked, paid or sent. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How far in advance should I start planning an event?
+A: It depends on the size, the city, the season and how fast venues and suppliers in your area get booked, so there is no single right number. Work backwards from the date, ask each supplier for their real lead time, and treat the venue, key speakers and the final numbers deadline as the dates everything else hangs on.
+
+Q: What should an event budget include?
+A: Venue hire and any food and drink minimum, catering, AV and production, decor and print, speakers and staff, guest costs, admin such as ticketing fees, permits and insurance, tax and service charges, and a contingency line. Mark each line as fixed or per guest so you can test the total at a low, expected and high headcount.
+
+Q: How many guests actually show up after they RSVP yes?
+A: There is no reliable general rate; it changes with price, distance, weather, audience and event type. Work out what share of yes replies attended your own past events, and plan within a range rather than one number.
+
+Q: What is a food and beverage minimum in a venue contract?
+A: It is the least you agree to spend on food and drink at the venue. If your spend falls short you usually pay the difference, so divide the minimum by the price per head to find the headcount that meets it, and compare that with your low estimate before signing.
+
+Q: What does attrition mean in a hotel contract?
+A: Attrition is how far your block of hotel rooms can fall before you pay for the unsold rooms. If you block 100 room nights with 20% attrition, you pay for any shortfall below 80, so check the review dates when you can cut the block without charge.
+
+Q: What is a run sheet for an event?
+A: A run sheet, or run of show, is a timed plan of the whole event day, from load-in to the last van out, with what happens, who leads each item, where, and the cues for sound, lights and slides. It keeps the venue, suppliers, hosts and crew working from the same times.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/event-planning-skills. Corrections with a source are the most welcome.
 
 ### financial-modeling-skills
 
@@ -3815,6 +4000,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/influencer-marketing-skills. Corrections with a source are the most welcome.
 
+### interview-prep-skills
+
+- Source: https://github.com/asimcreative/interview-prep-skills
+- Live page: https://asimcreative.github.io/interview-prep-skills/
+
+Interview Prep Skills is a free, open-source collection of 20 agent skills for job interview preparation: STAR method answers to behavioral questions, "tell me about yourself", tough questions like your greatest weakness, mock interviews with honest scores, case interview and market sizing practice, questions to ask the interviewer and thank-you emails. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one interview task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the STAR method for interview answers?
+A: STAR stands for situation, task, action and result. It structures an answer to a behavioral question so the listener hears the context briefly, then what you personally did and what came of it. Most of the answer should be the actions and the result.
+
+Q: How do I answer "tell me about yourself" in an interview?
+A: Give a 60 to 90 second professional summary: what you do now, two or three past steps that built the skills this role needs, each with one proof point, and why this role is your logical next step. Skip personal history and do not recite your whole resume.
+
+Q: How do I answer "what is your greatest weakness"?
+A: Name a real, work-relevant weakness that is not central to the role, say what you do to manage it, and give recent evidence that it is improving. Avoid disguised strengths such as working too hard, which interviewers tend to see through.
+
+Q: What questions should I ask at the end of an interview?
+A: Ask about what you need to decide: what success looks like in the first six months, the biggest problem the new person should solve, how the team settles disagreements, and the next steps in the process. Avoid questions the company website already answers.
+
+Q: Should I send a thank-you email after an interview?
+A: Norms differ by country and industry, but a short, specific note within a day is rarely a mistake. Mention something real from the conversation and keep it brief; it will not rescue a weak interview, but it can leave a good last impression.
+
+Q: How do I prepare for a case interview?
+A: Practise full cases out loud with someone playing the interviewer, and drill the parts separately: clarifying the question, building a structure that fits the problem, doing math aloud and giving a recommendation first. Memorised frameworks applied without thought usually score poorly.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/interview-prep-skills. Corrections with a source are the most welcome.
+
+### inventory-skills
+
+- Source: https://github.com/asimcreative/inventory-skills
+- Live page: https://asimcreative.github.io/inventory-skills/
+
+Inventory Skills is a free, open-source collection of 19 agent skills for inventory management and stock control: SKU naming, a stock ledger spreadsheet, goods receiving, cycle counts and stock takes, count variances, reorder points, safety stock, EOQ order quantities, dead stock, lot and expiry tracking, multichannel overselling and warehouse barcode labels. Each skill is a SKILL.md file that teaches an agent the order of work, the formulas with worked examples, the traps and the checks for one inventory job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I create SKU numbers for my products?
+A: Use short codes of capital letters, digits and hyphens, with the broadest part first (category, then product, then variant such as size and color), and leave out anything that can change, such as supplier or price. Never reuse a retired code, and keep supplier part numbers and barcodes in their own fields.
+
+Q: How do you calculate a reorder point?
+A: Reorder point = average daily demand x lead time in days + safety stock, where lead time runs from deciding to order until the stock is sellable. If stock is only checked every R days, use lead time + R. Compare it with on hand plus on order minus committed stock, not with on hand alone, or you will order twice.
+
+Q: What is the safety stock formula?
+A: When only demand varies, safety stock = z x standard deviation of demand per period x square root of lead time in the same periods, where z comes from the service level (about 1.65 for 95%). When lead time also varies, use z x sqrt(lead time x sd of demand squared + average demand squared x sd of lead time squared).
+
+Q: What is the difference between cycle counting and a physical inventory?
+A: A physical inventory (stock take) counts everything at one moment, usually with movement stopped. Cycle counting checks a small part of the stock on a regular schedule, so every item is counted several times a year and errors are found while the cause is still fresh.
+
+Q: How do you calculate inventory turnover?
+A: Divide cost of goods sold for the period by the average inventory at cost over the same period; days on hand is the period length divided by turns. Use cost on both sides, because dividing sales at selling price by stock at cost makes turnover look better than it is.
+
+Q: What is the EOQ formula?
+A: Economic order quantity = square root of (2 x annual demand x cost per order / holding cost per unit per year). The total cost curve is flat near the EOQ, so rounding to whole cartons, pallets or a supplier minimum usually costs very little.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/inventory-skills. Corrections with a source are the most welcome.
+
 ### invoicing-skills
 
 - Source: https://github.com/asimcreative/invoicing-skills
@@ -3851,6 +4110,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/invoicing-skills. Corrections with a source are the most welcome.
+
+### job-search-skills
+
+- Source: https://github.com/asimcreative/job-search-skills
+- Live page: https://asimcreative.github.io/job-search-skills/
+
+Job Search Skills is a free, open-source collection of 19 agent skills for job seekers: tailoring a resume or CV to a job description, rewriting resume bullet points, ATS format checks, cover letters, job application tracking, referral messages, salary research, salary negotiation and comparing job offers. Each skill is a SKILL.md file that teaches an AI agent the questions to ask, the order of work, the traps and the checks for one job search task, using only your real facts. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I tailor my resume to a job description?
+A: List the posting's must-haves, match each to real evidence from your work, then move that evidence into the top third of the resume and use the employer's terms where they mean the same thing. Never add skills or tools you do not have; tailoring changes emphasis, not facts.
+
+Q: How do I make my resume ATS friendly?
+A: There is no single ATS standard, but most systems read a one-column, text-based file with contact details in the body, standard headings and consistent dates. Paste your resume into a plain text editor: if the order is scrambled or text is missing, the layout needs fixing.
+
+Q: Do I still need a cover letter?
+A: Send one when the posting asks for it, and skip it when the posting says not to. When it is optional, a short letter that explains why this role and proves two or three must-haves can help, especially for career changers; a generic letter does not.
+
+Q: How do I answer the salary expectations question?
+A: First ask for the role's budgeted range. If pressed, give a researched range whose bottom is near your target and never below your walk-away number, and say it depends on the full package and scope. Rules on asking about pay history differ by place, so check the official rule where the job is.
+
+Q: How can I tell if a job offer is a scam?
+A: Be very wary if you are asked to pay to start, sent a cheque to buy equipment, asked to move money, or asked for bank logins or ID before any real interview. Verify the role through the company's official website and contact details, not the ones in the message.
+
+Q: Is it rude to negotiate a job offer?
+A: In many fields a polite, evidence-based counter is expected, and offers are seldom withdrawn over one, though it can happen. Ask once for a clear number with a reason, negotiate the whole package together, and know your walk-away number before you start.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/job-search-skills. Corrections with a source are the most welcome.
 
 ### local-seo-skills
 
@@ -3926,6 +4222,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/marketing-analytics-skills. Corrections with a source are the most welcome.
 
+### marketplace-seller-skills
+
+- Source: https://github.com/asimcreative/marketplace-seller-skills
+- Live page: https://asimcreative.github.io/marketplace-seller-skills/
+
+Marketplace Seller Skills is a free, open-source collection of 19 agent skills for people who sell on Amazon, eBay, Etsy, Walmart and other online marketplaces: checking account health, writing a suspension appeal, working out profit per unit after every fee, setting repricing rules with a floor, replying to buyers and bad reviews, getting more reviews within the rules, cutting ACOS, claiming lost FBA inventory and planning restocks. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one seller task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is account health on Amazon or another marketplace?
+A: It is the set of performance and policy measures a marketplace uses to judge a seller, such as order defect rate, late shipment rate, cancellation rate, valid tracking and policy notices. Each marketplace publishes its own targets and time windows, and missing them can cost the seller the buy box or the account.
+
+Q: How do I calculate profit per unit after marketplace fees?
+A: Start from the selling price without tax and subtract every per-unit cost: referral fee, fixed fees, fulfilment or postage, storage, inbound freight, ads per unit sold, a returns allowance and the landed product cost. Take the fees from your own marketplace's current fee pages and check the result against a real settlement report.
+
+Q: Is it allowed to give a discount or free product for a review?
+A: On the large marketplaces it is not, and in many countries incentivised or fake reviews also break consumer protection law. Ask every buyer the same neutral way through the marketplace's own tools, and never ask only happy buyers.
+
+Q: What should a plan of action for a suspended seller account include?
+A: The root cause stated as the seller's own failure, the actions already taken with dates, the steps that stop it happening again, and the documents the notice asked for. Keep it short and factual, and never alter or create documents.
+
+Q: What is the difference between ACOS and TACOS?
+A: ACOS is ad spend divided by the sales the ads are credited with. TACOS is ad spend divided by all sales, ad and organic, so it shows how much of the whole business depends on ads. An ad is profitable on its own sales when its ACOS is below contribution before ads divided by the selling price.
+
+Q: Do these skills work for Amazon, eBay, Etsy and Walmart sellers?
+A: Yes. They are written for marketplace selling in general and tell the agent to read fees, metrics and rules from your own marketplace and country pages rather than from memory. They read reports, do the maths and draft text, and ask for your OK before anything is sent, changed or paid for.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/marketplace-seller-skills. Corrections with a source are the most welcome.
+
 ### meeting-skills
 
 - Source: https://github.com/asimcreative/meeting-skills
@@ -3962,6 +4295,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/meeting-skills. Corrections with a source are the most welcome.
+
+### nonprofit-skills
+
+- Source: https://github.com/asimcreative/nonprofit-skills
+- Live page: https://asimcreative.github.io/nonprofit-skills/
+
+Nonprofit Skills is a free, open-source collection of 20 agent skills for nonprofits, charities and NGOs: grant research and grant writing, grant budgets and reports, fundraising appeals and campaigns, donor thank-you letters and donor retention, volunteer management, logic models and impact reports. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one real nonprofit task, and the agent drafts while your team approves and sends. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What should a grant proposal include?
+A: Whatever the funder's guidelines ask for, in their order and within their word limits. Most ask for a summary, a need statement, measurable objectives, activities, an evaluation plan, organizational capacity, sustainability and a budget with a budget justification, and every section must use the same numbers.
+
+Q: What is the difference between outputs and outcomes?
+A: Outputs count the work delivered, such as workshops held or meals served. Outcomes are changes in the people or conditions served, such as new skills, changed behavior or stable housing. A logic model links the two and shows the assumptions in between.
+
+Q: How do you calculate donor retention rate?
+A: Divide the number of donors who gave last year and again this year by the number of donors who gave last year. For example, if 220 of last year's 500 donors gave again, retention is 44%. Split first-time donors from repeat donors, because first-time donors often leave at a much higher rate.
+
+Q: What does LYBUNT mean in fundraising?
+A: LYBUNT stands for donors who gave Last Year But Unfortunately Not This year. SYBUNT means Some Year But Unfortunately Not This year. Both lists show lapsed donors who already know the organization and are worth a personal thank-you or a call.
+
+Q: How soon should a nonprofit thank a donor?
+A: As soon as you reasonably can: an automatic confirmation for online gifts and a personal thank-you within a few working days. Set a written standard your team can keep and check it every week; what a donation receipt must say depends on the rules in your country.
+
+Q: Do volunteers need background checks?
+A: It depends on the role and on the law where you work. Roles with unsupervised access to children or vulnerable adults usually need the strongest screening, while one-off event help may need only a sign-up form. Check your country's official guidance and your safeguarding policy.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/nonprofit-skills. Corrections with a source are the most welcome.
 
 ### operations-skills
 
@@ -4074,6 +4444,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/paid-ads-skills. Corrections with a source are the most welcome.
 
+### personal-branding-skills
+
+- Source: https://github.com/asimcreative/personal-branding-skills
+- Live page: https://asimcreative.github.io/personal-branding-skills/
+
+Personal Branding Skills is a free, open-source collection of 17 agent skills for building a personal brand online: a niche and positioning statement, a professional bio, a LinkedIn headline and about section, a tone of voice guide, content pillars, a posting schedule, portfolio case studies, a media kit and a check of what a search for your name shows. Each skill is a SKILL.md file that teaches an AI agent the questions to ask, the order of work, the traps and the checks for one personal branding task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is a personal brand?
+A: It is what people say you are good at and what they expect from you when your name comes up. You shape it by choosing a clear focus, showing real proof of your work and staying consistent across your profiles, posts and portfolio.
+
+Q: How do I build a personal brand on LinkedIn?
+A: Pick one focus and one audience, rewrite your headline and about section for that audience, then post on two or three topics you know well at a pace you can keep for months and leave thoughtful comments on other people's posts. Judge progress by messages, enquiries and profile visits, not likes.
+
+Q: How often should I post on LinkedIn to build a personal brand?
+A: As often as you can keep up for months, not weeks. For many people with a full-time job that means one or two good posts a week; a steady rhythm beats a burst of daily posts followed by silence.
+
+Q: Should a professional bio be in first or third person?
+A: Use third person for anything someone else publishes or reads aloud, such as event programmes, author boxes and press. Use first person on your own website, profiles and newsletter, and never mix the two in one bio.
+
+Q: How do I build a portfolio if my work is under NDA?
+A: Ask the client or employer what you may show, then anonymise the client, recreate screens with dummy data or describe your process and decisions without the confidential output. Personal or practice projects that use the same skills also work if you label them honestly.
+
+Q: Do I need a personal website if I already have a LinkedIn profile?
+A: Not always, but a site on your own domain is a page you control, it can hold full case studies and it often shows up when people search your name. If you want clients, speaking work or a design or writing career, it is usually worth having.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/personal-branding-skills. Corrections with a source are the most welcome.
+
 ### personal-finance-skills
 
 - Source: https://github.com/asimcreative/personal-finance-skills
@@ -4148,6 +4555,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/product-launch-skills. Corrections with a source are the most welcome.
 
+### product-listing-skills
+
+- Source: https://github.com/asimcreative/product-listing-skills
+- Live page: https://asimcreative.github.io/product-listing-skills/
+
+Product Listing Skills is a free, open-source collection of 18 agent skills for product listing optimization on Amazon, eBay, Etsy, Walmart, Daraz, Shopify and other marketplaces: keyword research, product titles, bullet points, descriptions, backend search terms, photo briefs, attributes, variations, compliance checks, suppressed listing fixes and full listing audits. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one listing task, and it checks the current marketplace rules instead of quoting limits from memory. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How long should a product title be?
+A: Each marketplace sets its own limit, often per category, and the limits change. Check the current style guide for your category, keep the product type in the first few words because phones show only the start, and stop adding words once they no longer help a shopper choose.
+
+Q: What should I put in backend search terms?
+A: Use real search words that are not already in your visible title, bullets or attributes, such as synonyms, regional spellings and uses. Leave out brand names, repeated words and claims, and stay within the field's limit, which some marketplaces count in bytes rather than characters.
+
+Q: Why is my listing suppressed?
+A: The platform usually says why in the listing status or a notification: commonly a missing required attribute, a main image that breaks the rules, a restricted claim, a pricing check or a stock problem. Fix only what the message points to, then wait for the platform to check again before editing more.
+
+Q: Do I need a barcode to list a product?
+A: Many marketplaces ask for a GTIN such as a UPC or EAN, which GS1 issues, and some check numbers against GS1 records. If your product has no barcode, look for the marketplace's exemption process instead of buying numbers from unofficial resellers.
+
+Q: How do I optimize a product listing?
+A: Start with the words buyers really type on your marketplace, put the product type and the deciding facts at the start of the title, fill every attribute the filters use, and make the images and bullets answer the questions in your reviews. Change one part at a time and compare results over the same length of time, so you know what helped.
+
+Q: Can I use a competitor's brand name in my listing?
+A: Usually not to catch their searches, and most marketplaces forbid it in titles and hidden fields. A truthful compatibility statement may be allowed in a specific form, so check your marketplace's policy on compatibility wording before using it.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/product-listing-skills. Corrections with a source are the most welcome.
+
 ### product-management-skills
 
 - Source: https://github.com/asimcreative/product-management-skills
@@ -4185,6 +4629,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/product-management-skills. Corrections with a source are the most welcome.
 
+### productivity-skills
+
+- Source: https://github.com/asimcreative/productivity-skills
+- Live page: https://asimcreative.github.io/productivity-skills/
+
+Productivity Skills is a free, open-source collection of 17 agent skills for weekly planning, task management, time blocking, prioritizing, email triage and weekly reviews. Each skill is a SKILL.md file that teaches an AI agent the questions to ask, the order of work, the common traps and the checks for one productivity job, from cleaning up a to-do list to beating procrastination. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the difference between a weekly review and weekly planning?
+A: A weekly review looks back: it clears inboxes, checks every project has a next action and chases waiting items. Weekly planning looks forward: it counts the free hours in the coming week and picks a few outcomes that fit. Doing the review first and the plan straight after works well for most people.
+
+Q: What is time blocking?
+A: Time blocking means booking slots in your calendar for specific tasks, so focus work gets protected time the way a meeting does. It works best when each block names one task chosen in advance, sits in your best hours and runs with notifications off.
+
+Q: How long should a focus session be?
+A: There is no single right length. The Pomodoro Technique uses 25-minute sprints with short breaks, which helps with starting dreaded tasks, while complex work often needs 60 to 120 minutes. Try one length for a week, note when focus fades, and adjust.
+
+Q: What is a next action in GTD?
+A: In the Getting Things Done (GTD) method, a next action is the very next visible, physical step on a task, written with a verb and enough detail to do it without another decision, such as 'Email Omar asking for the signed lease PDF'. It is the main fix for vague to-do items that never get started.
+
+Q: How do I prioritize tasks when everything is urgent?
+A: Ask what actually goes wrong, and for whom, if each task waits. Real deadlines with consequences and tasks that unblock other people go first. If even those do not fit the hours available, the problem is overload, and the answer is to renegotiate commitments rather than reorder them.
+
+Q: Is inbox zero worth it?
+A: The useful part is not a count of zero but a decision on every message, so nothing needing action is buried. Archiving mail with no action, turning requests into tasks and filtering automated mail gets most of the benefit, even if the inbox is rarely empty.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/productivity-skills. Corrections with a source are the most welcome.
+
+### professional-networking-skills
+
+- Source: https://github.com/asimcreative/professional-networking-skills
+- Live page: https://asimcreative.github.io/professional-networking-skills/
+
+Professional Networking Skills is a free, open-source collection of 18 agent skills for professional networking: cold networking messages, informational interview prep, job referral and reference requests, warm introductions, networking events, LinkedIn connection notes and keeping in touch. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one networking task, and the agent only drafts: you send every message yourself. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is an informational interview?
+A: It is a short conversation, often 15 to 30 minutes, where you ask someone about their work, field or career path to learn, not to apply for a job. You prepare specific questions, keep to the agreed time and send a thank-you note the same day.
+
+Q: How do I ask someone for a coffee chat without being awkward?
+A: Write a short message that says who you are, the specific reason you chose them, one small time-limited ask and a clear line that saying no is fine. Do not attach a resume or ask for a job in the same message.
+
+Q: How do I ask for a job referral?
+A: Ask for a referral to one specific opening, with the link, from someone who knows you or your work, and make it easy to say no. Then send a short pack with the role link, your resume and three lines on why you fit, so the referrer can submit it in minutes.
+
+Q: What is the difference between a referral and a reference?
+A: A referral is when someone inside a company puts your name forward for a specific job, usually early in the process. A reference speaks about your past work, usually near the end of the process, when an employer is close to making an offer.
+
+Q: How long should I wait before following up on a networking message?
+A: About a week or two is a common, polite wait for a cold message, shorter if there is a real deadline you can name. Send one short follow-up in the same thread, and stop if there is still no reply.
+
+Q: What should I write in a LinkedIn connection request note?
+A: Two or three short sentences: the real link between you (an event, an article, a shared employer), why you want to connect, and a light close. Leave out job requests, links and sales pitches, and check the note length limit your screen shows.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/professional-networking-skills. Corrections with a source are the most welcome.
+
 ### project-management-skills
 
 - Source: https://github.com/asimcreative/project-management-skills
@@ -4221,6 +4739,154 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/project-management-skills. Corrections with a source are the most welcome.
+
+### public-speaking-skills
+
+- Source: https://github.com/asimcreative/public-speaking-skills
+- Live page: https://asimcreative.github.io/public-speaking-skills/
+
+Public Speaking Skills is a free, open-source collection of 19 agent skills that help you prepare and give presentations, speeches and talks: audience and goal, outline, slides, speaker notes, rehearsal, stage fright, voice and body language, Q and A, webinars, speaking to camera, conference talk proposals and wedding toasts. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one speaking task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I stop being nervous before a presentation?
+A: Most speakers never stop feeling nervous; they learn to speak well while nervous. Rehearse aloud standing up, memorise the first two or three sentences, see the room or join the call early, and breathe out slowly for longer than you breathe in. If fear stops you working or you have panic attacks, talk to a doctor or a licensed mental health professional.
+
+Q: How do I start a presentation?
+A: Skip the long self-introduction and start with a hook: a specific true moment, a problem the audience has, a real question, or the point itself. Then say in one or two sentences what they will get by the end. Memorise those first lines so the most nervous minute runs on autopilot.
+
+Q: How many slides should a presentation have?
+A: There is no correct number. Plan one idea per slide, then time a rehearsal and check that no slide flashes past too fast to read or stays up so long people stop looking. The slide-deck-design skill helps you plan the list from your outline.
+
+Q: Should I memorise my speech or use notes?
+A: For most talks, memorise the first and last minute word for word and speak the middle from keyword notes. A fully memorised script suits short, formal speeches but needs much more practice, and one forgotten line can throw you.
+
+Q: What should I say if I don't know the answer to a question?
+A: Say you don't know, offer a specific next step such as sending the answer by a named day, and then do it. Guessing a number on stage costs more trust than an honest 'I'll check'.
+
+Q: How do I look natural when talking to a camera?
+A: Look into the lens rather than the screen, raise the camera to eye level, face the light, and picture one viewer just behind the lens. Use a little more energy than in normal conversation, record short takes, and check the playback on a phone.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/public-speaking-skills. Corrections with a source are the most welcome.
+
+### real-estate-skills
+
+- Source: https://github.com/asimcreative/real-estate-skills
+- Live page: https://asimcreative.github.io/real-estate-skills/
+
+Real Estate Skills is a free, open-source collection of 16 agent skills for real estate: writing fair, accurate listing descriptions, running a comparative market analysis (CMA), working out how much house you can afford, checking rental property cash flow and cap rate, screening tenants and tracking deadlines to closing. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one real estate task, with worked examples you can recompute. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I find out what my house is worth?
+A: Look at what similar nearby homes actually sold for recently, not their asking prices, and adjust for differences in size, condition and features. That is a comparative market analysis (CMA); it gives a likely range, and a lender or court usually needs a formal valuation or appraisal from a licensed valuer.
+
+Q: How do you calculate cap rate on a rental property?
+A: Cap rate is net operating income divided by the purchase price. Net operating income is the rent you expect to collect after vacancy, plus other income, minus operating costs such as property tax, insurance, management and repairs, but before loan payments and income tax.
+
+Q: What is cash-on-cash return in real estate?
+A: Cash-on-cash return is the yearly pre-tax cash flow after loan payments divided by the total cash you put in: down payment, buying costs and initial works. It shows the return on your own money in the first year and changes with the loan terms.
+
+Q: What costs are there when buying a home besides the down payment?
+A: Common costs include purchase taxes or registration fees, legal or conveyancing fees, lender fees, a survey or home inspection, insurance, moving and urgent repairs. The amounts and which ones apply differ by country, so get quotes and check the official tax source where you are buying.
+
+Q: What words should a real estate listing avoid under fair housing rules?
+A: Avoid words that describe who should live there rather than the property, such as references to age, family status, religion, national origin, sex or disability, and claims you cannot prove, such as safe or exclusive. Describe rooms, sizes, distances and features as facts, and check the fair housing or equality rules where the property is.
+
+Q: What is the difference between normal wear and tear and damage in a rental?
+A: Normal wear and tear is the decline from everyday living over the length of a tenancy, such as faded paint or carpet flattened in walkways. Damage goes beyond that, such as holes, burns or broken fittings. Local deposit rules and schemes decide how disputes are settled and what can be deducted.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/real-estate-skills. Corrections with a source are the most welcome.
+
+### restaurant-business-skills
+
+- Source: https://github.com/asimcreative/restaurant-business-skills
+- Live page: https://asimcreative.github.io/restaurant-business-skills/
+
+Restaurant Business Skills is a free, open-source collection of 18 agent skills for restaurant management: recipe costing and plate cost, menu pricing and menu engineering, actual vs theoretical food cost, food waste, stock takes and par levels, prep lists, covers forecasts, staff rotas, delivery app margins, review replies, allergen matrices, temperature logs and kitchen opening and closing checklists. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the checks for one real restaurant, cafe or takeaway job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I calculate food cost percentage?
+A: For one dish, divide its plate cost by the menu price excluding sales tax and multiply by 100: a 3.40 plate cost on a 12.50 pre-tax price is 27.2%. For a period, actual food cost is opening stock plus purchases minus closing stock, divided by food sales excluding tax.
+
+Q: What is a good food cost percentage for a restaurant?
+A: There is no single right figure; it depends on the concept, price point and labour model, so compare against your own good months rather than a number from the internet. Look at cash profit per plate as well, because a dish with a higher food cost percentage can still earn more money than a cheap one.
+
+Q: How do I price a menu item?
+A: Start from a costed recipe card, then compare three figures: plate cost divided by your target food cost percentage, plate cost plus the cash profit the dish must earn, and what similar places nearby charge. Add sales tax if your menu shows tax-inclusive prices, and round to the style of the rest of the menu.
+
+Q: What is menu engineering?
+A: Menu engineering sorts the dishes in each menu section by popularity and contribution margin (price excluding tax minus plate cost) into stars, plowhorses, puzzles and dogs. It shows which dishes to protect, reprice, promote, rework or remove, and it should be read together with what guests and staff say.
+
+Q: How much do delivery apps charge restaurants?
+A: It depends on the platform, country, city and plan, and terms change, so take the commission rate, payment fees and promotion rules from your own contract and a recent payout statement. Then rebuild one order line by line to see what it leaves after commission, packaging, refunds and food cost.
+
+Q: What temperature should a restaurant fridge be?
+A: Legal limits differ by country and region, so take the figure from your local food authority and your food safety plan. Many codes set cold holding at about 5 °C (41 °F) or below, but some differ, and the log should state the limit you must meet.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/restaurant-business-skills. Corrections with a source are the most welcome.
+
+### retail-store-skills
+
+- Source: https://github.com/asimcreative/retail-store-skills
+- Live page: https://asimcreative.github.io/retail-store-skills/
+
+Retail Store Skills is a free, open-source collection of 19 agent skills for retail store management: store layout, planograms, stocktakes and cycle counts, reorder points, markup and margin pricing, promotions, markdowns, shrinkage, staff rotas, till cash-ups and daily sales reports. Each skill is a SKILL.md file that teaches an AI agent the order of work, the formulas, the traps and the checks for one shop task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the difference between markup and margin?
+A: Markup is profit as a share of cost; margin is profit as a share of the selling price before tax. An item costing 6.00 sold at 7.80 has a 30% markup but only a 23% margin, and to get a 30% margin you divide cost by 0.70, which gives 8.57.
+
+Q: How do I calculate shrinkage in a shop?
+A: Work out book stock (opening count plus purchases, minus cost of goods sold and recorded write-offs), then subtract the value you actually counted after recounts. Divide that loss by net sales for the same period to get shrink as a percent of sales, state whether it is at cost or retail, and compare it with your own past periods.
+
+Q: How do I calculate a reorder point?
+A: A reorder point is daily sales times the lead time in days, plus safety stock. A shop that orders on fixed days can instead order up to daily sales times (lead time plus days between orders) plus safety stock, minus stock on hand and stock already on order, rounded up to the case pack.
+
+Q: How often should a small shop count its stock?
+A: Many shops do one full count a year and cycle count the rest of the time, counting the highest-value items about monthly and slow, cheap items once or twice a year. Ask your accountant whether your books need a full count on a set date.
+
+Q: How do I cash up a till at the end of the day?
+A: Count the drawer by denomination, take off the opening float, and compare the cash takings with the cash total on the till end-of-day report, allowing for paid-outs only if the report has not already taken them off. Check card terminal totals separately and record every over or short with its likely cause, even small ones.
+
+Q: What is GMROI in retail?
+A: GMROI is gross margin divided by average stock at cost for the same period. It shows how much margin each unit of money held in stock earned, which makes it useful for comparing categories that have very different margins and stock turns.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/retail-store-skills. Corrections with a source are the most welcome.
 
 ### sales-skills
 
@@ -4517,6 +5183,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/team-management-skills. Corrections with a source are the most welcome.
+
+### tech-interview-skills
+
+- Source: https://github.com/asimcreative/tech-interview-skills
+- Live page: https://asimcreative.github.io/tech-interview-skills/
+
+Tech Interview Skills is a free, open-source collection of 20 agent skills for coding interview prep: a study plan, DSA problem patterns, big O complexity, dynamic programming, graphs, system design, low-level design, take-homes, online assessments and mock technical interviews with scored feedback. Each skill is a SKILL.md file that teaches an agent the method, the traps and the checks for one interview task, so it coaches you instead of handing you answers. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How many LeetCode problems should I solve before a coding interview?
+A: There is no reliable magic number. Covering the main patterns, re-solving the problems you missed without looking at old code, and doing a few timed mock interviews usually helps more than a large count of problems solved once.
+
+Q: How long does it take to prepare for a coding interview?
+A: It depends on your starting point, the role level and the hours you really have each week. Time yourself on two medium problems from different patterns, then plan by pattern backwards from the interview date, keeping the last week for mocks and review instead of new topics.
+
+Q: Should I talk while I code in a technical interview?
+A: Yes. Explain your approach and its complexity before coding, narrate decisions rather than keystrokes while you type, and trace a test case out loud at the end. The interviewer can only credit reasoning they can hear or see.
+
+Q: How do I prepare for a system design interview?
+A: Practise one running order until it is automatic: requirements, rough estimates, API and data model, a simple high-level design, a deep dive on the hardest part, then failures and trade-offs. Ask your recruiter what the round assesses at your level, since expectations differ by company and seniority.
+
+Q: Which programming language is best for coding interviews?
+A: The one you write most fluently without looking things up, unless the role requires a specific language. Know its built-in hash maps, sets, queues, heaps and sorting well, including their costs and traps.
+
+Q: Can these skills help me during a live interview or online assessment?
+A: No. They are for preparation and practice. Using outside help during a live round or a test that forbids it usually breaks the company's rules, and the skills tell the agent to decline.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/tech-interview-skills. Corrections with a source are the most welcome.
+
+### technical-writing-skills
+
+- Source: https://github.com/asimcreative/technical-writing-skills
+- Live page: https://asimcreative.github.io/technical-writing-skills/
+
+Technical Writing Skills is a free, open-source collection of 17 agent skills for technical writing and software documentation: README files, how-to guides, beginner tutorials, API reference and quickstarts, release notes, changelogs, migration guides, troubleshooting pages, error messages, style guides and clarity edits. Each skill is a SKILL.md file that teaches an AI agent what to find out first, the order of work, the traps and how to test the result for one documentation task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is technical writing?
+A: Technical writing is writing that helps a specific reader understand or do something with a product, system or process, such as installing software, calling an API or fixing an error. It is judged by whether the reader can act on it correctly, so accuracy, clear structure and plain words matter more than style.
+
+Q: What is the difference between a tutorial and a how-to guide?
+A: A tutorial teaches a beginner by leading them along one fixed path to a working result. A how-to guide helps someone who already knows the basics reach a specific goal, so it skips teaching and lists only the steps for that goal.
+
+Q: What should a good README include?
+A: At minimum: what the project does and who it is for in one line, how to install it, a short working example with its output, where to get help, and the license. Longer details such as every option belong in separate docs linked from the README.
+
+Q: What is the difference between a changelog and release notes?
+A: A changelog is the complete, dated record of notable changes per version, usually a file in the repository. Release notes are written for a specific audience at release time and lead with what they must do and what they gain, so they are shorter and ordered by impact.
+
+Q: How do you write a good error message?
+A: Say what happened in the reader's terms, why if it is known and useful, and what they can do next. Avoid blame and internal jargon, and never expose sensitive details such as stack traces or whether an account exists.
+
+Q: What is docs as code?
+A: Docs as code means writing documentation in plain-text formats such as Markdown, keeping it in version control next to the code, and reviewing, testing and publishing it with the same tools as code: pull requests, automated checks and CI builds.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/technical-writing-skills. Corrections with a source are the most welcome.
 
 ### trading-skills
 
