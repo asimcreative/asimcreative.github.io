@@ -3147,7 +3147,7 @@ A: Yes. The handbook is MIT licensed. Keep the copyright notice and a link back 
 - Source: https://github.com/asimcreative/agent-skills
 - Live page: https://asimcreative.github.io/agent-skills/
 
-Agent Skills is one Claude Code plugin marketplace for every free skill collection by Muhammad Asim Saleem: 55 plugins with 1106 skills. Add the marketplace once, then install any collection by name.
+Agent Skills is one Claude Code plugin marketplace for every free skill collection by Muhammad Asim Saleem: 75 plugins with 1475 skills. Add the marketplace once, then install any collection by name.
 
 ### answer-engine-skills
 
@@ -5433,6 +5433,40 @@ A: Use it to try the idea, show a client or start your own version. A real busin
 Q: Can I get a custom version?
 A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
 
+### blood-donor-registry
+
+- Source: https://github.com/asimcreative/blood-donor-registry
+- Live page: https://asimcreative.github.io/blood-donor-registry/
+
+Blood Donor Registry is a free, open-source blood donor list and request board that keeps donors by blood group and area, shows who can give now after their wait gap, and matches each blood request to the right donors. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does a blood donor registry help find donors faster?
+A: Instead of scrolling a register or a chat group, the coordinator filters donors by blood group and area and sees at once who can give today. Donors who gave recently are shown with the days they still have to wait, so nobody calls them by mistake.
+
+Q: How long does a donor have to wait between donations?
+A: It depends on the country, the blood bank and the type of donation, so the app does not decide it. Enter the gap your blood bank uses in Settings; the demo starts at 90 days only as an example.
+
+Q: Does it match compatible blood groups?
+A: By default it lists donors of the same group. For whole blood and red cells you can also include compatible groups from the standard red cell chart. The blood bank still tests and cross-matches every bag.
+
+Q: Can donors add themselves?
+A: Yes. The Join screen is a mobile form. The donor gives their name, number, group, area and last donation date and agrees to be called.
+
+Q: Can families see donor phone numbers?
+A: No. The family's page shows only first names, areas and progress. The appeal message the coordinator copies has the family and coordinator numbers, not donor numbers.
+
+Q: Is Blood Donor Registry free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
 ### cafe-loyalty-card
 
 - Source: https://github.com/asimcreative/cafe-loyalty-card
@@ -5689,6 +5723,43 @@ A: Use it to try the idea, show a client or start your own version. A real busin
 Q: Can I get a custom version?
 A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
 
+### hardware-quote-maker
+
+- Source: https://github.com/asimcreative/hardware-quote-maker
+- Live page: https://asimcreative.github.io/hardware-quote-maker/
+
+Hardware Store Quote Maker is a free, open-source quotation maker for hardware and building material stores that builds a quote from your item list with units and rates, prints it on A4, lets the customer accept it from a link on their phone and turns it into an order. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How do I make a quotation for building materials?
+A: Start a new quote, pick or type the customer, then tap items from your list and type the quantity in the item's unit, such as bags of cement or kg of steel. The amount, subtotal, discount, delivery and total are worked out for you.
+
+Q: Can I sell the same item in different units?
+A: Each item has one unit and rate, for example cement by the bag and steel by the kg. Add a second item if you sell the same thing by another unit, or add a custom line with its own unit.
+
+Q: What happens to old quotes when rates change?
+A: Every quote line keeps the rate it was given, so a sent quote never changes by itself. The builder shows when the list rate is different, and Use latest rates updates a draft in one tap.
+
+Q: How does the customer accept a quote?
+A: Send them the link from the share message. It opens the quote on their phone with an Accept button and an Ask for changes button, and the store sees the answer at once.
+
+Q: Can I print the quote or save it as a PDF?
+A: Yes. The print screen shows the quote on an A4 page; press Print and choose your printer or Save as PDF in the browser.
+
+Q: Does it add sales tax?
+A: Only if you enter a rate. Set the tax name and percent in Settings, or change it on one quote. Tax rules differ by place and change over time, so check the rate that applies to your store.
+
+Q: Is Hardware Store Quote Maker free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
 ### hotel-front-desk
 
 - Source: https://github.com/asimcreative/hotel-front-desk
@@ -5752,6 +5823,148 @@ Q: Can I add tax to the price?
 A: You can enter a tax percent in Settings, and it is added on top of the drinks. Tax rules differ by place, so check the rate that applies to your shop.
 
 Q: Is Juice Bar Counter free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### lab-sample-tracker
+
+- Source: https://github.com/asimcreative/lab-sample-tracker
+- Live page: https://asimcreative.github.io/lab-sample-tracker/
+
+Lab Sample Tracker is a free, open-source lab sample tracking system that takes a diagnostic lab sample from the front desk to the report pickup counter, with tube labels, a pending list by test and a status screen for patients. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: What is a lab sample tracking system?
+A: It records each sample from the moment it is collected until the report is handed to the patient. Staff can see where every sample is, which tests are still pending and which reports are late.
+
+Q: Does it print barcode labels for sample tubes?
+A: Yes. After you register a sample it shows one label per tube type with the slip number as a Code 39 barcode. Print them on any printer; a label printer needs its own page size set in the browser's print settings.
+
+Q: How is the report due time worked out?
+A: Each test has a normal and an urgent turnaround time in hours. The due time is the collection time plus the longest turnaround among the sample's tests.
+
+Q: Can patients check their report status on their phone?
+A: Yes. The pickup screen works on a phone or a waiting room screen. The patient enters the slip number and sees the progress, the expected time and any balance. Only a short name is shown.
+
+Q: Does it store test results or make reports?
+A: No. It tracks samples, tests, stages and payments only. Results and the report itself stay in your lab's own system, and this demo gives no medical advice.
+
+Q: Can it work as a LIMS for my lab?
+A: It covers the front desk and sample tracking part of a lab system. A full LIMS also needs result entry, analyzer links, staff accounts and a shared database, which this demo leaves out.
+
+Q: Is Lab Sample Tracker free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### laundry-order-tracker
+
+- Source: https://github.com/asimcreative/laundry-order-tracker
+- Live page: https://asimcreative.github.io/laundry-order-tracker/
+
+Laundry Order Tracker is a free, open-source laundry and dry cleaning order system that gives every piece its own tag number, moves each order across a status board and checks every tag again at pickup. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How do tag numbers work in a laundry?
+A: Every piece gets its own number made of the order number and the piece number, like 1047-3. The tag stays on the garment through washing and pressing, so staff can match it to the right order at pickup.
+
+Q: Can customers check if their laundry is ready?
+A: Yes. The customer view shows the order's progress, ready date, pieces and balance when the customer types the order number from the slip. In this demo it works in the same browser only, because there is no server.
+
+Q: Can I set different rates for washing, dry cleaning and ironing?
+A: Yes. Each item in the rate list has its own rate for wash and iron, dry clean and iron only, and you can leave a service empty if you do not offer it. The sample rates are made up, so put in your own.
+
+Q: How does express service pricing work here?
+A: You set the express extra as a percent and the express turnaround in days. An express order adds that percent to the subtotal and gets the shorter ready date. Orders already saved keep the rate they were taken with.
+
+Q: Does it send WhatsApp or SMS messages?
+A: No. The pickup screen writes the ready message for you to copy and send from the shop phone, then you mark it as sent. Sending messages on its own needs a messaging service and a server.
+
+Q: Is Laundry Order Tracker free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### mobile-repair-tracker
+
+- Source: https://github.com/asimcreative/mobile-repair-tracker
+- Live page: https://asimcreative.github.io/mobile-repair-tracker/
+
+Mobile Repair Tracker is a free, open-source phone repair shop system that keeps a job card for every phone, from the fault and the estimate to the hand-over, and lets the customer check progress and approve the estimate by job number. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does a customer check the status of their phone repair?
+A: The job slip has a job number such as R-1042 and a link to the status page. The customer types the number and sees where the phone is, the estimate and the balance, without calling the shop.
+
+Q: Can the customer approve the repair estimate online?
+A: Yes. When the technician sends the estimate, the status page shows Approve repair and Decline buttons. Staff can also record an answer the customer gave by phone.
+
+Q: What goes on a mobile repair job card?
+A: In this demo: the customer name and mobile number, the phone brand, model and color, the last digits of the IMEI, accessories received, condition marks, the fault, the technician, the promised time, the estimate, payments and a history of every step.
+
+Q: What happens if the customer declines the estimate?
+A: The job is marked declined. Staff can send a new estimate or return the phone unrepaired, in which case only the checking fee set in Settings is charged.
+
+Q: Can I use my own repair prices and warranty?
+A: Yes. The price list, currency, warranty days, checking fee and slip note are all in Settings. The sample prices are made up, so replace them with your own.
+
+Q: Does it send SMS or WhatsApp messages to customers?
+A: No. This demo does not send messages. The customer checks the status page with the job number, and staff can call from the number on the job card.
+
+Q: Is Mobile Repair Tracker free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### optical-shop-orders
+
+- Source: https://github.com/asimcreative/optical-shop-orders
+- Live page: https://asimcreative.github.io/optical-shop-orders/
+
+Optical Shop Orders is a free, open-source order system for optical shops and opticians that keeps each customer's prescription, frame and lens order, lab status and balance in one place, and tells staff who to remind to collect their glasses. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: What should an optical shop order system track?
+A: The customer, the prescription used, the frame and lenses, the lab and ready date, the status of the job and the money taken and still due. This demo keeps all of that on one order and shows it on a board by status.
+
+Q: Does the app check or change the prescription?
+A: No. Staff copy the values as the optometrist wrote them. The app only flags format slips such as a missing axis or a value not in 0.25 steps, and it never suggests a prescription.
+
+Q: How do customers know their glasses are ready?
+A: The Reminders screen lists every order that is ready to collect with a filled-in message you can copy into your messaging app, and records when you sent it. Each order also has a customer status page.
+
+Q: Can I use my own frames, lens prices and labs?
+A: Yes. Edit frames, stock and prices on the Report and prices screen, and set the shop name, currency, labs, optometrists and the ready message in Settings. The prices in the demo are sample values.
+
+Q: Can I print a lab slip and a receipt?
+A: Yes. Open an order on the Orders screen and print the lab slip or the customer receipt. The Customers screen prints a copy of the latest prescription.
+
+Q: Is Optical Shop Orders free?
 A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
 
 Q: Where is the data stored?
@@ -5868,6 +6081,43 @@ A: Use it to try the idea, show a client or start your own version. A real busin
 Q: Can I get a custom version?
 A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
 
+### retail-pos-counter
+
+- Source: https://github.com/asimcreative/retail-pos-counter
+- Live page: https://asimcreative.github.io/retail-pos-counter/
+
+Retail POS Counter is a free, open-source point of sale system for small shops that lets the cashier scan barcodes, give a discount, take cash or a bank transfer, see the change to give and print a receipt, while the customer watches the total on a second screen. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: Can I use a USB barcode scanner with this POS?
+A: Yes. Most USB and Bluetooth scanners act like a keyboard: they type the code and press Enter. Keep the cursor in the scan box on the counter and each scan adds the product. Press F2 to jump back to the scan box.
+
+Q: Does it work with a receipt printer?
+A: The receipt uses the browser's print window and is sized for a narrow receipt printer, so any printer installed on the computer can print it. Silent printing straight to a receipt printer needs a small helper program, which this demo does not include.
+
+Q: How is the change worked out?
+A: The total is the subtotal minus the discount, plus tax if you set a tax rate. The change is the cash received minus that total, in whole rupees. The sale cannot be completed until the cash covers the total.
+
+Q: How do I add sales tax to the bill?
+A: Enter the percent in Settings. It is worked out on the total after discount and printed on the receipt. Tax rules differ by place and change, so check the rate that applies to your shop; the demo starts at 0%.
+
+Q: What does the customer display need?
+A: Any second screen, tablet or phone with a browser. In this demo it must be a window in the same browser as the counter, because there is no server to share data between devices.
+
+Q: Can I see sales for an earlier day?
+A: Yes. The sales report has a day picker and a 7 day chart; tap any day to see its totals, best sellers and receipts, and download them as CSV.
+
+Q: Is Retail POS Counter free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
 ### table-reservation-book
 
 - Source: https://github.com/asimcreative/table-reservation-book
@@ -5905,6 +6155,40 @@ A: Use it to try the idea, show a client or start your own version. A real busin
 Q: Can I get a custom version?
 A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
 
+### tailor-order-book
+
+- Source: https://github.com/asimcreative/tailor-order-book
+- Live page: https://asimcreative.github.io/tailor-order-book/
+
+Tailor Order Book is a free, open-source order book for tailor shops that saves each customer's measurements, books suit orders with design notes and tracks every piece from cutting to trial, ready and handed over. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How do tailors keep customer measurements?
+A: Most shops write them in a register or on a card. Here each customer has one saved set of kameez, shalwar and coat measurements in inches, and each order keeps a copy of the set it was cut from, so a later change does not alter old orders.
+
+Q: Can it remind me which orders are late or due today?
+A: Yes. The Today screen shows late orders, orders due today and tomorrow, missed trials and trials booked for today. The order board marks late orders in red.
+
+Q: Can the customer see their order status?
+A: Yes. Each order has a status page made for a phone. The shop copies a message with the link and sends it in any chat app. In this demo the page only works in the same browser, because there is no server.
+
+Q: Does it work for ladies' suits?
+A: The sample garments and measurement fields are for gents' clothes. You can add garments on the Shop screen, and a developer can add ladies' measurement fields in one file, demo/data.js.
+
+Q: Can I print a slip for the workshop?
+A: Yes. Print slip on an order prints a customer slip with the total, advance and dates, and a workshop slip with measurements, design and notes, with a cut line between them.
+
+Q: Is Tailor Order Book free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
 ### tiffin-service-manager
 
 - Source: https://github.com/asimcreative/tiffin-service-manager
@@ -5931,6 +6215,77 @@ Q: Does it take online payments?
 A: No. You record cash or bank transfer payments after you receive them. There is no card payment in this demo.
 
 Q: Is Tiffin Service Manager free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### udhaar-khata-book
+
+- Source: https://github.com/asimcreative/udhaar-khata-book
+- Live page: https://asimcreative.github.io/udhaar-khata-book/
+
+Udhaar Khata Book is a free, open-source shop credit ledger that records what each customer takes on credit and what they pay back, and keeps a running balance for every customer. It shows who is overdue, gives you a reminder message to copy into WhatsApp or SMS, and runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: What is an udhaar khata?
+A: It is the credit register a shop keeps for customers who take goods now and pay later. Each customer has a page with what they took, what they paid and what they still owe.
+
+Q: How does the app know a balance is overdue?
+A: Payments are counted against the oldest credit first. If the oldest unpaid credit is older than the number of days you set in Settings (30 in the demo), the balance is marked overdue.
+
+Q: Can I send payment reminders on WhatsApp?
+A: The app writes the reminder text for you and copies it with one tap. You paste it into WhatsApp or SMS yourself; the demo does not send messages.
+
+Q: Can I move my old paper register into it?
+A: Yes. Add each customer with an opening balance, or add entries with past dates on the customer ledger screen.
+
+Q: Can I set a credit limit for each customer?
+A: Yes. Each customer has a limit, and new customers get the default limit from Settings. The counter warns you when an entry takes a customer over the limit, but it still lets you save.
+
+Q: Does it work in Urdu?
+A: The screens are in English. Reminder messages come in English or Roman Urdu, and you can change both texts in Settings.
+
+Q: Is Udhaar Khata Book free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### vaccination-reminder-card
+
+- Source: https://github.com/asimcreative/vaccination-reminder-card
+- Live page: https://asimcreative.github.io/vaccination-reminder-card/
+
+Vaccination Reminder Card is a free, open-source child vaccination card and reminder tracker where parents or a clinic enter the schedule they were given, then see which doses are due, overdue or given and print the card. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How do I keep track of my child's vaccination dates?
+A: Add your child with the date of birth, then check the due dates against the schedule your doctor or clinic gave you and change any that differ. The card then shows the next visit, what is overdue and what is given, and you can print it.
+
+Q: Does this app tell me which vaccines my child needs?
+A: No. It is a record-keeping tool. The schedule in the demo is sample data only. Ask your doctor or vaccinator which vaccines your child needs and when, and enter that schedule.
+
+Q: Can a clinic use it to remind parents about due vaccines?
+A: Yes, as a starting point. The due list shows every overdue and coming visit with the parent's phone and a ready message to copy into SMS or WhatsApp. This demo does not send messages by itself.
+
+Q: What happens if a dose was given late or on a different date?
+A: Mark it given with the real date. Later visits keep the dates on the card, and you can change any of them to match the date the clinic gave you.
+
+Q: Can I print the vaccination card?
+A: Yes. Print card on the card screen prints every dose with its due date, the date given, the place, the batch and a column for a signature.
+
+Q: Is Vaccination Reminder Card free?
 A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
 
 Q: Where is the data stored?
