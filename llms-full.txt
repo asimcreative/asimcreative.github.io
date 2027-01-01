@@ -4767,6 +4767,40 @@ A: Use it to try the idea, show a client or start your own version. A real busin
 Q: Can I get a custom version?
 A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
 
+### clinic-token-queue
+
+- Source: https://github.com/asimcreative/clinic-token-queue
+- Live page: https://asimcreative.github.io/clinic-token-queue/
+
+Clinic Token Queue is a free, open-source token system for clinics that lets patients take a number on their phone, lets the doctor call the next patient and shows and reads out the number on a waiting room TV. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does a clinic token queue system work?
+A: Each patient gets a number for a doctor. The doctor calls the next number from a screen, and a TV in the waiting room shows and announces it, so nobody has to shout names or stand at the door.
+
+Q: Can emergency patients go before others?
+A: Yes. Reception marks a patient as Emergency and, with the default rules, they go first. The clinic can also give priority to groups such as senior citizens and set a fair turn so standard patients are not skipped for too long.
+
+Q: Can patients take a token from their phone?
+A: Yes. The TV and a printable poster show a QR code that opens the take-a-token page. In this demo the data stays in one browser, so a real phone and the reception laptop do not share tokens until you add a server.
+
+Q: Does the waiting room TV read out the number?
+A: Yes, after someone taps Turn on sound on the TV. It plays a chime and uses the browser's built-in speech, so the voice depends on the device. The words can be changed in Settings.
+
+Q: Does this app give medical advice?
+A: No. It only keeps the queue and the visit records. It does not ask about symptoms and does not give any medical advice.
+
+Q: Is Clinic Token Queue free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
 ### cloud-kitchen-order-board
 
 - Source: https://github.com/asimcreative/cloud-kitchen-order-board
@@ -4804,6 +4838,43 @@ A: Use it to try the idea, show a client or start your own version. A real busin
 Q: Can I get a custom version?
 A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
 
+### dental-appointment-book
+
+- Source: https://github.com/asimcreative/dental-appointment-book
+- Live page: https://asimcreative.github.io/dental-appointment-book/
+
+Dental Appointment Book is a free, open-source dental clinic appointment system that shows the day by chair or by dentist, keeps each patient's visit history with treatment notes, and lists tomorrow's visits with a ready reminder message. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: Can I see appointments by chair and by dentist?
+A: Yes. The calendar has a By chair view with one column per chair and a By dentist view with one column per dentist. Click an empty time in either view to book it.
+
+Q: How does it stop double bookings?
+A: When you save a visit, it checks the chair, the dentist and the patient for that time. If any of them is already booked, it tells you who and when, and does not save.
+
+Q: Does it send SMS or WhatsApp reminders?
+A: No. It writes the reminder message for each patient from your template. Staff copy it into SMS or WhatsApp, or tap SMS on a phone, and then mark it sent. Sending messages automatically needs a server and a messaging service.
+
+Q: Where are treatment notes kept?
+A: In the patient's file. Each finished visit saves the treatment, the tooth number, the note, the dentist and the fee. You can also add a note for a visit that was not on the calendar.
+
+Q: Can patients book online?
+A: Yes, in this demo. The online booking screen shows only free times for the treatment's length and sends a request that staff confirm on the calendar.
+
+Q: Does it give medical advice?
+A: No. It only keeps records the clinic writes, such as medical alerts and treatment notes. It does not diagnose, suggest treatment or give doses.
+
+Q: Is Dental Appointment Book free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
 ### food-delivery-dispatch
 
 - Source: https://github.com/asimcreative/food-delivery-dispatch
@@ -4830,6 +4901,43 @@ Q: Can I set my own delivery areas and fees?
 A: Yes. On the settings screen you add areas with a rough distance and your own delivery fee, and the customer picks their area when ordering. The demo fees and menu prices are made up.
 
 Q: Is Food Delivery Dispatch free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### gym-membership-desk
+
+- Source: https://github.com/asimcreative/gym-membership-desk
+- Live page: https://asimcreative.github.io/gym-membership-desk/
+
+Gym Membership Desk is a free, open-source gym membership management system that keeps members, plans and renewal dates in one place, checks members in at the door by member number and shows who is ending soon, who has ended and what the gym collected this month. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does gym check-in by member number work?
+A: Each member gets a number when they join. At the door they type it on the keypad, and the screen checks the plan end date and lets them in, warns them, or tells them to renew at the desk.
+
+Q: Can it remind members when their gym membership is about to end?
+A: Yes. The Renewals screen lists plans that end within the number of days you set, and makes a reminder message you can copy into SMS or WhatsApp. The demo does not send messages itself.
+
+Q: When does a renewed plan start?
+A: If the current plan is still running, the new one starts the day after it ends, so the member loses no days. If it has already ended, the new plan starts on the day of renewal.
+
+Q: Can I set my own plans and fees?
+A: Yes. On the Plans screen you can add plans of any number of months, change fees, switch plans off and set the admission fee and currency. The fees in the demo are sample numbers.
+
+Q: Does it take online payments?
+A: No. Paid records cash or a bank transfer that the desk has received. There is no card or online payment in this demo.
+
+Q: Can members use a card or fingerprint at the door?
+A: Not in this demo. It uses the member number typed on a keypad. A custom version can connect a card reader or a turnstile.
+
+Q: Is Gym Membership Desk free?
 A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
 
 Q: Where is the data stored?
@@ -4904,6 +5012,74 @@ Q: Can I add tax to the price?
 A: You can enter a tax percent in Settings, and it is added on top of the drinks. Tax rules differ by place, so check the rate that applies to your shop.
 
 Q: Is Juice Bar Counter free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### pharmacy-expiry-tracker
+
+- Source: https://github.com/asimcreative/pharmacy-expiry-tracker
+- Live page: https://asimcreative.github.io/pharmacy-expiry-tracker/
+
+Pharmacy Expiry Tracker is a free, open-source medicine expiry tracker that keeps every batch with its own expiry date, warns about expired and near-expiry stock, lists low stock to order and keeps a return-to-supplier list. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How do I track medicine expiry dates in a pharmacy?
+A: Record each delivery as a batch with its batch number and expiry date, then check a list sorted by expiry date. This app does that and marks batches as expired, expiring soon or near expiry from the number of days you choose.
+
+Q: What does first expiry, first out mean?
+A: It means the batch that expires first is sold first. When you record a sale here, the app takes packs from the batch with the earliest expiry date that has not expired yet.
+
+Q: Can I change when a medicine counts as near expiry?
+A: Yes. In Settings you set the days for expiring soon and for near expiry. The demo starts at 30 and 90 days, and every screen updates as soon as you save.
+
+Q: Does it handle returns of expired medicine to the supplier?
+A: It keeps the list. You move a batch to returns, print a return note for the supplier, mark it sent and record the credit. Each supplier has its own return rules, so the app does not decide what they will accept.
+
+Q: Does it give advice about medicines or doses?
+A: No. It is a stock and expiry record-keeping tool only. It does not give medical, dosage or treatment advice.
+
+Q: Is Pharmacy Expiry Tracker free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### physio-session-tracker
+
+- Source: https://github.com/asimcreative/physio-session-tracker
+- Live page: https://asimcreative.github.io/physio-session-tracker/
+
+Physio Session Tracker is a free, open-source physiotherapy clinic tracker that counts the sessions used and left on each patient's package, keeps a progress note and pain score for every visit, and builds a printable home exercise plan the patient can tick off on their phone. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How do I keep track of physiotherapy session packages?
+A: Sell the patient a package with a set number of sessions. Every time a session is recorded, one comes off that package, and the app shows sessions used, sessions left and any balance due.
+
+Q: What happens when a patient has no sessions left?
+A: The Today screen and the patient file mark the package as used up. When you record the next session, the form asks you to start a new package first.
+
+Q: Can patients see their exercise plan on their phone?
+A: Yes. The patient phone screen shows today's exercises, sessions left and the next visit. In this demo it works in the same browser only; a real setup needs a server so the patient's own phone gets the plan.
+
+Q: Can I print a home exercise sheet?
+A: Yes. The exercise plan screen has a Print sheet button. It prints the exercises, the amounts, your message and a tick box for each day of the week.
+
+Q: Does it diagnose patients or suggest treatment?
+A: No. It is a record-keeping tool. The physio decides the treatment and the exercises, and pain scores are what the patient reports.
+
+Q: Is Physio Session Tracker free?
 A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
 
 Q: Where is the data stored?

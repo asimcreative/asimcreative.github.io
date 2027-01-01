@@ -11,6 +11,7 @@ Sitemap: https://asimcreative.github.io/brand-strategy-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/business-plan-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/cafe-loyalty-card/sitemap.xml
 Sitemap: https://asimcreative.github.io/catering-quote-builder/sitemap.xml
+Sitemap: https://asimcreative.github.io/clinic-token-queue/sitemap.xml
 Sitemap: https://asimcreative.github.io/cloud-kitchen-order-board/sitemap.xml
 Sitemap: https://asimcreative.github.io/cold-outreach-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/content-marketing-skills/sitemap.xml
@@ -20,11 +21,13 @@ Sitemap: https://asimcreative.github.io/crypto-research-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/customer-success-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/customer-support-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/data-analysis-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/dental-appointment-book/sitemap.xml
 Sitemap: https://asimcreative.github.io/email-marketing-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/financial-modeling-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/food-delivery-dispatch/sitemap.xml
 Sitemap: https://asimcreative.github.io/forex-trading-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/freelancing-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/gym-membership-desk/sitemap.xml
 Sitemap: https://asimcreative.github.io/hotel-front-desk/sitemap.xml
 Sitemap: https://asimcreative.github.io/hr-recruiting-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/influencer-marketing-skills/sitemap.xml
@@ -37,6 +40,8 @@ Sitemap: https://asimcreative.github.io/operations-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/options-learning-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/paid-ads-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/personal-finance-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/pharmacy-expiry-tracker/sitemap.xml
+Sitemap: https://asimcreative.github.io/physio-session-tracker/sitemap.xml
 Sitemap: https://asimcreative.github.io/product-launch-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/product-management-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/project-management-skills/sitemap.xml
