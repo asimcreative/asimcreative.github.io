@@ -16,6 +16,7 @@ Sitemap: https://asimcreative.github.io/cafe-loyalty-card/sitemap.xml
 Sitemap: https://asimcreative.github.io/catering-quote-builder/sitemap.xml
 Sitemap: https://asimcreative.github.io/clinic-token-queue/sitemap.xml
 Sitemap: https://asimcreative.github.io/cloud-kitchen-order-board/sitemap.xml
+Sitemap: https://asimcreative.github.io/cod-order-risk-checker/sitemap.xml
 Sitemap: https://asimcreative.github.io/cold-outreach-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/content-marketing-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/contract-review-skills/sitemap.xml
@@ -36,6 +37,7 @@ Sitemap: https://asimcreative.github.io/financial-modeling-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/food-delivery-dispatch/sitemap.xml
 Sitemap: https://asimcreative.github.io/forex-trading-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/freelancing-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/gold-price-calculator/sitemap.xml
 Sitemap: https://asimcreative.github.io/gym-membership-desk/sitemap.xml
 Sitemap: https://asimcreative.github.io/hardware-quote-maker/sitemap.xml
 Sitemap: https://asimcreative.github.io/hotel-front-desk/sitemap.xml
@@ -58,6 +60,7 @@ Sitemap: https://asimcreative.github.io/nonprofit-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/operations-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/optical-shop-orders/sitemap.xml
 Sitemap: https://asimcreative.github.io/options-learning-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/order-tracking-page/sitemap.xml
 Sitemap: https://asimcreative.github.io/paid-ads-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/personal-branding-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/personal-finance-skills/sitemap.xml
@@ -78,6 +81,7 @@ Sitemap: https://asimcreative.github.io/restaurant-qr-ordering/sitemap.xml
 Sitemap: https://asimcreative.github.io/retail-pos-counter/sitemap.xml
 Sitemap: https://asimcreative.github.io/retail-store-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/sales-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/school-booklist-shop/sitemap.xml
 Sitemap: https://asimcreative.github.io/scriptwriting-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/seo-aeo-geo-audit/sitemap.xml
 Sitemap: https://asimcreative.github.io/seo-skills/sitemap.xml
@@ -100,3 +104,4 @@ Sitemap: https://asimcreative.github.io/udhaar-khata-book/sitemap.xml
 Sitemap: https://asimcreative.github.io/urdu-content-skills/sitemap.xml
 Sitemap: https://asimcreative.github.io/vaccination-reminder-card/sitemap.xml
 Sitemap: https://asimcreative.github.io/video-marketing-skills/sitemap.xml
+Sitemap: https://asimcreative.github.io/warranty-card-tracker/sitemap.xml

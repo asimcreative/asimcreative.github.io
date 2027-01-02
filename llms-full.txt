@@ -3184,7 +3184,7 @@ A: Yes. Open an issue or a pull request at https://github.com/asimcreative/acade
 - Source: https://github.com/asimcreative/agent-skills
 - Live page: https://asimcreative.github.io/agent-skills/
 
-Agent Skills is one Claude Code plugin marketplace for every free skill collection by Muhammad Asim Saleem: 75 plugins with 1475 skills. Add the marketplace once, then install any collection by name.
+Agent Skills is one Claude Code plugin marketplace for every free skill collection by Muhammad Asim Saleem: 85 plugins with 1653 skills. Add the marketplace once, then install any collection by name.
 
 ### answer-engine-skills
 
@@ -5982,6 +5982,40 @@ A: Use it to try the idea, show a client or start your own version. A real busin
 Q: Can I get a custom version?
 A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
 
+### cod-order-risk-checker
+
+- Source: https://github.com/asimcreative/cod-order-risk-checker
+- Live page: https://asimcreative.github.io/cod-order-risk-checker/
+
+COD Order Risk Checker is a free, open-source tool for online shops that checks cash-on-delivery orders before shipping with clear rules you can tune, and suggests whether to ship, call to confirm or ask for an advance. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How do I check if a COD order is fake before shipping?
+A: Look at the phone number, the address, earlier refusals from the same phone, the order size and repeat orders, then call when in doubt. This tool runs those checks for every order and lists the reasons, so you decide faster.
+
+Q: Does it use machine learning or predict who will refuse?
+A: No. It is a checklist of rules with points you set yourself. It does not learn from data and it does not claim any accuracy.
+
+Q: How is the recommended action chosen?
+A: For each order it works out an expected cost for shipping, calling and asking for an advance from your own return cost, call cost, margin and refusal rate estimates, and suggests the lowest. The screen shows the sum.
+
+Q: What columns does the CSV need?
+A: Customer name, phone and COD amount are needed. Order ID, date, address, city, items, quantity, discount, account age, prior orders, prior refusals, phone confirmed and advance paid are optional. A template and a 200-row sample file come with the demo.
+
+Q: Can it reduce returns for my online store?
+A: It helps you spot orders worth a call or an advance before you ship. How much it helps depends on your customers and your follow-up, so the cost saved on the dashboard is only an estimate from your own numbers.
+
+Q: Is COD Order Risk Checker free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
 ### dental-appointment-book
 
 - Source: https://github.com/asimcreative/dental-appointment-book
@@ -6045,6 +6079,43 @@ Q: Can I set my own delivery areas and fees?
 A: Yes. On the settings screen you add areas with a rough distance and your own delivery fee, and the customer picks their area when ordering. The demo fees and menu prices are made up.
 
 Q: Is Food Delivery Dispatch free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### gold-price-calculator
+
+- Source: https://github.com/asimcreative/gold-price-calculator
+- Live page: https://asimcreative.github.io/gold-price-calculator/
+
+Gold Price Calculator is a free, open-source jewellery counter calculator that works out the price of an item from today's gold rate, its weight, purity and making charges, and prints a clear estimate. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How is the price of gold jewellery worked out?
+A: The gold weight (gross weight less stones, plus any wastage) is multiplied by the rate per gram for its purity. Making charges and stone charges are then added, and old gold, discount and tax are applied to the estimate.
+
+Q: How do I get the 22K rate from the 24K rate?
+A: The app works it out by karat, so 22K is 22/24 of the 24K rate and 18K is 18/24. Many shops use their own 22K or 21K rate instead; type it on the Rates screen and the app uses it.
+
+Q: Does the app know today's gold rate?
+A: No. Gold rates change every day and differ by city, so the owner enters the rate each day. The demo starts with a sample rate that is not a market rate.
+
+Q: How many grams are in one tola?
+A: The app starts at 11.664 grams for one tola, with 12 masha in a tola and 8 ratti in a masha. You can change the grams in a tola in Settings if your market uses a different value.
+
+Q: Can it take old gold in exchange?
+A: Yes. Add old gold by purity and weight on the counter. Your shop's deduction comes off the weight, the rest is valued at today's rate and taken off the total.
+
+Q: Does it add tax to the estimate?
+A: Only if you enter a tax percent in Settings. It starts at 0 because tax rules on gold differ by place and change over time, so check the rate that applies to you.
+
+Q: Is Gold Price Calculator free?
 A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
 
 Q: Where is the data stored?
@@ -6346,6 +6417,43 @@ A: Use it to try the idea, show a client or start your own version. A real busin
 Q: Can I get a custom version?
 A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
 
+### order-tracking-page
+
+- Source: https://github.com/asimcreative/order-tracking-page
+- Live page: https://asimcreative.github.io/order-tracking-page/
+
+Order Tracking Page is a free, open-source order status page for online shops that lets customers check their order with the order number and phone number, while staff update the status and add notes from an admin screen. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How can customers track an order without making an account?
+A: They enter the order number and the phone number they used when ordering. The page shows the order only when both match, so someone with just an order number cannot see the details.
+
+Q: Can I add a note when I change the order status?
+A: Yes. Every update can carry a note. Leave "Show this note to the customer" on for notes like a delivery time, or turn it off for staff-only notes.
+
+Q: Does it get updates from courier companies on its own?
+A: No. Staff type the courier name, the tracking number and the status. A custom version can read courier updates automatically where the courier offers a way to do that.
+
+Q: Can customers ask a question about their order?
+A: Yes. The question shows on the staff screens with a flag, and a short sound if staff turned it on. The reply is a note on the order, and it appears on the customer's page.
+
+Q: How does it handle cash on delivery?
+A: The customer page shows the total to keep ready for the rider. When the cash or a bank transfer arrives, staff tap Paid, and the Orders screen shows how much cash on delivery is still to come in.
+
+Q: Can I change the messages customers see?
+A: Yes. Settings has a message for each status, such as On hold or Out for delivery. Saved changes show on the tracking page at once.
+
+Q: Is Order Tracking Page free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
 ### pharmacy-expiry-tracker
 
 - Source: https://github.com/asimcreative/pharmacy-expiry-tracker
@@ -6477,6 +6585,40 @@ Q: Can I see sales for an earlier day?
 A: Yes. The sales report has a day picker and a 7 day chart; tap any day to see its totals, best sellers and receipts, and download them as CSV.
 
 Q: Is Retail POS Counter free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### school-booklist-shop
+
+- Source: https://github.com/asimcreative/school-booklist-shop
+- Live page: https://asimcreative.github.io/school-booklist-shop/
+
+School Book List Shop is a free, open-source school book list system for bookshops that keeps every school's class list with prices, lets parents see the set price and ask for a set, and helps staff pack it, track missing items and see bundles sold. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How does a bookshop manage school book lists for many schools?
+A: Keep one list per school and class with every book, copy and stationery item and its quantity. When a family comes in, staff pick the list instead of reading a paper copy, and the set price is worked out from current prices.
+
+Q: Can parents see the book list and price before they come to the shop?
+A: Yes. The parent view shows the class list, the price of each bundle and the total. Parents can untick what they already have and send the list, so the set is packed before they arrive.
+
+Q: What happens when a book is out of stock?
+A: The line is marked missing when the set is packed. The parent sees that the item will follow, the family can take the rest, and the item waits on the Missing items screen until stock arrives and staff hand it over.
+
+Q: How is the set price worked out?
+A: It is the total of the items in the bundle, less the bundle discount percent you set, rounded down to the amount you choose, such as the nearest 10. Discounts and rounding are your own choice and start as sample values.
+
+Q: Does it take online payments?
+A: No. Staff tap Paid cash or Paid bank transfer once they have received the money. There is no card or online payment in this demo.
+
+Q: Is School Book List Shop free?
 A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
 
 Q: Where is the data stored?
@@ -6656,6 +6798,40 @@ Q: Can I print the vaccination card?
 A: Yes. Print card on the card screen prints every dose with its due date, the date given, the place, the batch and a column for a signature.
 
 Q: Is Vaccination Reminder Card free?
+A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
+
+Q: Where is the data stored?
+A: In your own browser (localStorage). Nothing is sent to a server, so the demo works offline, but data on one device is not shared with another device.
+
+Q: Can I use it for a real business?
+A: Use it to try the idea, show a client or start your own version. A real business usually needs a database, staff accounts and backups, which this demo leaves out on purpose.
+
+Q: Can I get a custom version?
+A: Yes. Aymeetech builds custom versions with a real database, staff accounts, online payments and your branding.
+
+### warranty-card-tracker
+
+- Source: https://github.com/asimcreative/warranty-card-tracker
+- Live page: https://asimcreative.github.io/warranty-card-tracker/
+
+Warranty Card Tracker is a free, open-source warranty tracking system for electronics and appliance shops that records each item sold with its serial number and warranty period, prints the warranty card, lets anyone check the warranty by serial or phone number, and tracks every claim until the item is handed back. It runs in the browser with sample data, so you can try every screen without creating an account.
+
+Q: How do I keep warranty records for an electronics shop?
+A: Record each item at the time of sale with the customer's name, phone number, the serial number and the warranty period, and give the customer a card with the same details. This demo does that and works out the end date and days left for you.
+
+Q: Can a customer check their warranty with just a phone number?
+A: Yes. On the check warranty screen they can type the phone number given at the time of sale, the serial number or the card number, and they see every item that matches.
+
+Q: How is the warranty end date worked out?
+A: It adds the warranty months to the sale date and covers up to the day before. An item sold on 15 January with 12 months is covered up to and including 14 January the next year.
+
+Q: What happens to the serial number when an item is replaced?
+A: When staff mark a claim as Replaced they can enter the new serial. The record then shows the new serial and keeps the old one, and both still find the item.
+
+Q: Can I print warranty cards?
+A: Yes. Each sale has a Print card button on the new sale and sold items screens. The print layout shows only the card, with your shop name, address and terms from Settings.
+
+Q: Is Warranty Card Tracker free?
 A: Yes. It is open source under the MIT license. You can use it, change it and use it for clients.
 
 Q: Where is the data stored?
