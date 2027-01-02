@@ -1459,7 +1459,7 @@ A: npm test runs the suite with Node's built-in test runner, against the source 
 - Source: https://github.com/asimcreative/free-business-apps
 - Live page: https://asimcreative.github.io/apps/
 
-15 free, open-source business apps for small businesses, in 2 groups so far: Food and hospitality, Health and fitness. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.
+25 free, open-source business apps for small businesses, in 3 groups so far: Food and hospitality, Health and fitness, Shops and retail. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.
 
 ### github-profile-readme-generator
 
@@ -3142,6 +3142,43 @@ A: Yes. The handbook is MIT licensed. Keep the copyright notice and a link back 
 
 ## Agent skills
 
+### academic-writing-skills
+
+- Source: https://github.com/asimcreative/academic-writing-skills
+- Live page: https://asimcreative.github.io/academic-writing-skills/
+
+Academic Writing Skills is a free, open-source collection of 19 agent skills for academic writing: finding a research question and gap, searching and reviewing the literature, writing each section of a research paper or thesis, checking citations and references, choosing a journal and responding to reviewers. Each skill is a SKILL.md file that teaches an AI agent the order of work, the common mistakes and the checks for one academic writing task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I find a research gap?
+A: Read recent studies and reviews in the area and look for conflicting findings, groups or settings left out, shared design weaknesses, and the future research the authors themselves suggest. A gap is a reason the field needs the answer, not only the fact that a topic has not been studied.
+
+Q: What is the difference between a literature review and an annotated bibliography?
+A: An annotated bibliography summarises sources one at a time. A literature review groups sources by theme or debate, makes claims about what the field knows, explains where studies disagree, and ends at the gap your research addresses.
+
+Q: What is the IMRaD format of a research paper?
+A: IMRaD stands for Introduction, Methods, Results, and Discussion. It is the standard order for empirical research articles in many fields, though some fields and journals use other structures, so check the target journal's author guidelines.
+
+Q: How do I respond to reviewer comments?
+A: Number every comment, answer each one in turn, say exactly what you changed and where, and quote the new text. When you disagree, explain why with evidence and offer a compromise such as a sensitivity analysis or a clarified sentence.
+
+Q: How can I tell if a journal is predatory?
+A: Warning signs include unsolicited flattering invitations, promises of very fast publication, unverifiable editorial boards, indexing or metrics you cannot confirm in the index itself, and unclear fees. Also check that the website is the real journal, since hijacked journals copy a genuine title, and use the Think. Check. Submit. checklist before you submit.
+
+Q: Can I use AI tools to help write my thesis or paper?
+A: It depends on your university's and the journal's policy, which differ and change. Many allow some help with language or structure but require disclosure, and some forbid it for assessed work, so read the current policy before you start and never let a tool create citations or data for you.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/academic-writing-skills. Corrections with a source are the most welcome.
+
 ### agent-skills
 
 - Source: https://github.com/asimcreative/agent-skills
@@ -3741,6 +3778,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/ecommerce-skills. Corrections with a source are the most welcome.
 
+### editing-proofreading-skills
+
+- Source: https://github.com/asimcreative/editing-proofreading-skills
+- Live page: https://asimcreative.github.io/editing-proofreading-skills/
+
+Editing and Proofreading Skills is a free, open-source collection of 16 agent skills that help an AI agent edit and proofread like a professional editor: choosing the level of edit, structural (developmental) editing, line editing, copyediting, style sheets, consistency checks, citation and number checks, trimming to a word count and a final proofread of the text and the page proofs. Each skill is a SKILL.md file that teaches the agent the order of work, the traps and the checks for one editing job, and it returns tracked changes and queries for you to decide. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the difference between editing and proofreading?
+A: Editing improves the text: its structure, its sentences, and its correctness and consistency. Proofreading is the last check of an approved text, often after layout, to catch remaining errors while changing as little as possible.
+
+Q: What are the different levels of editing?
+A: From big to small: a structural or developmental edit (does the whole piece work), a line edit (how each sentence reads), a copyedit (correctness and consistency against a style) and a proofread (the final check for errors). Publishers name and combine these differently, so agree the scope in plain words before starting.
+
+Q: What is the difference between a line edit and a copyedit?
+A: A line edit works on how sentences read: clarity, rhythm, word choice and voice. A copyedit makes the text correct and consistent: grammar, spelling, punctuation, house style and the same terms, numbers and names throughout.
+
+Q: What is a style sheet in editing?
+A: A style sheet is a list of the decisions made for one document or series: chosen spellings, capitals, hyphens, number and date styles, names and abbreviations. It sits on top of a general style guide and keeps writers, editors and proofreaders applying the same choices.
+
+Q: How do I proofread my own writing?
+A: Take a break first, change how the text looks, read it aloud, and check one kind of error per pass: words, punctuation, names and numbers, headings and links. Use a spell-checker as a safety net only, because it accepts real words in the wrong place.
+
+Q: Can an AI agent edit or proofread my document?
+A: With these skills an agent can suggest edits, tracked changes and author queries for you to review. It works on a copy, keeps your original, and does not accept changes, send, publish or overwrite files without your OK; facts, quotes and legal or technical claims stay your decision.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/editing-proofreading-skills. Corrections with a source are the most welcome.
+
 ### email-marketing-skills
 
 - Source: https://github.com/asimcreative/email-marketing-skills
@@ -3814,6 +3888,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/event-planning-skills. Corrections with a source are the most welcome.
+
+### fact-checking-skills
+
+- Source: https://github.com/asimcreative/fact-checking-skills
+- Live page: https://asimcreative.github.io/fact-checking-skills/
+
+Fact Checking Skills is a free, open-source collection of 19 agent skills for fact checking claims, statistics, quotes, photos, videos, documents and websites before you share or publish them. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the evidence needed for one verification job, from reverse image search and deepfake checks to a full pre-publication fact check. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do you fact check a claim?
+A: Restate the claim so it can be shown true or false, search for an existing fact check, read what independent sources say, and trace the claim back to the original record or data. Then give a verdict that matches the evidence, including 'unproven' when the evidence is not there.
+
+Q: How can I tell if a photo is real or old?
+A: Run a reverse image search in more than one search engine, sort the results by date, and look for the earliest copy with a named photographer or agency caption. If the photo was online before the event it is said to show, it is a real photo used in a false context.
+
+Q: How do you check if a viral video is fake or old?
+A: Take keyframes from the clip and reverse search them, then find the first upload and who posted it. Match landmarks, signs, weather and shadows to the claimed place and date, and look for cuts or speed changes.
+
+Q: Can you tell if an image is AI-generated?
+A: Not reliably from one test. Detection tools give probabilities, make mistakes in both directions and fall behind new generators, so the first upload, content credentials and independent records of the event matter more than any single score.
+
+Q: How can I tell if a news website is fake?
+A: Read the domain letter by letter for lookalikes, check when it was registered and what web archives show it held before, and search the site name with words like fake, satire or impostor. This lateral reading, checking what others say about a site, is more reliable than judging its design or About page.
+
+Q: How do I find out if a quote is real?
+A: Search a short, distinctive phrase in exact-match quotes and look for the earliest dated record, such as a recording, transcript or the person's own writing. Quote sites and memes rarely give sources, and a real quote can still mislead without its context.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/fact-checking-skills. Corrections with a source are the most welcome.
 
 ### financial-modeling-skills
 
@@ -4296,6 +4407,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/meeting-skills. Corrections with a source are the most welcome.
 
+### newsletter-skills
+
+- Source: https://github.com/asimcreative/newsletter-skills
+- Live page: https://asimcreative.github.io/newsletter-skills/
+
+Newsletter Skills is a free, open-source collection of 20 agent skills for starting and growing an email newsletter: picking a niche and format, setting a schedule you can keep, setting up SPF, DKIM and DMARC, writing the signup page, welcome email and subject lines, growing the list with consent, and reading open rates, click rates and unsubscribes honestly. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one newsletter task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I start a newsletter?
+A: Decide who it is for and what each issue promises, pick a format and a schedule you can keep in a busy week, and set up a platform that sends from your own domain. Write the signup page and welcome email, have two issues ready, then invite people who already know your work to sign up themselves.
+
+Q: How often should I send a newsletter?
+A: As often as you can keep up in a busy week, not a good one. Time one full issue, divide your bad-week hours by that time, and pick weekly, fortnightly or monthly at or below that; a steady monthly letter builds more trust than a weekly one that often misses.
+
+Q: Are newsletter open rates still accurate?
+A: Not very. Some mail apps preload images through a privacy proxy, which records opens that did not happen, while image blocking hides real ones. Use opens as a rough trend and judge issues mainly by clicks, replies, unsubscribes and complaints.
+
+Q: Do I need SPF, DKIM and DMARC for a newsletter?
+A: Yes, if you send from your own domain. They let mailbox providers check the mail really comes from you, and large providers ask bulk senders to authenticate. Use the exact records your platform gives, keep a single SPF record, and start DMARC on p=none so existing business mail keeps working.
+
+Q: How do I get my first 100 newsletter subscribers?
+A: Usually from people who already know your work and from places your readers already gather. Invite them personally to sign up through your real form, share the useful part of each issue where the rules allow, and fix the signup page first; never add people who did not opt in or buy a list.
+
+Q: How much should I charge for a newsletter sponsorship?
+A: Work it out from your own numbers: emails delivered, clicks on past sponsor links, and published rates of similar newsletters in your niche. Price per thousand delivered (CPM) gives a starting point, which you then check against the cost per click the sponsor would pay.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/newsletter-skills. Corrections with a source are the most welcome.
+
 ### nonprofit-skills
 
 - Source: https://github.com/asimcreative/nonprofit-skills
@@ -4517,6 +4665,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/personal-finance-skills. Corrections with a source are the most welcome.
+
+### podcast-skills
+
+- Source: https://github.com/asimcreative/podcast-skills
+- Live page: https://asimcreative.github.io/podcast-skills/
+
+Podcast Skills is a free, open-source collection of 18 agent skills for starting and running a podcast: planning the show format, researching and booking guests, writing interview questions, recording remotely, editing, writing show notes, titles and transcripts, and promoting each episode. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the checks for one podcasting job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How long should a podcast episode be?
+A: There is no correct length. Fit each episode to the content it really has and to when your listener listens, such as a commute or a workout, and cut to the good parts instead of filling time to reach a target.
+
+Q: What equipment do I need to start a podcast?
+A: A USB microphone, wired closed headphones and a quiet room with soft furnishings are enough to start; the room and keeping the mic close matter more than an expensive mic. Record each person on their own track, in a lossless format such as WAV, if your software allows it.
+
+Q: How do I get guests on my podcast?
+A: Write a short, personal invitation that names a specific piece of the guest's work, offers one angle that suits your audience, and makes it easy to say yes or no. Send it through the contact route they publish, follow up once, and keep a tracker so nobody is chased twice.
+
+Q: Is it legal to record a podcast guest over a call?
+A: Call recording laws differ by country and sometimes by state or province: some need only one person on the call to agree, others need everyone. The safe habit is to tell every guest in advance, get a clear yes on the recording, and ask a lawyer where you and your guests are about a written release.
+
+Q: How many downloads is good for a podcast?
+A: There is no single honest benchmark, because media hosts count downloads differently and published figures vary by source and year. Compare each episode with your own median at the same age, such as the first 7 or 30 days, and judge the show against your own goal.
+
+Q: How do I get my podcast on Apple Podcasts and Spotify?
+A: Publish a trailer or first episode on a media host, which gives you an RSS feed, and check the feed with a podcast feed validator. Then submit the feed address in each directory's podcaster account and confirm ownership through the feed email; review times differ, so submit before you announce a launch date.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/podcast-skills. Corrections with a source are the most welcome.
 
 ### product-launch-skills
 
@@ -4814,6 +4999,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/real-estate-skills. Corrections with a source are the most welcome.
 
+### research-skills
+
+- Source: https://github.com/asimcreative/research-skills
+- Live page: https://asimcreative.github.io/research-skills/
+
+Research Skills is a free, open-source collection of 18 agent skills for research and fact-checking: writing a research question, building Boolean searches, checking whether a source is credible, tracing a statistic to its original source, verifying quotes and images, checking citations, building a literature review and writing up findings. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one research task, and never lets it invent a source or a number. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How do I know if a source is credible?
+A: Judge it for the specific claim you want to use it for. Look the publisher and author up on other sites, check who owns and funds them and what they gain, see whether the source links to primary evidence, and find whether independent sources report the same thing.
+
+Q: What is lateral reading?
+A: Lateral reading means leaving a page to find out what other sources say about it, instead of judging it by its own look and About page. Professional fact-checkers work this way because a polished site is easy to build and an outside record is not.
+
+Q: How do you fact-check a claim?
+A: Split the claim into the separate facts it contains, including any cause it implies, and check each against the source closest to it: the official data, the full transcript, the court record or the original study. Then rate the claim as worded and write the accurate version.
+
+Q: How do I find the original source of a statistic?
+A: Follow each citation back, one link at a time, until you reach the dataset, study or official document that first produced the number. If there is no citation, search the exact figure and a distinctive phrase in quotes and look for the earliest dated copy, then compare the original wording with the version you saw.
+
+Q: How can I tell if a photo is fake or old?
+A: Run a reverse image search in more than one engine, including on a crop of the main subject, and look for the oldest copy. Then check signs, language, weather and shadows against the claimed place and date. Missing metadata proves nothing, since most platforms remove it on upload.
+
+Q: How do I check if a citation or reference is real?
+A: Search the exact title in quotes in a library catalogue or scholarly search engine, then resolve the DOI and confirm the page that loads has the same title, authors and year. A real author name or journal alone is not proof, because invented references often borrow them.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/research-skills. Corrections with a source are the most welcome.
+
 ### restaurant-business-skills
 
 - Source: https://github.com/asimcreative/restaurant-business-skills
@@ -4925,6 +5147,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/sales-skills. Corrections with a source are the most welcome.
 
+### scriptwriting-skills
+
+- Source: https://github.com/asimcreative/scriptwriting-skills
+- Live page: https://asimcreative.github.io/scriptwriting-skills/
+
+Scriptwriting Skills is a free, open-source collection of 17 agent skills for writing video and audio scripts: YouTube and explainer video scripts, short-form scripts, screenplays, dialogue, voiceover and narration, radio ads, audio drama, documentary paper edits, script timing and table reads. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one scriptwriting job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: How many words is a 1 minute script?
+A: It depends on the speaker and the style. Clear narration is often planned at somewhere around 130 to 160 words a minute, but the only reliable number comes from timing the real performer reading the script aloud, including pauses and visual moments.
+
+Q: How many words should a 30 second radio ad have?
+A: Work back from the clock: take out the seconds for required legal lines, sound effects, music and a small margin, then fill what is left at the voice artist's natural pace. Time the draft aloud with a stopwatch and cut words rather than asking the voice to read faster.
+
+Q: Is one screenplay page really one minute of screen time?
+A: Only as a rough average across a whole script in standard format. Pages of action can run much longer than a minute and pages of quick dialogue much shorter, so a timed table read gives a better estimate.
+
+Q: What is a two-column AV script?
+A: It is a script layout with the visuals on the left and the audio, such as narration, interview bites, music and sound effects, on the right, row by row. It is common for corporate, training, documentary and broadcast work because clients, editors and narrators can all read it.
+
+Q: What is a paper edit in documentary filmmaking?
+A: A paper edit is a written plan for cutting interview-led material: the chosen quotes with timecodes, in story order, with any bridging narration and pictures noted. It lets the team agree on the story before the editor starts cutting.
+
+Q: How do I make dialogue sound natural?
+A: Give each character a want in the scene and something they avoid saying, let feelings show through behaviour rather than statements, remove lines where characters explain what both already know, and read every line aloud. Hearing actors read it at a table read shows the rest.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/scriptwriting-skills. Corrections with a source are the most welcome.
+
 ### seo-skills
 
 - Source: https://github.com/asimcreative/seo-skills
@@ -5035,6 +5294,80 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/social-media-skills. Corrections with a source are the most welcome.
+
+### spreadsheet-skills
+
+- Source: https://github.com/asimcreative/spreadsheet-skills
+- Live page: https://asimcreative.github.io/spreadsheet-skills/
+
+Spreadsheet Skills is a free, open-source collection of 18 agent skills for Excel and Google Sheets: XLOOKUP and VLOOKUP lookups, SUMIFS and COUNTIFS totals, pivot tables, drop-down lists, CSV imports that keep leading zeros, formula error fixes and workbook audits. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the checks for one spreadsheet job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the difference between XLOOKUP and VLOOKUP?
+A: XLOOKUP matches exactly by default, takes the return column as a range so inserting columns does not break it, and has a built-in value for not found. VLOOKUP defaults to approximate match and uses a column number, so always set its last argument to FALSE. If some readers use an Excel version without XLOOKUP, use INDEX with MATCH and a 0 match type.
+
+Q: Why is my VLOOKUP returning #N/A when the value is there?
+A: The two values usually differ in a way you cannot see: a trailing or non-breaking space, or a number on one side and text on the other. Test the pair with =A2=B2; FALSE confirms a hidden difference, and cleaning both sides with TRIM, SUBSTITUTE and VALUE usually fixes it.
+
+Q: How do I stop Excel from removing leading zeros in a CSV?
+A: Do not open the CSV by double-clicking. Import it with Data > From Text/CSV and set columns such as postcodes, phone numbers and long IDs to Text before loading. Recent Microsoft 365 versions also have automatic data conversion options that can keep leading zeros when a CSV is opened.
+
+Q: What does the $ sign mean in an Excel formula?
+A: It locks the part of a cell reference that follows it, so that part does not move when the formula is copied. $A$1 stays fixed, $A1 keeps the column but lets the row move, and A$1 keeps the row but lets the column move. Press F4 on a reference to cycle through the forms.
+
+Q: Why does my pivot table show Count instead of Sum?
+A: The value column contains blanks or text, so the pivot cannot assume it is all numbers. Change the summary type to Sum, then find and fix the text entries in the source, because they are left out of the sum.
+
+Q: Should I use IFERROR to hide formula errors?
+A: Rarely. IFERROR hides every kind of error, including broken references, so a wrong number can look normal. Fix the cause first, and if a lookup may legitimately find nothing, use IFNA so other errors stay visible.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/spreadsheet-skills. Corrections with a source are the most welcome.
+
+### sql-analytics-skills
+
+- Source: https://github.com/asimcreative/sql-analytics-skills
+- Live page: https://asimcreative.github.io/sql-analytics-skills/
+
+SQL Analytics Skills is a free, open-source collection of 16 agent skills that help an AI coding agent write and check SQL analytics queries: joins that do not duplicate rows, window functions, cohort retention, conversion funnels, sessions, A/B test metrics, MRR and percentiles. Each skill is a SKILL.md file that tells the agent what to ask first, how to build the query step by step for PostgreSQL, BigQuery, Snowflake and other engines, the traps that give plausible but wrong numbers, and how to prove the result. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: Why does my SUM go up after a JOIN in SQL?
+A: The joined table has more than one row for some keys, so each left row is repeated and summed again. Check key uniqueness on the joined table, then aggregate it to the join key before joining instead of using DISTINCT.
+
+Q: How do I get the latest row per group in SQL?
+A: Number the rows in each group with ROW_NUMBER() OVER (PARTITION BY key ORDER BY updated_at DESC, plus a unique tie-breaker) and keep row 1. QUALIFY or PostgreSQL DISTINCT ON are shorter forms where the engine supports them.
+
+Q: What is the difference between ROW_NUMBER, RANK and DENSE_RANK?
+A: ROW_NUMBER gives every row a different number, even on ties. RANK gives tied rows the same number and then skips (1, 1, 3), while DENSE_RANK gives tied rows the same number without skipping (1, 1, 2).
+
+Q: How do I calculate cohort retention in SQL?
+A: Find each user's first period, find each period in which they were active, compute the number of periods between the two, and count distinct users per cohort and period number. Divide by the cohort size taken from all users in the cohort, and leave periods that have not finished yet blank.
+
+Q: Why does NOT IN return no rows?
+A: If the subquery returns any NULL, NOT IN can never be true, so every row is filtered out. Use NOT EXISTS or a LEFT JOIN with an IS NULL check for anti-joins.
+
+Q: How do I fill missing dates with zero in SQL?
+A: Generate one row per day for the range (generate_series in PostgreSQL, GENERATE_DATE_ARRAY in BigQuery, a recursive CTE or a calendar table elsewhere), then LEFT JOIN the daily totals onto it and wrap counts and sums in COALESCE(x, 0).
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/sql-analytics-skills. Corrections with a source are the most welcome.
 
 ### startup-finance-skills
 
@@ -5294,6 +5627,43 @@ A: Yes. The MIT license covers personal, client and commercial use.
 
 Q: Can I suggest or fix a skill?
 A: Yes. Open an issue or a pull request at https://github.com/asimcreative/trading-skills. Corrections with a source are the most welcome.
+
+### translation-skills
+
+- Source: https://github.com/asimcreative/translation-skills
+- Live page: https://asimcreative.github.io/translation-skills/
+
+Translation Skills is a free, open-source collection of 17 agent skills for translation and localization: translating documents, app strings, subtitles and marketing copy, machine translation post-editing (MTPE), glossaries, style guides, translation QA, reviews, quotes and local date and number formats. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the checks a professional translator uses for one job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.
+
+Q: What is the difference between translation, localization and transcreation?
+A: Translation moves the meaning of a text into another language. Localization also adapts formats, references and the product itself for a locale, such as dates, currency and interface length. Transcreation rewrites creative text such as slogans so it has the same effect, even if the words say something different.
+
+Q: Is machine translation good enough without a human review?
+A: For getting the gist of a text, often yes. For anything published, signed, sold or safety-related, a person who knows both languages should check it against the source, because fluent machine output can still drop a negation or change a number.
+
+Q: What is MTPE (machine translation post-editing)?
+A: MTPE means a translator checks machine translation output against the source and fixes it. Light post-editing makes the text accurate and understandable; full post-editing makes it read like a professional human translation. Agree the level before work starts.
+
+Q: What is a certified translation and when do I need one?
+A: A certified or sworn translation is one that a qualified translator, sworn translator or notary confirms as complete and accurate, in the form a receiving authority requires. Immigration offices, courts and universities often ask for one, but the rules differ by country and authority, so check with the office that will receive the document.
+
+Q: How much does translation cost per word?
+A: There is no single rate: prices depend on the language pair, subject, deadline, country and the services included, such as review and layout work. Ask for a quote based on a word count analysis, and check what it includes, since repetitions and translation memory matches are often charged at a lower rate.
+
+Q: What is a translation glossary or termbase?
+A: A glossary, or termbase, records the approved target term for each key source term, with notes on meaning and usage. It keeps every translator and every file using the same words for your product and field, and it is the simplest way to stop inconsistent terms.
+
+Q: What are agent skills?
+A: An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. The agent reads the full instructions only when your request matches the description.
+
+Q: Which tools can use these skills?
+A: Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any chat assistant.
+
+Q: Are these skills free for commercial work?
+A: Yes. The MIT license covers personal, client and commercial use.
+
+Q: Can I suggest or fix a skill?
+A: Yes. Open an issue or a pull request at https://github.com/asimcreative/translation-skills. Corrections with a source are the most welcome.
 
 ### urdu-content-skills
 
